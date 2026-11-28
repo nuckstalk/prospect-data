@@ -126,12 +126,12 @@
    "ep": 11,
    "team": "Kitchener Rangers",
    "lg": "OHL",
-   "gp": 10,
+   "gp": 11,
    "g": 2,
    "a": 3,
    "tp": 5,
-   "ppg": 0.5,
-   "pim": 8,
+   "ppg": 0.45454545454545453,
+   "pim": 10,
    "pm": 7,
    "splits": [
     {
@@ -145,7 +145,7 @@
     {
      "team": "Kitchener Rangers",
      "lg": "OHL",
-     "gp": 8,
+     "gp": 9,
      "g": 2,
      "a": 2,
      "tp": 4
@@ -401,6 +401,19 @@
      "sg": 2,
      "sa": 1,
      "stp": 3
+    },
+    {
+     "k": "S",
+     "name": "Gabriel Chiarot",
+     "lg": "OHL",
+     "dgp": 1,
+     "dg": 0,
+     "da": 0,
+     "dtp": 0,
+     "sgp": 11,
+     "sg": 2,
+     "sa": 3,
+     "stp": 5
     }
    ]
   },

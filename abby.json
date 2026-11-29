@@ -7014,5 +7014,49 @@
    "live": false
   }
  ],
- "updated": "2026-11-29T06:30:16Z"
+ "upcoming": [
+  {
+   "iso": "2026-12-05T17:00:00-07:00",
+   "date": "Sat Dec 5",
+   "time": "5:00 PM PT",
+   "opp": "Henderson Silver Knights",
+   "home": true
+  },
+  {
+   "iso": "2026-12-06T16:00:00-07:00",
+   "date": "Sun Dec 6",
+   "time": "4:00 PM PT",
+   "opp": "Henderson Silver Knights",
+   "home": true
+  },
+  {
+   "iso": "2026-12-11T19:00:00-07:00",
+   "date": "Fri Dec 11",
+   "time": "7:00 PM PT",
+   "opp": "Bakersfield Condors",
+   "home": true
+  },
+  {
+   "iso": "2026-12-12T17:00:00-07:00",
+   "date": "Sat Dec 12",
+   "time": "5:00 PM PT",
+   "opp": "Bakersfield Condors",
+   "home": true
+  },
+  {
+   "iso": "2026-12-15T19:00:00-07:00",
+   "date": "Tue Dec 15",
+   "time": "7:00 PM PT",
+   "opp": "Hamilton Hammers",
+   "home": true
+  },
+  {
+   "iso": "2026-12-16T19:00:00-07:00",
+   "date": "Wed Dec 16",
+   "time": "7:00 PM PT",
+   "opp": "Hamilton Hammers",
+   "home": true
+  }
+ ],
+ "updated": "2026-11-29T07:59:52Z"
 }

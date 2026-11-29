@@ -218,7 +218,7 @@ if season:
             if not r: continue
             for key, field in (("pp", "powerPlayPct"), ("pk", "penaltyKillPct"), ("fo", "faceoffWinPct"), ("ptp", "pointPct")):
                 if r.get(field) is not None: t[key] = pct(r[field])
-            for key, field in (("sf", "shotsForPerGame"), ("sa", "shotsAgainstPerGame")):
+            for key, field in (("sf", "shotsForPerGame"), ("sa", "shotsAgainstPerGame"), ("gfpg", "goalsForPerGame"), ("gapg", "goalsAgainstPerGame")):
                 if r.get(field) is not None: t[key] = round(num(r[field]), 2)
             hit += 1
         print("team stats added to standings for", hit, "of", len(standings), "teams")

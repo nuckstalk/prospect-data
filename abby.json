@@ -6309,9 +6309,9 @@
    "diff": 18,
    "l10": "5-2-2-1",
    "strk": "3-0-0-1",
-   "lseq": 6,
-   "cseq": 2,
-   "dseq": 2
+   "lseq": 7,
+   "cseq": 3,
+   "dseq": 3
   },
   {
    "abbr": "SD",
@@ -6434,6 +6434,26 @@
    "dseq": 4
   },
   {
+   "abbr": "UTC",
+   "name": "Utica Comets",
+   "nick": "Comets",
+   "div": "North",
+   "conf": "Eastern",
+   "gp": 18,
+   "w": 12,
+   "l": 6,
+   "otl": 0,
+   "pts": 24,
+   "gf": 48,
+   "ga": 43,
+   "diff": 5,
+   "l10": "6-4-0",
+   "strk": "1-0-0-0",
+   "lseq": 6,
+   "cseq": 2,
+   "dseq": 2
+  },
+  {
    "abbr": "ONT",
    "name": "Ontario Reign",
    "nick": "Reign",
@@ -6452,26 +6472,6 @@
    "lseq": 15,
    "cseq": 9,
    "dseq": 6
-  },
-  {
-   "abbr": "UTC",
-   "name": "Utica Comets",
-   "nick": "Comets",
-   "div": "North",
-   "conf": "Eastern",
-   "gp": 17,
-   "w": 11,
-   "l": 6,
-   "otl": 0,
-   "pts": 22,
-   "gf": 47,
-   "ga": 43,
-   "diff": 4,
-   "l10": "6-4-0",
-   "strk": "0-3-0-0",
-   "lseq": 7,
-   "cseq": 3,
-   "dseq": 3
   },
   {
    "abbr": "ABB",
@@ -6634,6 +6634,26 @@
    "dseq": 6
   },
   {
+   "abbr": "SPR",
+   "name": "Springfield Thunderbirds",
+   "nick": "Thunderbirds",
+   "div": "Atlantic",
+   "conf": "Eastern",
+   "gp": 19,
+   "w": 6,
+   "l": 7,
+   "otl": 6,
+   "pts": 18,
+   "gf": 47,
+   "ga": 62,
+   "diff": -15,
+   "l10": "3-4-0-3",
+   "strk": "2-0-0-1",
+   "lseq": 23,
+   "cseq": 12,
+   "dseq": 6
+  },
+  {
    "abbr": "CHI",
    "name": "Chicago Wolves",
    "nick": "Wolves",
@@ -6651,26 +6671,6 @@
    "strk": "0-2-0-0",
    "lseq": 27,
    "cseq": 14,
-   "dseq": 6
-  },
-  {
-   "abbr": "SPR",
-   "name": "Springfield Thunderbirds",
-   "nick": "Thunderbirds",
-   "div": "Atlantic",
-   "conf": "Eastern",
-   "gp": 18,
-   "w": 6,
-   "l": 7,
-   "otl": 5,
-   "pts": 17,
-   "gf": 47,
-   "ga": 61,
-   "diff": -14,
-   "l10": "3-4-1-2",
-   "strk": "2-0-0-0",
-   "lseq": 23,
-   "cseq": 12,
    "dseq": 6
   },
   {
@@ -6815,5 +6815,5 @@
    "live": false
   }
  ],
- "updated": "2026-11-29T01:45:21Z"
+ "updated": "2026-11-29T02:00:23Z"
 }

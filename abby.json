@@ -6591,9 +6591,9 @@
    "l": 9,
    "otl": 1,
    "pts": 25,
-   "gf": 68,
+   "gf": 69,
    "ga": 64,
-   "diff": 4,
+   "diff": 5,
    "l10": "6-3-1",
    "strk": "0-1-0-0",
    "lseq": 15,
@@ -6652,8 +6652,8 @@
    "otl": 1,
    "pts": 25,
    "gf": 67,
-   "ga": 64,
-   "diff": 3,
+   "ga": 65,
+   "diff": 2,
    "l10": "7-2-1",
    "strk": "3-0-0-0",
    "lseq": 13,
@@ -7012,6 +7012,14 @@
    "opp": "Henderson Silver Knights",
    "home": true,
    "live": false
+  },
+  {
+   "iso": "2026-12-06T16:00:00-07:00",
+   "date": "Sun Dec 6",
+   "time": "4:00 PM PT",
+   "opp": "Henderson Silver Knights",
+   "home": true,
+   "live": false
   }
  ],
  "upcoming": [
@@ -7058,5 +7066,5 @@
    "home": true
   }
  ],
- "updated": "2026-11-29T22:45:15Z"
+ "updated": "2026-11-29T23:00:24Z"
 }

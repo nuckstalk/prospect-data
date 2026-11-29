@@ -78,11 +78,11 @@
    "ep": 7,
    "team": "Oshawa Generals",
    "lg": "OHL",
-   "gp": 22,
+   "gp": 23,
    "g": 5,
    "a": 17,
    "tp": 22,
-   "ppg": 1.0,
+   "ppg": 0.9565217391304348,
    "pim": 15,
    "pm": 1
   },
@@ -453,6 +453,19 @@
      "sg": 0,
      "sa": 2,
      "stp": 2
+    },
+    {
+     "k": "S",
+     "name": "Brooks Rogowski",
+     "lg": "OHL",
+     "dgp": 1,
+     "dg": 0,
+     "da": 0,
+     "dtp": 0,
+     "sgp": 23,
+     "sg": 5,
+     "sa": 17,
+     "stp": 22
     }
    ]
   },

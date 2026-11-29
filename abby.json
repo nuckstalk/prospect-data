@@ -6394,8 +6394,8 @@
    "otl": 2,
    "pts": 30,
    "gf": 79,
-   "ga": 49,
-   "diff": 30,
+   "ga": 50,
+   "diff": 29,
    "l10": "6-2-2",
    "strk": "1-0-0-0",
    "lseq": 3,
@@ -6548,19 +6548,19 @@
    "nick": "Wranglers",
    "div": "Pacific",
    "conf": "Western",
-   "gp": 21,
+   "gp": 22,
    "w": 12,
-   "l": 8,
+   "l": 9,
    "otl": 1,
    "pts": 25,
    "gf": 67,
    "ga": 64,
    "diff": 3,
    "l10": "6-3-1",
-   "strk": "3-0-1-0",
-   "lseq": 13,
-   "cseq": 7,
-   "dseq": 4
+   "strk": "0-1-0-0",
+   "lseq": 15,
+   "cseq": 9,
+   "dseq": 6
   },
   {
    "abbr": "ROC",
@@ -6643,6 +6643,26 @@
    "dseq": 4
   },
   {
+   "abbr": "ONT",
+   "name": "Ontario Reign",
+   "nick": "Reign",
+   "div": "Pacific",
+   "conf": "Western",
+   "gp": 21,
+   "w": 12,
+   "l": 8,
+   "otl": 1,
+   "pts": 25,
+   "gf": 67,
+   "ga": 63,
+   "diff": 4,
+   "l10": "7-2-1",
+   "strk": "3-0-0-0",
+   "lseq": 13,
+   "cseq": 7,
+   "dseq": 4
+  },
+  {
    "abbr": "UTC",
    "name": "Utica Comets",
    "nick": "Comets",
@@ -6661,26 +6681,6 @@
    "lseq": 6,
    "cseq": 2,
    "dseq": 2
-  },
-  {
-   "abbr": "ONT",
-   "name": "Ontario Reign",
-   "nick": "Reign",
-   "div": "Pacific",
-   "conf": "Western",
-   "gp": 20,
-   "w": 11,
-   "l": 8,
-   "otl": 1,
-   "pts": 23,
-   "gf": 67,
-   "ga": 63,
-   "diff": 4,
-   "l10": "6-3-1",
-   "strk": "2-0-0-0",
-   "lseq": 15,
-   "cseq": 9,
-   "dseq": 6
   },
   {
    "abbr": "ABB",
@@ -6758,9 +6758,9 @@
    "diff": -10,
    "l10": "4-6-0",
    "strk": "0-3-0-0",
-   "lseq": 24,
-   "cseq": 13,
-   "dseq": 7
+   "lseq": 23,
+   "cseq": 12,
+   "dseq": 6
   },
   {
    "abbr": "TEX",
@@ -6778,7 +6778,7 @@
    "diff": -18,
    "l10": "5-3-1-1",
    "strk": "1-0-0-0",
-   "lseq": 25,
+   "lseq": 24,
    "cseq": 12,
    "dseq": 4
   },
@@ -6793,9 +6793,9 @@
    "l": 8,
    "otl": 3,
    "pts": 19,
-   "gf": 51,
+   "gf": 52,
    "ga": 59,
-   "diff": -8,
+   "diff": -7,
    "l10": "4-4-2",
    "strk": "0-1-0-0",
    "lseq": 20,
@@ -6818,7 +6818,7 @@
    "diff": -9,
    "l10": "5-4-1",
    "strk": "2-0-0-0",
-   "lseq": 26,
+   "lseq": 25,
    "cseq": 13,
    "dseq": 5
   },
@@ -6828,19 +6828,39 @@
    "nick": "Monsters",
    "div": "North",
    "conf": "Eastern",
-   "gp": 19,
+   "gp": 20,
    "w": 9,
-   "l": 10,
+   "l": 11,
    "otl": 0,
    "pts": 18,
    "gf": 62,
    "ga": 71,
    "diff": -9,
    "l10": "3-7-0",
-   "strk": "0-1-0-0",
-   "lseq": 22,
-   "cseq": 11,
-   "dseq": 6
+   "strk": "0-2-0-0",
+   "lseq": 26,
+   "cseq": 13,
+   "dseq": 7
+  },
+  {
+   "abbr": "HAM",
+   "name": "Hamilton Hammers",
+   "nick": "Hammers",
+   "div": "North",
+   "conf": "Eastern",
+   "gp": 23,
+   "w": 8,
+   "l": 13,
+   "otl": 2,
+   "pts": 18,
+   "gf": 62,
+   "ga": 82,
+   "diff": -20,
+   "l10": "5-5-0",
+   "strk": "2-0-0-0",
+   "lseq": 29,
+   "cseq": 14,
+   "dseq": 8
   },
   {
    "abbr": "SPR",
@@ -6858,8 +6878,8 @@
    "diff": -15,
    "l10": "3-4-0-3",
    "strk": "2-0-0-1",
-   "lseq": 23,
-   "cseq": 12,
+   "lseq": 22,
+   "cseq": 11,
    "dseq": 6
   },
   {
@@ -6903,26 +6923,6 @@
    "dseq": 9
   },
   {
-   "abbr": "HAM",
-   "name": "Hamilton Hammers",
-   "nick": "Hammers",
-   "div": "North",
-   "conf": "Eastern",
-   "gp": 22,
-   "w": 7,
-   "l": 13,
-   "otl": 2,
-   "pts": 16,
-   "gf": 62,
-   "ga": 82,
-   "diff": -20,
-   "l10": "4-6-0",
-   "strk": "1-0-0-0",
-   "lseq": 30,
-   "cseq": 14,
-   "dseq": 8
-  },
-  {
    "abbr": "RFD",
    "name": "Rockford IceHogs",
    "nick": "IceHogs",
@@ -6958,7 +6958,7 @@
    "diff": -22,
    "l10": "2-5-1-2",
    "strk": "0-3-1-1",
-   "lseq": 29,
+   "lseq": 30,
    "cseq": 16,
    "dseq": 10
   },
@@ -6986,11 +6986,11 @@
  "team": {
   "gf": {
    "v": 2.81,
-   "rank": 18
+   "rank": 17
   },
   "ga": {
    "v": 3.14,
-   "rank": 19
+   "rank": 20
   },
   "pt": {
    "v": 52.4,
@@ -7024,5 +7024,5 @@
    "live": false
   }
  ],
- "updated": "2026-11-29T02:42:38Z"
+ "updated": "2026-11-29T02:45:26Z"
 }

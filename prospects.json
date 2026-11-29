@@ -156,12 +156,12 @@
    "ep": 12,
    "team": "Owen Sound Attack",
    "lg": "OHL",
-   "gp": 22,
+   "gp": 23,
    "g": 4,
-   "a": 8,
-   "tp": 12,
-   "ppg": 0.5454545454545454,
-   "pim": 14,
+   "a": 9,
+   "tp": 13,
+   "ppg": 0.5652173913043478,
+   "pim": 18,
    "pm": -10
   },
   "Parker Alcos": {
@@ -335,7 +335,7 @@
   "Aku Koskenvuo": {
    "team": "Kalamazoo Wings",
    "lg": "ECHL",
-   "gp": 7,
+   "gp": 8,
    "gaa": 2.97,
    "svp": ".912",
    "so": 0,
@@ -401,6 +401,32 @@
      "sg": 2,
      "sa": 1,
      "stp": 3
+    },
+    {
+     "k": "S",
+     "name": "Lucian Bernat",
+     "lg": "OHL",
+     "dgp": 1,
+     "dg": 0,
+     "da": 1,
+     "dtp": 1,
+     "sgp": 23,
+     "sg": 4,
+     "sa": 9,
+     "stp": 13
+    },
+    {
+     "k": "G",
+     "name": "Aku Koskenvuo",
+     "lg": "ECHL",
+     "dgp": 1,
+     "res": "",
+     "gaa": 2.97,
+     "svp": ".912",
+     "sgp": 8,
+     "rec0": "3-2-2",
+     "gaa0": 2.97,
+     "toi0": 423.75
     }
    ]
   },

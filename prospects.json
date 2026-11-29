@@ -66,11 +66,11 @@
    "ep": 6,
    "team": "Medicine Hat Tigers",
    "lg": "WHL",
-   "gp": 22,
+   "gp": 23,
    "g": 6,
    "a": 13,
    "tp": 19,
-   "ppg": 0.8636363636363636,
+   "ppg": 0.8260869565217391,
    "pim": 22,
    "pm": 9
   },
@@ -518,6 +518,19 @@
      "sg": 2,
      "sa": 10,
      "stp": 12
+    },
+    {
+     "k": "S",
+     "name": "Yaroslav Bryzgalov",
+     "lg": "WHL",
+     "dgp": 1,
+     "dg": 0,
+     "da": 0,
+     "dtp": 0,
+     "sgp": 23,
+     "sg": 6,
+     "sa": 13,
+     "stp": 19
     }
    ]
   },

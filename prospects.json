@@ -325,12 +325,12 @@
   "Dmitri Ivchenko": {
    "team": "Omskie Yastreby",
    "lg": "MHL",
-   "gp": 18,
-   "gaa": 2.57,
-   "svp": ".905",
+   "gp": 19,
+   "gaa": 2.49,
+   "svp": ".906",
    "so": 1,
    "rec": "8-5-4",
-   "toi": 1073.22
+   "toi": 1132.22
   },
   "Aku Koskenvuo": {
    "team": "Kalamazoo Wings",
@@ -607,6 +607,19 @@
      "sg": 3,
      "sa": 3,
      "stp": 6
+    },
+    {
+     "k": "G",
+     "name": "Dmitri Ivchenko",
+     "lg": "MHL",
+     "dgp": 1,
+     "res": "",
+     "gaa": 2.49,
+     "svp": ".906",
+     "sgp": 19,
+     "rec0": "8-5-4",
+     "ga": 1,
+     "min": 59.0
     }
    ]
   },

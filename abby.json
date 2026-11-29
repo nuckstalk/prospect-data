@@ -852,7 +852,7 @@
    "name": "Riley Patterson",
    "id": "11053",
    "pos": "C",
-   "gp": 21,
+   "gp": 22,
    "g": 6,
    "a": 5,
    "pts": 11,
@@ -862,8 +862,8 @@
    "shg": 0,
    "gwg": null,
    "otg": null,
-   "sog": 41,
-   "shp": 14.6,
+   "sog": 43,
+   "shp": 14.0,
    "toi": null,
    "fo": null,
    "img": "https://assets.leaguestat.com/ahl/240x240/11053.jpg",
@@ -872,7 +872,7 @@
     [
      "2026-27",
      "Abbotsford Canucks",
-     21,
+     22,
      6,
      5,
      11
@@ -1718,18 +1718,18 @@
    "name": "Ben Berard",
    "id": "9674",
    "pos": "LW",
-   "gp": 21,
-   "g": 4,
+   "gp": 22,
+   "g": 5,
    "a": 5,
-   "pts": 9,
-   "pm": -10,
+   "pts": 10,
+   "pm": -9,
    "pim": 6,
    "ppg": 1,
    "shg": 0,
    "gwg": null,
    "otg": null,
-   "sog": 51,
-   "shp": 7.8,
+   "sog": 52,
+   "shp": 9.6,
    "toi": null,
    "fo": null,
    "img": "https://assets.leaguestat.com/ahl/240x240/9674.jpg",
@@ -1738,10 +1738,10 @@
     [
      "2026-27",
      "Abbotsford Canucks",
-     21,
-     4,
+     22,
      5,
-     9
+     5,
+     10
     ],
     [
      "2025-26",
@@ -1779,12 +1779,12 @@
    "log": [
     [
      "2026-11-28",
+     1,
      0,
+     1,
+     1,
      0,
-     0,
-     0,
-     0,
-     0,
+     1,
      0,
      0
     ],
@@ -2027,16 +2027,16 @@
    "pos": "C",
    "gp": 13,
    "g": 4,
-   "a": 5,
-   "pts": 9,
-   "pm": -3,
+   "a": 6,
+   "pts": 10,
+   "pm": -2,
    "pim": 0,
    "ppg": 2,
    "shg": 0,
    "gwg": null,
    "otg": null,
-   "sog": 30,
-   "shp": 13.3,
+   "sog": 31,
+   "shp": 12.9,
    "toi": null,
    "fo": null,
    "img": "https://assets.leaguestat.com/ahl/240x240/11363.jpg",
@@ -2047,19 +2047,19 @@
      "Abbotsford Canucks",
      13,
      4,
-     5,
-     9
+     6,
+     10
     ]
    ],
    "log": [
     [
      "2026-11-28",
      1,
+     1,
+     2,
+     2,
      0,
-     1,
-     1,
-     0,
-     1,
+     2,
      0,
      0
     ],
@@ -3350,7 +3350,7 @@
      0,
      1,
      2,
-     0,
+     1,
      0,
      0
     ],
@@ -4142,8 +4142,8 @@
    "shg": 0,
    "gwg": null,
    "otg": null,
-   "sog": 20,
-   "shp": 5.0,
+   "sog": 21,
+   "shp": 4.8,
    "toi": null,
    "fo": null,
    "img": "https://assets.leaguestat.com/ahl/240x240/10974.jpg",
@@ -4174,7 +4174,7 @@
      0,
      0,
      0,
-     0,
+     1,
      0,
      0
     ],
@@ -6267,9 +6267,9 @@
     [
      "2026-11-28",
      "",
-     16,
-     2,
-     1813,
+     21,
+     3,
+     2250,
      0,
      1
     ],
@@ -6376,8 +6376,8 @@
    "diff": 20,
    "l10": "6-3-1",
    "strk": "4-0-1-0",
-   "lseq": 5,
-   "cseq": 4,
+   "lseq": 4,
+   "cseq": 3,
    "dseq": 2
   },
   {
@@ -6396,7 +6396,7 @@
    "diff": 29,
    "l10": "6-2-2",
    "strk": "1-0-1-0",
-   "lseq": 4,
+   "lseq": 3,
    "cseq": 1,
    "dseq": 1
   },
@@ -6421,6 +6421,26 @@
    "dseq": 1
   },
   {
+   "abbr": "CV",
+   "name": "Coachella Valley Firebirds",
+   "nick": "Firebirds",
+   "div": "Pacific",
+   "conf": "Western",
+   "gp": 23,
+   "w": 13,
+   "l": 6,
+   "otl": 4,
+   "pts": 30,
+   "gf": 75,
+   "ga": 71,
+   "diff": 4,
+   "l10": "8-1-1",
+   "strk": "5-0-0-0",
+   "lseq": 7,
+   "cseq": 5,
+   "dseq": 3
+  },
+  {
    "abbr": "PRO",
    "name": "Providence Bruins",
    "nick": "Bruins",
@@ -6436,29 +6456,9 @@
    "diff": 20,
    "l10": "8-2-0",
    "strk": "8-0-0-0",
-   "lseq": 9,
+   "lseq": 10,
    "cseq": 4,
    "dseq": 1
-  },
-  {
-   "abbr": "CV",
-   "name": "Coachella Valley Firebirds",
-   "nick": "Firebirds",
-   "div": "Pacific",
-   "conf": "Western",
-   "gp": 22,
-   "w": 12,
-   "l": 6,
-   "otl": 4,
-   "pts": 28,
-   "gf": 75,
-   "ga": 71,
-   "diff": 4,
-   "l10": "7-2-1",
-   "strk": "4-0-0-0",
-   "lseq": 10,
-   "cseq": 6,
-   "dseq": 3
   },
   {
    "abbr": "MIL",
@@ -6476,8 +6476,8 @@
    "diff": 7,
    "l10": "6-3-1",
    "strk": "3-0-0-0",
-   "lseq": 8,
-   "cseq": 5,
+   "lseq": 9,
+   "cseq": 6,
    "dseq": 3
   },
   {
@@ -6486,18 +6486,18 @@
    "nick": "Silver Knights",
    "div": "Pacific",
    "conf": "Western",
-   "gp": 19,
+   "gp": 20,
    "w": 13,
-   "l": 5,
+   "l": 6,
    "otl": 1,
    "pts": 27,
    "gf": 51,
    "ga": 39,
    "diff": 12,
-   "l10": "8-1-0-1",
-   "strk": "5-0-0-1",
-   "lseq": 3,
-   "cseq": 3,
+   "l10": "7-2-0-1",
+   "strk": "0-1-0-0",
+   "lseq": 5,
+   "cseq": 4,
    "dseq": 2
   },
   {
@@ -6536,7 +6536,7 @@
    "diff": 18,
    "l10": "5-2-2-1",
    "strk": "3-0-0-1",
-   "lseq": 7,
+   "lseq": 8,
    "cseq": 3,
    "dseq": 3
   },
@@ -6691,8 +6691,8 @@
    "l": 8,
    "otl": 4,
    "pts": 22,
-   "gf": 61,
-   "ga": 68,
+   "gf": 62,
+   "ga": 69,
    "diff": -7,
    "l10": "1-6-0-3",
    "strk": "0-5-0-2",
@@ -6951,8 +6951,8 @@
    "l": 10,
    "otl": 4,
    "pts": 14,
-   "gf": 44,
-   "ga": 66,
+   "gf": 45,
+   "ga": 67,
    "diff": -22,
    "l10": "2-5-1-2",
    "strk": "0-3-1-1",
@@ -6983,12 +6983,12 @@
  ],
  "team": {
   "gf": {
-   "v": 2.9,
+   "v": 2.95,
    "rank": 15
   },
   "ga": {
-   "v": 3.24,
-   "rank": 22
+   "v": 3.29,
+   "rank": 23
   },
   "pt": {
    "v": 52.4,
@@ -7022,5 +7022,5 @@
    "live": false
   }
  ],
- "updated": "2026-11-29T04:45:23Z"
+ "updated": "2026-11-29T05:00:26Z"
 }

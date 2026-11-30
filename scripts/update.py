@@ -747,12 +747,15 @@ for n, r in data["goalies"].items():
                 if dgp == 1 and o["gp"] > 0: item["min"] = round(r["toi"] - o["toi"], 1)   # minutes he played this game
             if "ga" not in item and o["gp"] > 0 and o.get("toi") and o.get("gaa") is not None:
                 item["gaa0"], item["toi0"] = o["gaa"], o["toi"]     # GA can be worked out later, once EliteProspects posts this game's minutes
+            if dgp == 1 and o["gp"] > 0 and o.get("toi") and o.get("gaa") is not None:
+                item["bgaa"], item["btoi"] = o["gaa"], o["toi"]     # season line BEFORE this game: kept so GA and minutes can be re-checked if EliteProspects posts a mid-game update first
         except Exception as e:
             print("GA calc skipped for", n, e)
         ag = AHLG.get(norm(n)) if r.get("lg") == "AHL" else None
         if ag and ag.get("log"):   # AHL game log has the decision and goals against for every game
             lastg = ag["log"][:dgp]
             item["ga"] = sum(x[3] for x in lastg)
+            if dgp == 1 and len(lastg[0]) > 4 and lastg[0][4]: item["min"] = round(lastg[0][4] / 60.0, 1)   # AHL log has his exact minutes
             if dgp == 1 and lastg[0][1]: item["res"] = ahl_res(lastg[0]); item.pop("rec0", None)
         if r.get("so", 0) > o.get("so", 0):
             item["so"] = r["so"] - o.get("so", 0)
@@ -870,6 +873,19 @@ for d in watch:
                     if it.get("dgp", 1) == 1: it["min"] = round(gg["toi"] - it["toi0"], 1)
                     it["ga"] = ga; it["svp"] = gg["svp"]; it["gaa"] = gg["gaa"]; it.pop("gaa0", None); it.pop("toi0", None)
                     print("GA filled in:", it["name"], ga)
+# RE-CHECK the latest game: EliteProspects sometimes posts a goalie's line part-way through a game (e.g. 26 minutes, 2 GA)
+# and the full line later. While no newer game has been added, keep re-working his last game's GA and minutes from the season line.
+for d in watch:
+    for it in d["items"]:
+        if it.get("k") != "G" or it.get("dgp", 1) != 1 or it.get("bgaa") is None or not it.get("btoi") or _last_g.get(it["name"]) is not it: continue
+        gg = data["goalies"].get(it["name"])
+        if not gg or gg.get("gp") != it.get("sgp") or not gg.get("toi") or gg.get("gaa") is None or gg["toi"] <= it["btoi"]: continue
+        ga = round(gg["gaa"] * gg["toi"] / 60) - round(it["bgaa"] * it["btoi"] / 60)
+        mn = round(gg["toi"] - it["btoi"], 1)
+        if ga >= 0 and 0 < mn <= 90 and (it.get("ga") != ga or it.get("min") != mn):
+            if it.get("lg") != "AHL": it["ga"] = ga      # AHL GA comes from the league's own game log
+            it["min"] = mn; it["svp"] = gg["svp"]; it["gaa"] = gg["gaa"]; it.pop("gaa0", None); it.pop("toi0", None)
+            print("last game re-checked:", it["name"], d["date"], ga, "GA in", mn, "min")
 # CHL / ECHL goalies: if the stats source hasn't posted the W/L yet, take it straight from the league's final score
 # (his team won = W, lost in regulation = L, lost in OT or a shootout = OTL). Only fills blanks, never overrides; any problem is just printed.
 # STRICT: only when we KNOW he played the whole game (59+ minutes in his line for that game) and the goals against add up.
@@ -924,12 +940,20 @@ for d in watch:
         if it.get("k") == "G" and fx and it.get("res") != fx:
             it["res"] = fx; it.pop("rec0", None); print("result corrected:", it["name"], d["date"], fx)
 # one-off hand corrections to a goalie's goals against: {(name, watch date): GA}
-GA_FIXES = {("Alexei Medvedev", "2026-10-30"): 4, ("Alexei Medvedev", "2026-11-21"): 5}   # Oct 30: logged before the late-GA fill-in existed; Nov 21: showed 0, he allowed 5
+GA_FIXES = {("Alexei Medvedev", "2026-10-30"): 4, ("Alexei Medvedev", "2026-11-21"): 5, ("Aku Koskenvuo", "2026-11-27"): 6}   # Oct 30: logged before the late-GA fill-in existed; Nov 21: showed 0, he allowed 5; Nov 27 Koskenvuo: logged from a mid-game update (2 GA), ECHL final line is 6 GA
 for d in watch:
     for it in d["items"]:
         ga = GA_FIXES.get((it["name"], d["date"]))
         if it.get("k") == "G" and ga is not None and it.get("ga") != ga:
             it["ga"] = ga; it.pop("gaa0", None); it.pop("toi0", None); print("GA corrected:", it["name"], d["date"], ga)
+# one-off hand corrections to a goalie's minutes in a game (from the season minutes before and after it): {(name, watch date): minutes}
+MIN_FIXES = {("Aku Koskenvuo", "2026-11-27"): 59.9, ("Aku Koskenvuo", "2026-11-29"): 60.0, ("Dmitri Ivchenko", "2026-11-24"): 60.0,
+             ("Dmitri Ivchenko", "2026-11-26"): 65.0, ("Alexei Medvedev", "2026-11-26"): 60.0, ("Ty Young", "2026-11-28"): 60.0}
+for d in watch:
+    for it in d["items"]:
+        mn = MIN_FIXES.get((it["name"], d["date"]))
+        if it.get("k") == "G" and mn is not None and it.get("min") != mn:
+            it["min"] = mn; print("minutes corrected:", it["name"], d["date"], mn)
 # MHL goalies: every logged game gets its result and goals against from the MHL game list (same date, or the day before: MHL dates are Moscow time)
 for d in watch:
     for it in d["items"]:

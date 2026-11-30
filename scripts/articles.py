@@ -1,6 +1,9 @@
 """Every 30 min: read the NucksTalk blog RSS feed and write articles.json
-(title, link, date, category, excerpt, image). Leaves the file alone if anything looks wrong."""
+(title, link, date, category, excerpt, image). Leaves the file alone if anything looks wrong.
+The feed only shows the newest 20 posts, so older posts are kept: anything already in
+articles.json stays, and articles_extra.json adds older posts that were never in the feed."""
 import json, sys, os, re, datetime, html
+from urllib.parse import unquote
 import xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
 
@@ -64,12 +67,27 @@ for it in root.iter("item"):
 if not items:
     print("no items found - no change"); sys.exit(0)
 
-items.sort(key=lambda x: x["date"], reverse=True)
-out = {"updated": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "items": items[:20]}
 try:
     old = json.load(open("articles.json", encoding="utf-8"))
 except Exception:
     old = {}
+try:
+    extra = json.load(open("articles_extra.json", encoding="utf-8")).get("items", [])
+except Exception:
+    extra = []
+
+def key(u):
+    return unquote(u or "").rstrip("/").lower()
+
+seen = set(key(x["url"]) for x in items)
+for x in list(old.get("items", [])) + list(extra):
+    k = key(x.get("url"))
+    if k and k not in seen and x.get("title"):
+        seen.add(k)
+        items.append(x)
+
+items.sort(key=lambda x: x.get("date") or "", reverse=True)
+out = {"updated": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "items": items[:200]}
 if old.get("items") == out["items"]:
     print("no change"); sys.exit(0)
 json.dump(out, open("articles.json", "w", encoding="utf-8"), indent=1, ensure_ascii=False)

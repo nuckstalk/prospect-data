@@ -439,6 +439,19 @@
      "sg": 1,
      "sa": 2,
      "stp": 3
+    },
+    {
+     "k": "S",
+     "name": "Ty Mueller",
+     "lg": "NHL",
+     "dgp": 1,
+     "dg": 0,
+     "da": 0,
+     "dtp": 0,
+     "sgp": 5,
+     "sg": 0,
+     "sa": 0,
+     "stp": 0
     }
    ]
   },

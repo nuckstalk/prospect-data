@@ -1,94 +1,261 @@
-"""Every 30 min: read the NucksTalk blog RSS feed and write articles.json
-(title, link, date, category, excerpt, image). Leaves the file alone if anything looks wrong.
-The feed only shows the newest 20 posts, so older posts are kept: anything already in
-articles.json stays, and articles_extra.json adds older posts that were never in the feed."""
-import json, sys, os, re, datetime, html
-from urllib.parse import unquote
-import xml.etree.ElementTree as ET
-from email.utils import parsedate_to_datetime
-
-URL = "https://www.nuckstalk.com/blog-feed.xml"
-UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
-
-def fetch():
-    local = os.environ.get("ARTICLES_FEED_FILE")
-    if local:
-        return open(local, "rb").read()
-    import urllib.request
-    try:
-        req = urllib.request.Request(URL, headers={"User-Agent": UA, "Accept": "application/rss+xml,application/xml,text/xml,*/*"})
-        return urllib.request.urlopen(req, timeout=30).read()
-    except Exception as e:
-        print("urllib failed:", e)
-    try:
-        from curl_cffi import requests as cr
-        r = cr.get(URL, impersonate="chrome", timeout=30)
-        if r.status_code == 200:
-            return r.content
-        print("curl_cffi status", r.status_code)
-    except Exception as e:
-        print("curl_cffi failed:", e)
-    return None
-
-def clean(s):
-    s = re.sub(r"<[^>]+>", " ", s or "")
-    s = html.unescape(s)
-    return re.sub(r"\s+", " ", s).strip()
-
-raw = fetch()
-if not raw:
-    print("FETCH FAILED - no change"); sys.exit(0)
-try:
-    root = ET.fromstring(raw)
-except Exception as e:
-    print("PARSE FAILED:", e); sys.exit(0)
-
-items = []
-for it in root.iter("item"):
-    title = clean(it.findtext("title"))
-    link = (it.findtext("link") or "").strip()
-    if not title or not link:
-        continue
-    try:
-        dt = parsedate_to_datetime(it.findtext("pubDate")).astimezone(datetime.timezone.utc)
-        date = dt.strftime("%Y-%m-%dT%H:%M:%SZ")
-    except Exception:
-        date = ""
-    cats = [clean(c.text) for c in it.findall("category") if clean(c.text)]
-    enc = it.find("enclosure")
-    img = (enc.get("url") if enc is not None else "") or ""
-    items.append({
-        "title": title, "url": link, "date": date,
-        "cat": cats[0] if cats else "",
-        "desc": clean(it.findtext("description")),
-        "img": img,
-    })
-
-if not items:
-    print("no items found - no change"); sys.exit(0)
-
-try:
-    old = json.load(open("articles.json", encoding="utf-8"))
-except Exception:
-    old = {}
-try:
-    extra = json.load(open("articles_extra.json", encoding="utf-8")).get("items", [])
-except Exception:
-    extra = []
-
-def key(u):
-    return unquote(u or "").rstrip("/").lower()
-
-seen = set(key(x["url"]) for x in items)
-for x in list(old.get("items", [])) + list(extra):
-    k = key(x.get("url"))
-    if k and k not in seen and x.get("title"):
-        seen.add(k)
-        items.append(x)
-
-items.sort(key=lambda x: x.get("date") or "", reverse=True)
-out = {"updated": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "items": items[:200]}
-if old.get("items") == out["items"]:
-    print("no change"); sys.exit(0)
-json.dump(out, open("articles.json", "w", encoding="utf-8"), indent=1, ensure_ascii=False)
-print("articles.json updated:", len(out["items"]), "articles")
+{
+ "updated": "2026-11-30T22:24:45Z",
+ "items": [
+  {
+   "title": "Braeden Cootes' Four-Point Night Leads the Way",
+   "url": "https://www.nuckstalk.com/post/system-check-braeden-cootes-four-point-night-leads-the-way",
+   "date": "2026-11-30T03:38:36Z",
+   "cat": "System Check",
+   "desc": "System Check is nuckstalk's weekly look at every Canucks prospect, covering Nov 23 to Nov 29. Braeden Cootes was the prospect of the week with two goals and two assists in one game for Abbotsford. Yaroslav Bryzgalov added four assists in the WHL, Matthew Perkins scored his first two goals of the season at Northeastern, and Caleb Malhotra stayed hot at Boston University. Dmitri Ivchenko led the goalies with a 1.30 GAA, and Ty Mueller played three games in Vancouver. Here is the full breakdown.",
+   "img": "https://static.wixstatic.com/media/632f22_6ea65a65a3e2460bb30b9a7a61e5f249~mv2.webp/v1/fit/w_1000,h_900,al_c,q_80/file.png"
+  },
+  {
+   "title": "System Check: Caleb Malhotra's Six-Point Week Leads the Way",
+   "url": "https://www.nuckstalk.com/post/system-check-caleb-malhotra-s-six-point-week-leads-the-way",
+   "date": "2026-11-23T16:57:09Z",
+   "cat": "System Check",
+   "desc": "System Check is nuckstalk's weekly look at every Canucks prospect, covering Nov 16 to Nov 22. Caleb Malhotra was the prospect of the week with three goals and three assists in three games for Boston University. Adam Novotný scored in all three of his games in Peterborough, Brooks Rogowski had three points in two games, and Alexei Medvedev opened the week with a shutout. Ty Mueller played two more games in Vancouver, and Dmitri Ivchenko made 22 saves in a 1-0 OT loss. Here is the full breakdown.",
+   "img": "https://static.wixstatic.com/media/632f22_886e282f583044cd9522c79bd7d761a8~mv2.jpg/v1/fit/w_1000,h_1000,al_c,q_80/file.png"
+  },
+  {
+   "title": "System Check: Alexei Medvedev's Two Wins Top the Week",
+   "url": "https://www.nuckstalk.com/post/system-check-alexei-medvedev-s-two-wins-top-the-week",
+   "date": "2026-11-16T18:08:46Z",
+   "cat": "System Check",
+   "desc": "nuckstalk’s weekly look at every Canucks prospect is here, covering Nov 9 to Nov 15. Alexei Medvedev was the prospect of the week, winning both starts for Peterborough and stopping 25 of 26 shots in an 8-1 win on Sunday. Adam Novotný led all skaters with four points, Yaroslav Bryzgalov scored in back-to-back WHL games, and Kirill Kudryavtsev and Riley Patterson led Abbotsford. Full breakdown by league, plus the goaltending report.",
+   "img": "https://static.wixstatic.com/media/632f22_ec9808e2002f496b894841296348fb60~mv2.jpg/v1/fit/w_678,h_452,al_c,q_80/file.png"
+  },
+  {
+   "title": "System Check: Wilson Björck's Five-Assist Weekend Tops the Week",
+   "url": "https://www.nuckstalk.com/post/system-check-wilson-bj%C3%B6rck-s-five-assist-weekend-tops-the-week",
+   "date": "2026-11-09T18:19:50Z",
+   "cat": "System Check",
+   "desc": "nuckstalk's weekly look at every Canucks prospect is here, covering Nov 2 to Nov 8. Wilson Björck was the prospect of the week with five assists in two games for Colorado College, including a four-assist night. Adam Novotný scored the overtime winner on Sunday, Aku Koskenvuo posted an ECHL shutout, and Anthony Romani and Caleb Malhotra kept impressing. Full breakdown by league, plus the goaltending report",
+   "img": "https://static.wixstatic.com/media/632f22_6b8c75f87a4e4b6f8d361bb3f249eb05~mv2.webp/v1/fit/w_1000,h_1000,al_c,q_80/file.png"
+  },
+  {
+   "title": "System Check: Brooks Rogowski's five points lead a busy week",
+   "url": "https://www.nuckstalk.com/post/system-check-brooks-rogowski-s-five-points-lead-a-busy-week",
+   "date": "2026-11-02T19:12:03Z",
+   "cat": "System Check",
+   "desc": "System Check is the nuckstalk weekly look at every Canucks prospect, covering Oct 26 to Nov 1. Brooks Rogowski led the way with five points in two OHL games, Adam Novotný added two goals and an assist, and Caleb Malhotra scored the overtime winner for Boston University. Anthony Romani scored twice in his one game, Niklas Aaram-Olsen had a goal and an assist, and Kieren Dervin made his college debut. Abbotsford had a point from seven skaters in two games.",
+   "img": "https://static.wixstatic.com/media/632f22_c7d580b04c7e45b9833c6079cbb0783b~mv2.webp/v1/fit/w_1000,h_1000,al_c,q_80/file.png"
+  },
+  {
+   "title": "System Check: Lucian Bernat’s OT Winner Caps the Week",
+   "url": "https://www.nuckstalk.com/post/system-check-lucian-bernat-s-ot-winner-caps-the-week",
+   "date": "2026-10-26T17:45:59Z",
+   "cat": "System Check",
+   "desc": "System Check is nuckstalk’s weekly Canucks prospect report. This week, Lucian Bernat leads the pipeline with 3 goals and 5 points in 3 games, including Sunday’s overtime winner for the Owen Sound Attack. Brooks Rogowski and Sawyer Mynio score their first goals, Caleb Malhotra looks dangerous at Boston University, and Abbotsford has won five straight. Plus Adam Novotný, Wilson Björck, Dmitri Ivchenko and every prospect who played Oct 19 to 25.",
+   "img": "https://static.wixstatic.com/media/632f22_62050363a55f4940ae86e2563f26362b~mv2.jpg/v1/fit/w_447,h_447,al_c,q_80/file.png"
+  },
+  {
+   "title": "System Check: Adam Novotný's Hat Trick Leads a Big Week",
+   "url": "https://www.nuckstalk.com/post/system-check-adam-novotn%C3%BD-s-hat-trick-leads-a-big-week",
+   "date": "2026-10-20T04:42:06Z",
+   "cat": "System Check",
+   "desc": "Adam Novotný had the best week of any Canucks prospect, scoring a hat trick on his way to 7 points in 3 games for the Peterborough Petes. Here is every prospect who played Oct 12-18, from Romani and Davis in the NCAA to five skaters in Abbotsford and two wins for Medvedev in London. Your weekly System Check on the Canucks pipeline.",
+   "img": "https://static.wixstatic.com/media/632f22_e0f3c95406e54f898f6984bd42afad88~mv2.webp/v1/fit/w_1000,h_1000,al_c,q_80/file.png"
+  },
+  {
+   "title": "Vancouver Canucks 2024 Draft Retrospective",
+   "url": "https://www.nuckstalk.com/post/vancouver-canucks-2024-draft-retrospective",
+   "date": "2026-07-17T18:13:10Z",
+   "cat": "Draft Recaps",
+   "desc": "Coming off a devastating second-round exit to the Edmonton Oilers, the Vancouver Canucks entered the 2024 draft with just five picks total, no first or second rounder among them, the cost of an aggressive push to win now the season prior. Here's how that thin class is tracking two years later.",
+   "img": "https://static.wixstatic.com/media/632f22_38cfa36fd5044a98b3720c46965c4c95~mv2.webp/v1/fit/w_1000,h_1000,al_c,q_80/file.png"
+  },
+  {
+   "title": "Analyzing Ryan Johnson's First Trades as Canucks GM",
+   "url": "https://www.nuckstalk.com/post/analyzing-ryan-johnson-s-first-trades-as-canucks-gm",
+   "date": "2026-07-02T23:46:34Z",
+   "cat": "",
+   "desc": "Analyzing every trade Ryan Johnson has made as Vancouver Canucks GM. Pick swaps, veteran acquisitions, and a first-round pick out of nowhere. Breaking down every move from the first offseason of the Canucks rebuild.",
+   "img": "https://static.wixstatic.com/media/632f22_8d91cedb50c44f1a888f7b18e31a15dd~mv2.webp/v1/fit/w_1000,h_1000,al_c,q_80/file.png"
+  },
+  {
+   "title": "Vancouver Canucks 2026 Free Agency Grades",
+   "url": "https://www.nuckstalk.com/post/vancouver-canucks-2026-free-agency-grades",
+   "date": "2026-07-02T03:36:26Z",
+   "cat": "Free Agency",
+   "desc": "Grades for every Vancouver Canucks 2026 free agency signing! Ryan Johnson came in with a plan on July 1st and executed it. Paul Cotter, Jamie Oleksiak, Luke Schenn, Trey Fix-Wolansky, and Akil Thomas all evaluated and graded. Size, leadership, depth, and smart money. See how the Canucks' first free agency class of the rebuild era stacks up!",
+   "img": "https://static.wixstatic.com/media/632f22_21025f5340754a73bfe0fc5a6461b1cf~mv2.webp/v1/fit/w_1000,h_1000,al_c,q_80/file.png"
+  },
+  {
+   "title": "Vancouver Canucks 2026 Draft Grades",
+   "url": "https://www.nuckstalk.com/post/vancouver-canucks-2026-draft-grades",
+   "date": "2026-06-28T22:23:57Z",
+   "cat": "Draft Recaps",
+   "desc": "Grades for every pick from the Vancouver Canucks 2026 NHL Draft class! From Caleb Malhotra third overall to Samuel Eriksson in the sixth round, Ryan Johnson's first draft as GM prioritized size, speed, character, and compete. Two exciting first-rounders headline a class with no real duds. Find out how every pick graded out!",
+   "img": "https://static.wixstatic.com/media/632f22_53c5dbc404da423ea511e21794f2101e~mv2.webp/v1/fit/w_1000,h_1000,al_c,q_80/file.png"
+  },
+  {
+   "title": "Canucks Player Grades 2025-2026",
+   "url": "https://www.nuckstalk.com/post/canucks-player-grades-2025-2026",
+   "date": "2026-04-21T22:25:48Z",
+   "cat": "Player Grades",
+   "desc": "The 2025-26 Vancouver Canucks season is in the books. Another tough year, another report card. Here are the grades for every player who suited up, from the bright spots to the ones best forgotten.",
+   "img": "https://static.wixstatic.com/media/632f22_e73dc5f382db4099b542e4a52c847fe1~mv2.jpg/v1/fit/w_1000,h_1000,al_c,q_80/file.png"
+  },
+  {
+   "title": "Prospect Profiles: Kieren Dervin",
+   "url": "https://www.nuckstalk.com/post/prospect-profiles-kieren-dervin",
+   "date": "2026-03-27T06:24:59Z",
+   "cat": "Prospects",
+   "desc": "Kieren Dervin flew under the radar on draft day, but the Canucks saw something others missed. A year later, he's making them look smart.",
+   "img": "https://static.wixstatic.com/media/632f22_cad1b21d09904b3aa07bf0615ed952cb~mv2.webp/v1/fit/w_1000,h_750,al_c,q_80/file.png"
+  },
+  {
+   "title": "Prospect Profiles: Braeden Cootes",
+   "url": "https://www.nuckstalk.com/post/prospect-profiles-braeden-cootes",
+   "date": "2026-03-23T04:49:02Z",
+   "cat": "Prospects",
+   "desc": "Braeden Cootes is emerging as the Canucks’ top prospect after dominating in the WHL and making the NHL out of camp at 18.",
+   "img": "https://static.wixstatic.com/media/632f22_87a97c82849541c598750c2475700918~mv2.webp/v1/fit/w_1000,h_800,al_c,q_80/file.png"
+  },
+  {
+   "title": "Prospect Profiles: Parker Alcos",
+   "url": "https://www.nuckstalk.com/post/prospect-profiles-parker-alcos",
+   "date": "2026-02-26T06:30:06Z",
+   "cat": "Prospects",
+   "desc": "At 6-foot-4 with mobility and a +42 rating across 51 games, sixth-round pick Parker Alcos has quietly become one of Vancouver’s more intriguing defensive bets",
+   "img": "https://static.wixstatic.com/media/632f22_bf91b8ad98cd4d68adf3349a3d825636~mv2.jpg/v1/fit/w_1000,h_936,al_c,q_80/file.png"
+  },
+  {
+   "title": "Prospect Profiles: Anthony Romani",
+   "url": "https://www.nuckstalk.com/post/prospect-profiles-anthony-romani",
+   "date": "2026-02-24T22:06:33Z",
+   "cat": "Prospects",
+   "desc": "Anthony Romani is emerging as a legitimate Canucks prospect, showcasing his elite release and scoring touch at Michigan State while developing into a potential middle-six NHL winger.",
+   "img": "https://static.wixstatic.com/media/632f22_17ffaca07d4842b295e3254e1b36056a~mv2.jpg/v1/fit/w_1000,h_800,al_c,q_80/file.png"
+  },
+  {
+   "title": "Prospect Profiles: Alexei Medvedev",
+   "url": "https://www.nuckstalk.com/post/prospect-profiles-alexei-medvedev",
+   "date": "2026-01-15T02:09:47Z",
+   "cat": "Prospects",
+   "desc": "Alexei Medvedev is the Canucks #1 goalie prospect",
+   "img": "https://static.wixstatic.com/media/632f22_9bc4afb1aa0e468db9e75d9bd41f0e85~mv2.jpg/v1/fit/w_960,h_700,al_c,q_80/file.png"
+  },
+  {
+   "title": "Prospect Profiles: Sawyer Mynio",
+   "url": "https://www.nuckstalk.com/post/prospect-profiles-sawyer-mynio",
+   "date": "2026-01-07T05:35:04Z",
+   "cat": "Prospects",
+   "desc": "Vancouver Canucks Sawyer Mynio, local kid, solid prospect!",
+   "img": "https://static.wixstatic.com/media/632f22_24e26c01d16b480da6dd10c91df2dddc~mv2.png/v1/fit/w_1000,h_720,al_c,q_80/file.png"
+  },
+  {
+   "title": "Prospect Profiles: Riley Patterson",
+   "url": "https://www.nuckstalk.com/post/prospect-profiles-riley-patterson-vancouver-canucks",
+   "date": "2026-01-06T02:33:51Z",
+   "cat": "Prospects",
+   "desc": "The Canucks have another Patterson! Sorta...",
+   "img": "https://static.wixstatic.com/media/632f22_7eb9d447ffa5485a97d3e6f939341994~mv2.png/v1/fit/w_1000,h_705,al_c,q_80/file.png"
+  },
+  {
+   "title": "Vancouver Canucks 2025 Draft Grades",
+   "url": "https://www.nuckstalk.com/post/vancouver-canucks-2025-draft-grades",
+   "date": "2025-06-30T02:02:31Z",
+   "cat": "Draft Recaps",
+   "desc": "Grades for every 2025 Vancouver Canucks draft pick!",
+   "img": "https://static.wixstatic.com/media/632f22_6b0a7fce88454c1aaecf84e5adb387f4~mv2.jpg/v1/fit/w_1000,h_1000,al_c,q_80/file.png"
+  },
+  {
+   "title": "Canucks Player Grades 2024-2025",
+   "url": "https://www.nuckstalk.com/post/canucks-player-grades-2024-2025",
+   "date": "2025-05-10T19:00:00Z",
+   "cat": "Player Grades",
+   "desc": "",
+   "img": "https://static.wixstatic.com/media/632f22_d528e213007644748819a46e89a51041~mv2.jpg/v1/fill/w_640,h_420,al_c,q_80/file.webp"
+  },
+  {
+   "title": "Free Agency Review 2023",
+   "url": "https://www.nuckstalk.com/post/free-agency-review-2023",
+   "date": "2023-07-24T19:00:00Z",
+   "cat": "Free Agency",
+   "desc": "",
+   "img": "https://static.wixstatic.com/media/632f22_9fed012e781a494389ea04819743a673~mv2.webp/v1/fill/w_640,h_420,al_c,q_80/file.webp"
+  },
+  {
+   "title": "Canucks Draft Class 2023",
+   "url": "https://www.nuckstalk.com/post/canucks-draft-class-2023",
+   "date": "2023-07-17T19:00:00Z",
+   "cat": "Draft Recaps",
+   "desc": "",
+   "img": "https://static.wixstatic.com/media/632f22_65d71517e66947ecb4a816dcd86d5996~mv2.jpg/v1/fill/w_640,h_420,al_c,q_80/file.webp"
+  },
+  {
+   "title": "Who Stays, Who Goes? 2023",
+   "url": "https://www.nuckstalk.com/post/who-stays-who-goes-2023",
+   "date": "2023-05-24T19:00:00Z",
+   "cat": "",
+   "desc": "",
+   "img": "https://static.wixstatic.com/media/632f22_926fb10c00c749f88cf7dacf0a7ab8bb~mv2.jpg/v1/fill/w_640,h_420,al_c,q_80/file.webp"
+  },
+  {
+   "title": "Player Grades 2022-2023",
+   "url": "https://www.nuckstalk.com/post/player-grades-2022-2023",
+   "date": "2023-04-18T19:00:00Z",
+   "cat": "Player Grades",
+   "desc": "",
+   "img": "https://static.wixstatic.com/media/632f22_8f628ff8b56147ef8bac28cf59453920~mv2.jpg/v1/fill/w_640,h_420,al_c,q_80/file.webp"
+  },
+  {
+   "title": "Resigning Andrei Kuzmenko",
+   "url": "https://www.nuckstalk.com/post/resigning-andrei-kuzmenko",
+   "date": "2022-11-21T19:00:00Z",
+   "cat": "",
+   "desc": "",
+   "img": "https://static.wixstatic.com/media/632f22_033958c4d43e446693516a32c2efdb89~mv2.webp/v1/fill/w_640,h_420,al_c,q_80/file.webp"
+  },
+  {
+   "title": "Breaking Down the J.T Miller Contract Extension",
+   "url": "https://www.nuckstalk.com/post/breaking-down-the-j-t-miller-contract-extension",
+   "date": "2022-09-05T19:00:00Z",
+   "cat": "",
+   "desc": "",
+   "img": "https://static.wixstatic.com/media/632f22_ac12e50f90a642f6aae8b362b431517c~mv2.jpg/v1/fill/w_640,h_420,al_c,q_80/file.webp"
+  },
+  {
+   "title": "Free Agency 2022 Review",
+   "url": "https://www.nuckstalk.com/post/free-agency-2022-review",
+   "date": "2022-08-09T19:00:00Z",
+   "cat": "Free Agency",
+   "desc": "",
+   "img": "https://static.wixstatic.com/media/632f22_115059934d1f493ab559201d29c109a8~mv2.png/v1/fill/w_640,h_420,al_c,q_80/file.webp"
+  },
+  {
+   "title": "Canucks Draft Class 2022",
+   "url": "https://www.nuckstalk.com/post/canucks-draft-class-2022",
+   "date": "2022-07-10T19:00:00Z",
+   "cat": "Draft Recaps",
+   "desc": "",
+   "img": "https://static.wixstatic.com/media/632f22_a748cb7e8d394813a7a7ed30907beea9~mv2.jpg/v1/fill/w_640,h_420,al_c,q_80/file.webp"
+  },
+  {
+   "title": "Player Grades 2021-2022",
+   "url": "https://www.nuckstalk.com/post/player-grades-2021-2022",
+   "date": "2022-05-11T19:00:00Z",
+   "cat": "Player Grades",
+   "desc": "",
+   "img": "https://static.wixstatic.com/media/632f22_40fdb5816fcf4529aaea376988fdb3c0~mv2.jpg/v1/fill/w_640,h_420,al_c,q_80/file.webp"
+  },
+  {
+   "title": "Grading Every Move by Alvin/Rutherford",
+   "url": "https://www.nuckstalk.com/post/grading-every-move-by-alvin-rutherford",
+   "date": "2022-04-06T19:00:00Z",
+   "cat": "",
+   "desc": "",
+   "img": "https://static.wixstatic.com/media/632f22_ad3253d96250443793ce916ac62303b0~mv2.jpg/v1/fill/w_640,h_420,al_c,q_80/file.webp"
+  },
+  {
+   "title": "Inking Brock Boeser Long-Term",
+   "url": "https://www.nuckstalk.com/post/inking-brock-boeser-long-term",
+   "date": "2022-03-14T19:00:00Z",
+   "cat": "",
+   "desc": "",
+   "img": "https://static.wixstatic.com/media/632f22_7936b38c314348ad91ff7adae81d486d~mv2.jpg/v1/fill/w_640,h_420,al_c,q_80/file.webp"
+  }
+ ]
+}

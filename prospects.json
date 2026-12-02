@@ -312,11 +312,11 @@
    "ep": 27,
    "team": "Lausanne HC",
    "lg": "NL",
-   "gp": 25,
+   "gp": 26,
    "g": 2,
    "a": 1,
    "tp": 3,
-   "ppg": 0.12,
+   "ppg": 0.11538461538461539,
    "pim": 52,
    "pm": -7
   }
@@ -386,6 +386,24 @@
   }
  },
  "watch": [
+  {
+   "date": "2026-12-02",
+   "items": [
+    {
+     "k": "S",
+     "name": "Basile Sansonnens",
+     "lg": "NL",
+     "dgp": 1,
+     "dg": 0,
+     "da": 0,
+     "dtp": 0,
+     "sgp": 26,
+     "sg": 2,
+     "sa": 1,
+     "stp": 3
+    }
+   ]
+  },
   {
    "date": "2026-12-01",
    "items": [
@@ -1148,62 +1166,6 @@
      "sg": 1,
      "sa": 5,
      "stp": 6
-    }
-   ]
-  },
-  {
-   "date": "2026-11-24",
-   "items": [
-    {
-     "k": "G",
-     "name": "Dmitri Ivchenko",
-     "lg": "MHL",
-     "dgp": 1,
-     "res": "W",
-     "gaa": 2.62,
-     "svp": ".905",
-     "sgp": 17,
-     "ga": 1,
-     "min": 60.0
-    },
-    {
-     "k": "S",
-     "name": "Basile Sansonnens",
-     "lg": "NL",
-     "dgp": 1,
-     "dg": 0,
-     "da": 0,
-     "dtp": 0,
-     "sgp": 23,
-     "sg": 2,
-     "sa": 1,
-     "stp": 3
-    },
-    {
-     "k": "S",
-     "name": "Matthew Perkins",
-     "lg": "NCAA",
-     "dgp": 1,
-     "dg": 2,
-     "da": 0,
-     "dtp": 2,
-     "sgp": 6,
-     "sg": 2,
-     "sa": 1,
-     "stp": 3
-    },
-    {
-     "k": "S",
-     "name": "Yaroslav Bryzgalov",
-     "lg": "WHL",
-     "dgp": 1,
-     "dg": 0,
-     "da": 2,
-     "dtp": 2,
-     "sgp": 21,
-     "sg": 6,
-     "sa": 11,
-     "stp": 17
     }
    ]
   }

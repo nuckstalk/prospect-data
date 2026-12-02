@@ -68,9 +68,9 @@
    "lg": "WHL",
    "gp": 24,
    "g": 6,
-   "a": 14,
-   "tp": 20,
-   "ppg": 0.8333333333333334,
+   "a": 15,
+   "tp": 21,
+   "ppg": 0.875,
    "pim": 22,
    "pm": 10
   },
@@ -395,12 +395,38 @@
      "lg": "WHL",
      "dgp": 1,
      "dg": 0,
-     "da": 1,
-     "dtp": 1,
+     "da": 2,
+     "dtp": 2,
      "sgp": 24,
      "sg": 6,
-     "sa": 14,
-     "stp": 20
+     "sa": 15,
+     "stp": 21
+    },
+    {
+     "k": "S",
+     "name": "Kirill Kudryavtsev",
+     "lg": "NHL",
+     "dgp": 1,
+     "dg": 0,
+     "da": 0,
+     "dtp": 0,
+     "sgp": 1,
+     "sg": 0,
+     "sa": 0,
+     "stp": 0
+    },
+    {
+     "k": "S",
+     "name": "Ty Mueller",
+     "lg": "NHL",
+     "dgp": 1,
+     "dg": 0,
+     "da": 0,
+     "dtp": 0,
+     "sgp": 6,
+     "sg": 0,
+     "sa": 0,
+     "stp": 0
     }
    ]
   },
@@ -1181,9 +1207,5 @@
     }
    ]
   }
- ],
- "status": {
-  "msg": "FETCH FAILED: urllib: HTTP Error 403: Forbidden; chrome: HTTP 403; safari: HTTP 403; edge: HTTP 403",
-  "at": "2026-12-02T03:45Z"
- }
+ ]
 }

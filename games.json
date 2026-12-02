@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-02T00:15:29Z",
+ "updated": "2026-12-02T02:45:18Z",
  "results": [
+  {
+   "opp": "Washington Capitals",
+   "abbr": "WSH",
+   "home": false,
+   "date": "Dec 1",
+   "us": 0,
+   "them": 3,
+   "res": "L"
+  },
   {
    "opp": "Boston Bruins",
    "abbr": "BOS",
@@ -16,15 +25,6 @@
    "home": false,
    "date": "Nov 27",
    "us": 2,
-   "them": 5,
-   "res": "L"
-  },
-  {
-   "opp": "Detroit Red Wings",
-   "abbr": "DET",
-   "home": false,
-   "date": "Nov 25",
-   "us": 1,
    "them": 5,
    "res": "L"
   }

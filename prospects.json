@@ -66,13 +66,13 @@
    "ep": 6,
    "team": "Medicine Hat Tigers",
    "lg": "WHL",
-   "gp": 23,
+   "gp": 24,
    "g": 6,
-   "a": 13,
-   "tp": 19,
-   "ppg": 0.8260869565217391,
+   "a": 14,
+   "tp": 20,
+   "ppg": 0.8333333333333334,
    "pim": 22,
-   "pm": 9
+   "pm": 10
   },
   "Brooks Rogowski": {
    "ep": 7,
@@ -386,6 +386,24 @@
   }
  },
  "watch": [
+  {
+   "date": "2026-12-01",
+   "items": [
+    {
+     "k": "S",
+     "name": "Yaroslav Bryzgalov",
+     "lg": "WHL",
+     "dgp": 1,
+     "dg": 0,
+     "da": 1,
+     "dtp": 1,
+     "sgp": 24,
+     "sg": 6,
+     "sa": 14,
+     "stp": 20
+    }
+   ]
+  },
   {
    "date": "2026-11-29",
    "items": [
@@ -1160,76 +1178,6 @@
      "sg": 6,
      "sa": 11,
      "stp": 17
-    }
-   ]
-  },
-  {
-   "date": "2026-11-22",
-   "items": [
-    {
-     "k": "S",
-     "name": "Basile Sansonnens",
-     "lg": "NL",
-     "dgp": 1,
-     "dg": 0,
-     "da": 0,
-     "dtp": 0,
-     "sgp": 22,
-     "sg": 2,
-     "sa": 1,
-     "stp": 3
-    },
-    {
-     "k": "S",
-     "name": "Yaroslav Bryzgalov",
-     "lg": "WHL",
-     "dgp": 1,
-     "dg": 0,
-     "da": 1,
-     "dtp": 1,
-     "sgp": 20,
-     "sg": 6,
-     "sa": 9,
-     "stp": 15
-    },
-    {
-     "k": "S",
-     "name": "Adam Novotný",
-     "lg": "OHL",
-     "dgp": 1,
-     "dg": 1,
-     "da": 0,
-     "dtp": 1,
-     "sgp": 23,
-     "sg": 16,
-     "sa": 14,
-     "stp": 30
-    },
-    {
-     "k": "S",
-     "name": "Brooks Rogowski",
-     "lg": "OHL",
-     "dgp": 1,
-     "dg": 0,
-     "da": 0,
-     "dtp": 0,
-     "sgp": 21,
-     "sg": 5,
-     "sa": 16,
-     "stp": 21
-    },
-    {
-     "k": "S",
-     "name": "Ty Mueller",
-     "lg": "NHL",
-     "dgp": 1,
-     "dg": 0,
-     "da": 0,
-     "dtp": 0,
-     "sgp": 2,
-     "sg": 0,
-     "sa": 0,
-     "stp": 0
     }
    ]
   }

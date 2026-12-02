@@ -6736,7 +6736,7 @@
    "diff": -6,
    "l10": "4-6-0",
    "strk": "1-0-0-0",
-   "lseq": 21,
+   "lseq": 22,
    "cseq": 11,
    "dseq": 6
   },
@@ -6756,8 +6756,8 @@
    "diff": -4,
    "l10": "3-5-2",
    "strk": "0-2-2-0",
-   "lseq": 22,
-   "cseq": 11,
+   "lseq": 23,
+   "cseq": 12,
    "dseq": 8
   },
   {
@@ -6781,6 +6781,26 @@
    "dseq": 5
   },
   {
+   "abbr": "CHI",
+   "name": "Chicago Wolves",
+   "nick": "Wolves",
+   "div": "Central",
+   "conf": "Western",
+   "gp": 21,
+   "w": 10,
+   "l": 10,
+   "otl": 1,
+   "pts": 21,
+   "gf": 60,
+   "ga": 73,
+   "diff": -13,
+   "l10": "5-5-0",
+   "strk": "2-0-0-0",
+   "lseq": 21,
+   "cseq": 11,
+   "dseq": 4
+  },
+  {
    "abbr": "TEX",
    "name": "Texas Stars",
    "nick": "Stars",
@@ -6796,29 +6816,9 @@
    "diff": -22,
    "l10": "5-4-1",
    "strk": "0-2-0-0",
-   "lseq": 27,
-   "cseq": 14,
-   "dseq": 6
-  },
-  {
-   "abbr": "CHI",
-   "name": "Chicago Wolves",
-   "nick": "Wolves",
-   "div": "Central",
-   "conf": "Western",
-   "gp": 20,
-   "w": 9,
-   "l": 10,
-   "otl": 1,
-   "pts": 19,
-   "gf": 60,
-   "ga": 73,
-   "diff": -13,
-   "l10": "4-6-0",
-   "strk": "1-0-0-0",
-   "lseq": 23,
-   "cseq": 12,
-   "dseq": 4
+   "lseq": 26,
+   "cseq": 13,
+   "dseq": 5
   },
   {
    "abbr": "IA",
@@ -6826,19 +6826,19 @@
    "nick": "Wild",
    "div": "Central",
    "conf": "Western",
-   "gp": 22,
+   "gp": 23,
    "w": 8,
-   "l": 11,
+   "l": 12,
    "otl": 3,
    "pts": 19,
    "gf": 57,
    "ga": 72,
    "diff": -15,
-   "l10": "5-5-0",
-   "strk": "0-1-0-0",
-   "lseq": 26,
-   "cseq": 13,
-   "dseq": 5
+   "l10": "4-6-0",
+   "strk": "0-2-0-0",
+   "lseq": 27,
+   "cseq": 14,
+   "dseq": 6
   },
   {
    "abbr": "CLE",
@@ -6984,11 +6984,11 @@
  "team": {
   "gf": {
    "v": 2.95,
-   "rank": 16
+   "rank": 15
   },
   "ga": {
    "v": 3.18,
-   "rank": 21
+   "rank": 22
   },
   "pt": {
    "v": 54.5,
@@ -7066,5 +7066,5 @@
    "home": true
   }
  ],
- "updated": "2026-12-02T03:45:19Z"
+ "updated": "2026-12-02T04:00:23Z"
 }

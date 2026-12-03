@@ -6566,19 +6566,19 @@
    "nick": "Wranglers",
    "div": "Pacific",
    "conf": "Western",
-   "gp": 23,
+   "gp": 24,
    "w": 13,
-   "l": 9,
+   "l": 10,
    "otl": 1,
    "pts": 27,
    "gf": 71,
    "ga": 67,
    "diff": 4,
    "l10": "6-3-1",
-   "strk": "1-0-0-0",
-   "lseq": 13,
-   "cseq": 7,
-   "dseq": 4
+   "strk": "0-1-0-0",
+   "lseq": 15,
+   "cseq": 9,
+   "dseq": 6
   },
   {
    "abbr": "HFD",
@@ -6599,6 +6599,26 @@
    "lseq": 16,
    "cseq": 7,
    "dseq": 3
+  },
+  {
+   "abbr": "ONT",
+   "name": "Ontario Reign",
+   "nick": "Reign",
+   "div": "Pacific",
+   "conf": "Western",
+   "gp": 23,
+   "w": 13,
+   "l": 9,
+   "otl": 1,
+   "pts": 27,
+   "gf": 70,
+   "ga": 67,
+   "diff": 3,
+   "l10": "8-2-0",
+   "strk": "1-0-0-0",
+   "lseq": 13,
+   "cseq": 7,
+   "dseq": 4
   },
   {
    "abbr": "UTC",
@@ -6636,9 +6656,9 @@
    "diff": 11,
    "l10": "6-3-1",
    "strk": "0-1-0-0",
-   "lseq": 15,
-   "cseq": 9,
-   "dseq": 6
+   "lseq": 14,
+   "cseq": 8,
+   "dseq": 5
   },
   {
    "abbr": "CLT",
@@ -6659,26 +6679,6 @@
    "lseq": 18,
    "cseq": 8,
    "dseq": 4
-  },
-  {
-   "abbr": "ONT",
-   "name": "Ontario Reign",
-   "nick": "Reign",
-   "div": "Pacific",
-   "conf": "Western",
-   "gp": 22,
-   "w": 12,
-   "l": 9,
-   "otl": 1,
-   "pts": 25,
-   "gf": 70,
-   "ga": 67,
-   "diff": 3,
-   "l10": "7-3-0",
-   "strk": "0-1-0-0",
-   "lseq": 14,
-   "cseq": 8,
-   "dseq": 5
   },
   {
    "abbr": "BEL",
@@ -7066,5 +7066,5 @@
    "home": true
   }
  ],
- "updated": "2026-12-03T05:45:21Z"
+ "updated": "2026-12-03T06:00:26Z"
 }

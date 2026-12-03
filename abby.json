@@ -6361,6 +6361,26 @@
    "dseq": 1
   },
   {
+   "abbr": "TUC",
+   "name": "Tucson Roadrunners",
+   "nick": "Roadrunners",
+   "div": "Pacific",
+   "conf": "Western",
+   "gp": 22,
+   "w": 16,
+   "l": 3,
+   "otl": 3,
+   "pts": 35,
+   "gf": 75,
+   "ga": 45,
+   "diff": 30,
+   "l10": "8-1-1",
+   "strk": "6-0-1-0",
+   "lseq": 1,
+   "cseq": 1,
+   "dseq": 1
+  },
+  {
    "abbr": "MB",
    "name": "Manitoba Moose",
    "nick": "Moose",
@@ -6379,26 +6399,6 @@
    "lseq": 6,
    "cseq": 4,
    "dseq": 2
-  },
-  {
-   "abbr": "TUC",
-   "name": "Tucson Roadrunners",
-   "nick": "Roadrunners",
-   "div": "Pacific",
-   "conf": "Western",
-   "gp": 21,
-   "w": 15,
-   "l": 3,
-   "otl": 3,
-   "pts": 33,
-   "gf": 75,
-   "ga": 45,
-   "diff": 30,
-   "l10": "8-1-1",
-   "strk": "5-0-1-0",
-   "lseq": 1,
-   "cseq": 1,
-   "dseq": 1
   },
   {
    "abbr": "LAV",
@@ -6426,17 +6426,17 @@
    "nick": "Firebirds",
    "div": "Pacific",
    "conf": "Western",
-   "gp": 23,
+   "gp": 24,
    "w": 13,
-   "l": 6,
+   "l": 7,
    "otl": 4,
    "pts": 30,
    "gf": 75,
    "ga": 74,
    "diff": 1,
-   "l10": "8-1-1",
-   "strk": "5-0-0-0",
-   "lseq": 10,
+   "l10": "8-2-0",
+   "strk": "0-1-0-0",
+   "lseq": 12,
    "cseq": 6,
    "dseq": 3
   },
@@ -6536,7 +6536,7 @@
    "diff": 14,
    "l10": "7-3-0",
    "strk": "2-0-0-0",
-   "lseq": 11,
+   "lseq": 10,
    "cseq": 5,
    "dseq": 1
   },
@@ -6556,7 +6556,7 @@
    "diff": 20,
    "l10": "8-2-0",
    "strk": "8-0-0-0",
-   "lseq": 12,
+   "lseq": 11,
    "cseq": 6,
    "dseq": 2
   },
@@ -6572,8 +6572,8 @@
    "otl": 1,
    "pts": 27,
    "gf": 71,
-   "ga": 65,
-   "diff": 6,
+   "ga": 67,
+   "diff": 4,
    "l10": "6-3-1",
    "strk": "1-0-0-0",
    "lseq": 13,
@@ -6671,9 +6671,9 @@
    "l": 9,
    "otl": 1,
    "pts": 25,
-   "gf": 68,
+   "gf": 70,
    "ga": 67,
-   "diff": 1,
+   "diff": 3,
    "l10": "7-3-0",
    "strk": "0-1-0-0",
    "lseq": 14,
@@ -6988,7 +6988,7 @@
   },
   "ga": {
    "v": 3.18,
-   "rank": 21
+   "rank": 22
   },
   "pt": {
    "v": 54.5,
@@ -7066,5 +7066,5 @@
    "home": true
   }
  ],
- "updated": "2026-12-03T05:30:17Z"
+ "updated": "2026-12-03T05:45:21Z"
 }

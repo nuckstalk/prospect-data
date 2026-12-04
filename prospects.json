@@ -30,11 +30,11 @@
    "ep": 3,
    "team": "Peterborough Petes",
    "lg": "OHL",
-   "gp": 25,
+   "gp": 26,
    "g": 17,
-   "a": 14,
-   "tp": 31,
-   "ppg": 1.24,
+   "a": 15,
+   "tp": 32,
+   "ppg": 1.2307692307692308,
    "pim": 16,
    "pm": 7
   },
@@ -345,12 +345,12 @@
   "Alexei Medvedev": {
    "team": "Peterborough Petes",
    "lg": "OHL",
-   "gp": 14,
-   "gaa": 2.89,
-   "svp": ".907",
+   "gp": 15,
+   "gaa": 2.97,
+   "svp": ".904",
    "so": 1,
    "rec": "8-4-2",
-   "toi": 831.42,
+   "toi": 848.47,
    "splits": [
     {
      "team": "London Knights",
@@ -365,12 +365,12 @@
     {
      "team": "Peterborough Petes",
      "lg": "OHL",
-     "gp": 6,
-     "gaa": 2.17,
-     "svp": ".929",
+     "gp": 7,
+     "gaa": 2.39,
+     "svp": ".921",
      "so": 1,
      "rec": "5-1-0",
-     "toi": 359.23
+     "toi": 376.28
     }
    ]
   },
@@ -386,6 +386,39 @@
   }
  },
  "watch": [
+  {
+   "date": "2026-12-03",
+   "items": [
+    {
+     "k": "S",
+     "name": "Adam Novotný",
+     "lg": "OHL",
+     "dgp": 1,
+     "dg": 0,
+     "da": 1,
+     "dtp": 1,
+     "sgp": 26,
+     "sg": 17,
+     "sa": 15,
+     "stp": 32
+    },
+    {
+     "k": "G",
+     "name": "Alexei Medvedev",
+     "lg": "OHL",
+     "dgp": 1,
+     "res": "",
+     "gaa": 2.97,
+     "svp": ".904",
+     "sgp": 15,
+     "rec0": "8-4-2",
+     "ga": 2,
+     "min": 17.1,
+     "bgaa": 2.89,
+     "btoi": 831.42
+    }
+   ]
+  },
   {
    "date": "2026-12-02",
    "items": [
@@ -1070,102 +1103,6 @@
      "sgp": 14,
      "ga": 3,
      "min": 60.0
-    }
-   ]
-  },
-  {
-   "date": "2026-11-25",
-   "items": [
-    {
-     "k": "S",
-     "name": "Gabriel Chiarot",
-     "lg": "OHL",
-     "dgp": 1,
-     "dg": 0,
-     "da": 0,
-     "dtp": 0,
-     "sgp": 9,
-     "sg": 2,
-     "sa": 3,
-     "stp": 5
-    },
-    {
-     "k": "S",
-     "name": "Ty Mueller",
-     "lg": "NHL",
-     "dgp": 1,
-     "dg": 0,
-     "da": 0,
-     "dtp": 0,
-     "sgp": 3,
-     "sg": 0,
-     "sa": 0,
-     "stp": 0
-    },
-    {
-     "k": "S",
-     "name": "Riley Patterson",
-     "lg": "AHL",
-     "dgp": 2,
-     "dg": 0,
-     "da": 0,
-     "dtp": 0,
-     "sgp": 20,
-     "sg": 6,
-     "sa": 5,
-     "stp": 11
-    },
-    {
-     "k": "S",
-     "name": "Sawyer Mynio",
-     "lg": "AHL",
-     "dgp": 2,
-     "dg": 0,
-     "da": 0,
-     "dtp": 0,
-     "sgp": 19,
-     "sg": 1,
-     "sa": 9,
-     "stp": 10
-    },
-    {
-     "k": "S",
-     "name": "Kirill Kudryavtsev",
-     "lg": "AHL",
-     "dgp": 2,
-     "dg": 0,
-     "da": 1,
-     "dtp": 1,
-     "sgp": 15,
-     "sg": 0,
-     "sa": 10,
-     "stp": 10
-    },
-    {
-     "k": "S",
-     "name": "Vilmer Alriksson",
-     "lg": "AHL",
-     "dgp": 2,
-     "dg": 0,
-     "da": 0,
-     "dtp": 0,
-     "sgp": 20,
-     "sg": 3,
-     "sa": 3,
-     "stp": 6
-    },
-    {
-     "k": "S",
-     "name": "Anri Ravinskis",
-     "lg": "AHL",
-     "dgp": 2,
-     "dg": 0,
-     "da": 0,
-     "dtp": 0,
-     "sgp": 17,
-     "sg": 1,
-     "sa": 5,
-     "stp": 6
     }
    ]
   }

@@ -312,11 +312,11 @@
    "ep": 27,
    "team": "Lausanne HC",
    "lg": "NL",
-   "gp": 26,
+   "gp": 27,
    "g": 2,
    "a": 1,
    "tp": 3,
-   "ppg": 0.11538461538461539,
+   "ppg": 0.1111111111111111,
    "pim": 52,
    "pm": -7
   }
@@ -386,6 +386,24 @@
   }
  },
  "watch": [
+  {
+   "date": "2026-12-04",
+   "items": [
+    {
+     "k": "S",
+     "name": "Basile Sansonnens",
+     "lg": "NL",
+     "dgp": 1,
+     "dg": 0,
+     "da": 0,
+     "dtp": 0,
+     "sgp": 27,
+     "sg": 2,
+     "sa": 1,
+     "stp": 3
+    }
+   ]
+  },
   {
    "date": "2026-12-03",
    "items": [
@@ -1060,61 +1078,6 @@
      "sg": 1,
      "sa": 1,
      "stp": 2
-    }
-   ]
-  },
-  {
-   "date": "2026-11-26",
-   "items": [
-    {
-     "k": "G",
-     "name": "Dmitri Ivchenko",
-     "lg": "MHL",
-     "dgp": 1,
-     "res": "OTL",
-     "gaa": 2.57,
-     "svp": ".905",
-     "sgp": 18,
-     "ga": 2,
-     "min": 65.0
-    },
-    {
-     "k": "S",
-     "name": "Samuel Eriksson",
-     "lg": "U20",
-     "dgp": 1,
-     "dg": 0,
-     "da": 0,
-     "dtp": 0,
-     "sgp": 23,
-     "sg": 1,
-     "sa": 1,
-     "stp": 2
-    },
-    {
-     "k": "S",
-     "name": "Adam Novotný",
-     "lg": "OHL",
-     "dgp": 1,
-     "dg": 1,
-     "da": 0,
-     "dtp": 1,
-     "sgp": 24,
-     "sg": 17,
-     "sa": 14,
-     "stp": 31
-    },
-    {
-     "k": "G",
-     "name": "Alexei Medvedev",
-     "lg": "OHL",
-     "dgp": 1,
-     "res": "W",
-     "gaa": 2.89,
-     "svp": ".907",
-     "sgp": 14,
-     "ga": 3,
-     "min": 60.0
     }
    ]
   }

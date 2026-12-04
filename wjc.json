@@ -1,0 +1,43 @@
+{
+ "_howto": "Edit only the status of each player (CONFIRMED, PROJECTED, POTENTIAL, PRELIM ROSTER or CUT). Everything else is filled in by the update script during the tournament.",
+ "title": "World Juniors 2027",
+ "host": "Edmonton & Red Deer",
+ "dates": "Dec 26 - Jan 5",
+ "end": "2027-01-06T12:00:00Z",
+ "players": [
+  {"name": "Caleb Malhotra", "c": "CAN", "club": "Boston Univ. (NCAA)", "status": "PROJECTED", "gp": null, "g": null, "a": null, "lastGame": ""},
+  {"name": "Braeden Cootes", "c": "CAN", "club": "Abbotsford (AHL)", "status": "PROJECTED", "gp": null, "g": null, "a": null, "lastGame": ""},
+  {"name": "Adam Novotný", "c": "CZE", "club": "Peterborough (OHL)", "status": "CONFIRMED", "gp": null, "g": null, "a": null, "lastGame": ""},
+  {"name": "Niklas Aaram-Olsen", "c": "NOR", "club": "Boston Univ. (NCAA)", "status": "CONFIRMED", "gp": null, "g": null, "a": null, "lastGame": ""},
+  {"name": "Brooks Rogowski", "c": "USA", "club": "Oshawa (OHL)", "status": "POTENTIAL", "gp": null, "g": null, "a": null, "lastGame": ""},
+  {"name": "Lucian Bernat", "c": "SVK", "club": "Owen Sound (OHL)", "status": "PRELIM ROSTER", "gp": null, "g": null, "a": null, "lastGame": ""}
+ ],
+ "groups": [
+  {"name": "Group A", "city": "Red Deer", "teams": ["USA", "SVK", "SWE", "FIN", "GER"]},
+  {"name": "Group B", "city": "Edmonton", "teams": ["CAN", "CZE", "NOR", "SUI", "LAT"]}
+ ],
+ "standings": null,
+ "games": [
+  {"date": "2026-12-26", "time": "12:00 PM", "utc": "2026-12-26T19:00:00Z", "a": "CZE", "b": "NOR", "group": "B", "city": "Edmonton", "sa": null, "sb": null, "status": ""},
+  {"date": "2026-12-26", "time": "2:30 PM", "utc": "2026-12-26T21:30:00Z", "a": "SWE", "b": "FIN", "group": "A", "city": "Red Deer", "sa": null, "sb": null, "status": ""},
+  {"date": "2026-12-26", "time": "5:00 PM", "utc": "2026-12-27T00:00:00Z", "a": "CAN", "b": "SUI", "group": "B", "city": "Edmonton", "sa": null, "sb": null, "status": ""},
+  {"date": "2026-12-26", "time": "7:30 PM", "utc": "2026-12-27T02:30:00Z", "a": "USA", "b": "GER", "group": "A", "city": "Red Deer", "sa": null, "sb": null, "status": ""},
+  {"date": "2026-12-27", "time": "12:00 PM", "utc": "2026-12-27T19:00:00Z", "a": "LAT", "b": "CZE", "group": "B", "city": "Edmonton", "sa": null, "sb": null, "status": ""},
+  {"date": "2026-12-27", "time": "2:30 PM", "utc": "2026-12-27T21:30:00Z", "a": "SVK", "b": "SWE", "group": "A", "city": "Red Deer", "sa": null, "sb": null, "status": ""},
+  {"date": "2026-12-27", "time": "5:00 PM", "utc": "2026-12-28T00:00:00Z", "a": "SUI", "b": "NOR", "group": "B", "city": "Edmonton", "sa": null, "sb": null, "status": ""},
+  {"date": "2026-12-27", "time": "7:30 PM", "utc": "2026-12-28T02:30:00Z", "a": "GER", "b": "FIN", "group": "A", "city": "Red Deer", "sa": null, "sb": null, "status": ""},
+  {"date": "2026-12-28", "time": "2:30 PM", "utc": "2026-12-28T21:30:00Z", "a": "SVK", "b": "USA", "group": "A", "city": "Red Deer", "sa": null, "sb": null, "status": ""},
+  {"date": "2026-12-28", "time": "5:00 PM", "utc": "2026-12-29T00:00:00Z", "a": "CAN", "b": "LAT", "group": "B", "city": "Edmonton", "sa": null, "sb": null, "status": ""},
+  {"date": "2026-12-29", "time": "12:00 PM", "utc": "2026-12-29T19:00:00Z", "a": "SUI", "b": "CZE", "group": "B", "city": "Edmonton", "sa": null, "sb": null, "status": ""},
+  {"date": "2026-12-29", "time": "2:30 PM", "utc": "2026-12-29T21:30:00Z", "a": "FIN", "b": "USA", "group": "A", "city": "Red Deer", "sa": null, "sb": null, "status": ""},
+  {"date": "2026-12-29", "time": "5:00 PM", "utc": "2026-12-30T00:00:00Z", "a": "NOR", "b": "CAN", "group": "B", "city": "Edmonton", "sa": null, "sb": null, "status": ""},
+  {"date": "2026-12-29", "time": "7:30 PM", "utc": "2026-12-30T02:30:00Z", "a": "SWE", "b": "GER", "group": "A", "city": "Red Deer", "sa": null, "sb": null, "status": ""},
+  {"date": "2026-12-30", "time": "1:00 PM", "utc": "2026-12-30T20:00:00Z", "a": "NOR", "b": "LAT", "group": "B", "city": "Edmonton", "sa": null, "sb": null, "status": ""},
+  {"date": "2026-12-30", "time": "4:30 PM", "utc": "2026-12-30T23:30:00Z", "a": "GER", "b": "SVK", "group": "A", "city": "Red Deer", "sa": null, "sb": null, "status": ""},
+  {"date": "2026-12-31", "time": "12:00 PM", "utc": "2026-12-31T19:00:00Z", "a": "LAT", "b": "SUI", "group": "B", "city": "Edmonton", "sa": null, "sb": null, "status": ""},
+  {"date": "2026-12-31", "time": "2:30 PM", "utc": "2026-12-31T21:30:00Z", "a": "FIN", "b": "SVK", "group": "A", "city": "Red Deer", "sa": null, "sb": null, "status": ""},
+  {"date": "2026-12-31", "time": "5:00 PM", "utc": "2027-01-01T00:00:00Z", "a": "CZE", "b": "CAN", "group": "B", "city": "Edmonton", "sa": null, "sb": null, "status": ""},
+  {"date": "2026-12-31", "time": "7:30 PM", "utc": "2027-01-01T02:30:00Z", "a": "USA", "b": "SWE", "group": "A", "city": "Red Deer", "sa": null, "sb": null, "status": ""}
+ ],
+ "finals": null
+}

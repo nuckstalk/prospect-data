@@ -1,0 +1,810 @@
+{
+ "_howto": "Hand-kept list of every Canucks contract. Who is on the NHL roster comes from the NHL feed automatically; 'nhl': true is only a backup if that feed is down. Change 'ir' to true/false when a player goes on or comes off injured reserve.",
+ "season": "2026-27",
+ "ceiling": 104000000,
+ "floor": 76900000,
+ "years": [
+  "2026-27",
+  "2027-28",
+  "2028-29",
+  "2029-30",
+  "2030-31"
+ ],
+ "players": [
+  {
+   "name": "Elias Pettersson",
+   "pos": "C",
+   "grp": "F",
+   "nhl": true,
+   "cap": {
+    "2026-27": 11600000,
+    "2027-28": 11600000,
+    "2028-29": 11600000,
+    "2029-30": 11600000,
+    "2030-31": 11600000,
+    "2031-32": 11600000
+   },
+   "then": "UFA",
+   "type": "Standard",
+   "clause": "NMC",
+   "ir": true
+  },
+  {
+   "name": "Brock Boeser",
+   "pos": "RW",
+   "grp": "F",
+   "nhl": true,
+   "cap": {
+    "2026-27": 7250000,
+    "2027-28": 7250000,
+    "2028-29": 7250000,
+    "2029-30": 7250000,
+    "2030-31": 7250000,
+    "2031-32": 7250000
+   },
+   "then": "UFA",
+   "type": "Standard",
+   "clause": "NMC"
+  },
+  {
+   "name": "Jake DeBrusk",
+   "pos": "LW",
+   "grp": "F",
+   "nhl": true,
+   "cap": {
+    "2026-27": 5500000,
+    "2027-28": 5500000,
+    "2028-29": 5500000,
+    "2029-30": 5500000,
+    "2030-31": 5500000
+   },
+   "then": "UFA",
+   "type": "Standard",
+   "clause": "M-NTC"
+  },
+  {
+   "name": "Marco Rossi",
+   "pos": "C",
+   "grp": "F",
+   "nhl": true,
+   "cap": {
+    "2026-27": 5000000,
+    "2027-28": 5000000
+   },
+   "then": "RFA",
+   "type": "Standard"
+  },
+  {
+   "name": "Filip Chytil",
+   "pos": "C",
+   "grp": "F",
+   "nhl": true,
+   "cap": {
+    "2026-27": 4437500
+   },
+   "then": "UFA",
+   "type": "Standard",
+   "ir": true
+  },
+  {
+   "name": "Brendan Gallagher",
+   "pos": "RW",
+   "grp": "F",
+   "nhl": true,
+   "cap": {
+    "2026-27": 3250000
+   },
+   "then": "UFA",
+   "type": "Standard",
+   "clause": "NMC",
+   "ir": true,
+   "note": "Montreal retains 50% of his $6.5M cap hit"
+  },
+  {
+   "name": "Drew O'Connor",
+   "pos": "LW",
+   "grp": "F",
+   "nhl": true,
+   "cap": {
+    "2026-27": 2500000
+   },
+   "then": "UFA",
+   "type": "Standard",
+   "clause": "M-NTC"
+  },
+  {
+   "name": "Linus Karlsson",
+   "pos": "RW",
+   "grp": "F",
+   "nhl": true,
+   "cap": {
+    "2026-27": 2250000,
+    "2027-28": 2250000
+   },
+   "then": "UFA",
+   "type": "Standard"
+  },
+  {
+   "name": "Paul Cotter",
+   "pos": "LW",
+   "grp": "F",
+   "nhl": true,
+   "cap": {
+    "2026-27": 2150000
+   },
+   "then": "UFA",
+   "type": "Standard"
+  },
+  {
+   "name": "Ty Mueller",
+   "pos": "C",
+   "grp": "F",
+   "nhl": true,
+   "cap": {
+    "2026-27": 945000
+   },
+   "then": "RFA",
+   "type": "ELC"
+  },
+  {
+   "name": "Jonathan Lekkerimäki",
+   "pos": "RW",
+   "grp": "F",
+   "nhl": true,
+   "cap": {
+    "2026-27": 918333
+   },
+   "then": "RFA",
+   "type": "ELC"
+  },
+  {
+   "name": "Liam Öhgren",
+   "pos": "LW",
+   "grp": "F",
+   "nhl": true,
+   "cap": {
+    "2026-27": 886667
+   },
+   "then": "RFA",
+   "type": "ELC"
+  },
+  {
+   "name": "Arshdeep Bains",
+   "pos": "LW",
+   "grp": "F",
+   "nhl": true,
+   "cap": {
+    "2026-27": 850000
+   },
+   "then": "UFA",
+   "type": "Standard"
+  },
+  {
+   "name": "Jacob Quillan",
+   "pos": "C",
+   "grp": "F",
+   "nhl": true,
+   "cap": {
+    "2026-27": 850000
+   },
+   "then": "UFA",
+   "type": "Standard"
+  },
+  {
+   "name": "Chase Wouters",
+   "pos": "C",
+   "grp": "F",
+   "nhl": true,
+   "cap": {
+    "2026-27": 850000
+   },
+   "then": "UFA",
+   "type": "Standard"
+  },
+  {
+   "name": "Cole Reinhardt",
+   "pos": "RW",
+   "grp": "F",
+   "nhl": true,
+   "cap": {
+    "2026-27": 812500
+   },
+   "then": "UFA",
+   "type": "Standard"
+  },
+  {
+   "name": "Filip Hronek",
+   "pos": "D",
+   "grp": "D",
+   "nhl": true,
+   "cap": {
+    "2026-27": 7250000,
+    "2027-28": 7250000,
+    "2028-29": 7250000,
+    "2029-30": 7250000,
+    "2030-31": 7250000,
+    "2031-32": 7250000
+   },
+   "then": "UFA",
+   "type": "Standard",
+   "clause": "M-NTC"
+  },
+  {
+   "name": "Jamie Oleksiak",
+   "pos": "D",
+   "grp": "D",
+   "nhl": true,
+   "cap": {
+    "2026-27": 5000000,
+    "2027-28": 5000000
+   },
+   "then": "UFA",
+   "type": "Standard",
+   "clause": "M-NTC"
+  },
+  {
+   "name": "Luke Schenn",
+   "pos": "D",
+   "grp": "D",
+   "nhl": true,
+   "cap": {
+    "2026-27": 2250000
+   },
+   "then": "UFA",
+   "type": "Standard",
+   "clause": "NMC"
+  },
+  {
+   "name": "Tom Willander",
+   "pos": "D",
+   "grp": "D",
+   "nhl": true,
+   "cap": {
+    "2026-27": 972500,
+    "2027-28": 972500
+   },
+   "then": "RFA",
+   "type": "ELC"
+  },
+  {
+   "name": "Zeev Buium",
+   "pos": "D",
+   "grp": "D",
+   "nhl": true,
+   "cap": {
+    "2026-27": 966667,
+    "2027-28": 9380000,
+    "2028-29": 9380000,
+    "2029-30": 9380000,
+    "2030-31": 9380000,
+    "2031-32": 9380000,
+    "2032-33": 9380000,
+    "2033-34": 9380000,
+    "2034-35": 9380000
+   },
+   "then": "UFA",
+   "type": "ELC",
+   "note": "8-year, $9.38M AAV extension starts in 2027-28 (NMC)"
+  },
+  {
+   "name": "Elias Pettersson",
+   "pos": "D",
+   "grp": "D",
+   "nhl": true,
+   "cap": {
+    "2026-27": 913333
+   },
+   "then": "RFA",
+   "type": "ELC"
+  },
+  {
+   "name": "Guillaume Brisebois",
+   "pos": "D",
+   "grp": "D",
+   "nhl": true,
+   "cap": {
+    "2026-27": 900000
+   },
+   "then": "UFA",
+   "type": "Standard",
+   "ir": true
+  },
+  {
+   "name": "Kirill Kudryavtsev",
+   "pos": "D",
+   "grp": "D",
+   "nhl": true,
+   "cap": {
+    "2026-27": 900000
+   },
+   "then": "RFA",
+   "type": "ELC"
+  },
+  {
+   "name": "Cameron Crotty",
+   "pos": "D",
+   "grp": "D",
+   "nhl": true,
+   "cap": {
+    "2026-27": 812500
+   },
+   "then": "UFA",
+   "type": "Standard"
+  },
+  {
+   "name": "Thatcher Demko",
+   "pos": "G",
+   "grp": "G",
+   "nhl": true,
+   "cap": {
+    "2026-27": 8500000,
+    "2027-28": 8500000,
+    "2028-29": 8500000
+   },
+   "then": "UFA",
+   "type": "Standard",
+   "clause": "NMC",
+   "ir": true
+  },
+  {
+   "name": "Kevin Lankinen",
+   "pos": "G",
+   "grp": "G",
+   "nhl": true,
+   "cap": {
+    "2026-27": 4500000,
+    "2027-28": 4500000,
+    "2028-29": 4500000,
+    "2029-30": 4500000
+   },
+   "then": "UFA",
+   "type": "Standard",
+   "clause": "NMC"
+  },
+  {
+   "name": "Leevi Meriläinen",
+   "pos": "G",
+   "grp": "G",
+   "nhl": true,
+   "cap": {
+    "2026-27": 1100000
+   },
+   "then": "RFA",
+   "type": "Standard"
+  },
+  {
+   "name": "Braeden Cootes",
+   "pos": "C",
+   "grp": "F",
+   "cap": {
+    "2026-27": 974167,
+    "2027-28": 974167,
+    "2028-29": 974167
+   },
+   "then": "RFA",
+   "type": "ELC"
+  },
+  {
+   "name": "Brandon Buhr",
+   "pos": "RW",
+   "grp": "F",
+   "cap": {
+    "2026-27": 975000
+   },
+   "then": "RFA",
+   "type": "ELC"
+  },
+  {
+   "name": "Riley Patterson",
+   "pos": "C",
+   "grp": "F",
+   "cap": {
+    "2026-27": 956667,
+    "2027-28": 956667,
+    "2028-29": 956667
+   },
+   "then": "RFA",
+   "type": "ELC"
+  },
+  {
+   "name": "Anri Ravinskis",
+   "pos": "RW",
+   "grp": "F",
+   "cap": {
+    "2026-27": 947500
+   },
+   "then": "RFA",
+   "type": "ELC"
+  },
+  {
+   "name": "Vilmer Alriksson",
+   "pos": "LW",
+   "grp": "F",
+   "cap": {
+    "2026-27": 931667,
+    "2027-28": 931667
+   },
+   "then": "RFA",
+   "type": "ELC"
+  },
+  {
+   "name": "Trey Fix-Wolansky",
+   "pos": "RW",
+   "grp": "F",
+   "cap": {
+    "2026-27": 900000
+   },
+   "then": "UFA",
+   "type": "Two-way"
+  },
+  {
+   "name": "Akil Thomas",
+   "pos": "C",
+   "grp": "F",
+   "cap": {
+    "2026-27": 900000
+   },
+   "then": "UFA",
+   "type": "Two-way"
+  },
+  {
+   "name": "Matthew Stienburg",
+   "pos": "C",
+   "grp": "F",
+   "cap": {
+    "2026-27": 850000
+   },
+   "then": "UFA",
+   "type": "Two-way"
+  },
+  {
+   "name": "Victor Mancini",
+   "pos": "D",
+   "grp": "D",
+   "cap": {
+    "2026-27": 1000000,
+    "2027-28": 1000000
+   },
+   "then": "RFA",
+   "type": "Standard"
+  },
+  {
+   "name": "Sawyer Mynio",
+   "pos": "D",
+   "grp": "D",
+   "cap": {
+    "2026-27": 906666,
+    "2027-28": 906666
+   },
+   "then": "RFA",
+   "type": "ELC"
+  },
+  {
+   "name": "Jimmy Schuldt",
+   "pos": "D",
+   "grp": "D",
+   "cap": {
+    "2026-27": 850000
+   },
+   "then": "UFA",
+   "type": "Two-way"
+  },
+  {
+   "name": "Cole Clayton",
+   "pos": "D",
+   "grp": "D",
+   "cap": {
+    "2026-27": 850000
+   },
+   "then": "UFA",
+   "type": "Two-way"
+  },
+  {
+   "name": "Jack Thompson",
+   "pos": "D",
+   "grp": "D",
+   "cap": {
+    "2026-27": 850000
+   },
+   "then": "UFA",
+   "type": "Two-way"
+  },
+  {
+   "name": "Aku Koskenvuo",
+   "pos": "G",
+   "grp": "G",
+   "cap": {
+    "2026-27": 925000
+   },
+   "then": "RFA",
+   "type": "ELC"
+  },
+  {
+   "name": "Ty Young",
+   "pos": "G",
+   "grp": "G",
+   "cap": {
+    "2026-27": 900000
+   },
+   "then": "RFA",
+   "type": "ELC"
+  },
+  {
+   "name": "Nikita Tolopilo",
+   "pos": "G",
+   "grp": "G",
+   "cap": {
+    "2026-27": 850000
+   },
+   "then": "UFA",
+   "type": "Two-way"
+  },
+  {
+   "name": "Adam Novotný",
+   "pos": "LW",
+   "grp": "F",
+   "cap": {
+    "2026-27": 1075000,
+    "2027-28": 1075000,
+    "2028-29": 1075000
+   },
+   "then": "RFA",
+   "type": "ELC",
+   "team": "Peterborough (OHL)",
+   "count50": false
+  },
+  {
+   "name": "Gabriel Chiarot",
+   "pos": "RW",
+   "grp": "F",
+   "cap": {
+    "2026-27": 950000,
+    "2027-28": 950000,
+    "2028-29": 950000
+   },
+   "then": "RFA",
+   "type": "ELC",
+   "team": "Kitchener (OHL)"
+  },
+  {
+   "name": "Alexei Medvedev",
+   "pos": "G",
+   "grp": "G",
+   "cap": {
+    "2026-27": 965000,
+    "2027-28": 965000,
+    "2028-29": 965000
+   },
+   "then": "RFA",
+   "type": "ELC",
+   "team": "Peterborough (OHL)",
+   "count50": false
+  },
+  {
+   "name": "MacKenzie MacEachern",
+   "pos": "LW",
+   "grp": "F",
+   "cap": {
+    "2026-27": 850000
+   },
+   "then": "UFA",
+   "type": "Standard"
+  }
+ ],
+ "dead": [
+  {
+   "name": "Tyler Myers",
+   "kind": "Retained salary",
+   "cap": {
+    "2026-27": 1500000
+   }
+  },
+  {
+   "name": "Oliver Ekman-Larsson",
+   "kind": "Buyout",
+   "cap": {
+    "2026-27": 4766667,
+    "2027-28": 2126667,
+    "2028-29": 2126667,
+    "2029-30": 2126667,
+    "2030-31": 2126667
+   }
+  }
+ ],
+ "ahl": [
+  {
+   "name": "Ben Berard",
+   "pos": "LW",
+   "term": "1 yr",
+   "through": "2026-27"
+  },
+  {
+   "name": "Austin Brimmer",
+   "pos": "RW",
+   "term": "1 yr",
+   "through": "2026-27"
+  },
+  {
+   "name": "Sean Chisholm",
+   "pos": "C",
+   "term": "1 yr",
+   "through": "2026-27"
+  },
+  {
+   "name": "Quinn Emerson",
+   "pos": "RW",
+   "term": "1 yr",
+   "through": "2026-27"
+  },
+  {
+   "name": "Kole Lind",
+   "pos": "RW",
+   "term": "1 yr",
+   "through": "2026-27"
+  },
+  {
+   "name": "Bennett Schimek",
+   "pos": "RW",
+   "term": "1 yr",
+   "through": "2026-27"
+  },
+  {
+   "name": "Ryan St. Louis",
+   "pos": "LW",
+   "term": "1 yr",
+   "through": "2026-27"
+  },
+  {
+   "name": "Cooper Walker",
+   "pos": "C",
+   "term": "1 yr",
+   "through": "2026-27"
+  },
+  {
+   "name": "Joe Arntsen",
+   "pos": "D",
+   "term": "1 yr",
+   "through": "2026-27"
+  },
+  {
+   "name": "Isaac Belliveau",
+   "pos": "D",
+   "term": "1 yr",
+   "through": "2026-27"
+  },
+  {
+   "name": "Tim Rego",
+   "pos": "D",
+   "term": "1 yr",
+   "through": "2026-27"
+  },
+  {
+   "name": "Gavin White",
+   "pos": "D",
+   "term": "1 yr",
+   "through": "2026-27"
+  },
+  {
+   "name": "Mitchell Weeks",
+   "pos": "G",
+   "term": "1 yr",
+   "through": "2026-27"
+  }
+ ],
+ "reserve": [
+  {
+   "name": "Caleb Malhotra",
+   "pos": "C",
+   "pick": "2026 R1 #3",
+   "sign": "Jun 1, 2030"
+  },
+  {
+   "name": "Brooks Rogowski",
+   "pos": "C",
+   "pick": "2026 R2 #33",
+   "sign": "Jun 1, 2030",
+   "ncaa": true
+  },
+  {
+   "name": "Niklas Aaram-Olsen",
+   "pos": "LW",
+   "pick": "2026 R2 #41",
+   "sign": "Jun 1, 2030"
+  },
+  {
+   "name": "Dmitri Ivchenko",
+   "pos": "G",
+   "pick": "2026 R3 #78",
+   "sign": "Indefinite (NTA)"
+  },
+  {
+   "name": "Yaroslav Bryzgalov",
+   "pos": "LW",
+   "pick": "2026 R4 #97",
+   "sign": "Jun 1, 2029",
+   "ncaa": true
+  },
+  {
+   "name": "Connor Davis",
+   "pos": "RW",
+   "pick": "2026 R5 #129",
+   "sign": "Jun 1, 2029",
+   "ncaa": true
+  },
+  {
+   "name": "Lucian Bernat",
+   "pos": "RW",
+   "pick": "2026 R6 #176",
+   "sign": "Jun 1, 2030"
+  },
+  {
+   "name": "Samuel Eriksson",
+   "pos": "D",
+   "pick": "2026 R6 #184",
+   "sign": "Jun 1, 2030"
+  },
+  {
+   "name": "Kieren Dervin",
+   "pos": "C",
+   "pick": "2025 R3 #65",
+   "sign": "Jun 1, 2029",
+   "ncaa": true
+  },
+  {
+   "name": "Wilson Björck",
+   "pos": "C",
+   "pick": "2025 R5 #143",
+   "sign": "Jun 1, 2029",
+   "ncaa": true
+  },
+  {
+   "name": "Matthew Lansing",
+   "pos": "C",
+   "pick": "2025 R7 #207",
+   "sign": "Jun 1, 2029",
+   "ncaa": true
+  },
+  {
+   "name": "Parker Alcos",
+   "pos": "D",
+   "pick": "2024 R6 #189",
+   "sign": "Jun 1, 2028",
+   "ncaa": true
+  },
+  {
+   "name": "Anthony Romani",
+   "pos": "C",
+   "pick": "2024 R6 #162",
+   "sign": "Jun 1, 2028",
+   "ncaa": true
+  },
+  {
+   "name": "Basile Sansonnens",
+   "pos": "D",
+   "pick": "2024 R7 #221",
+   "sign": "Jun 1, 2028"
+  },
+  {
+   "name": "Aiden Celebrini",
+   "pos": "D",
+   "pick": "2023 R6 #171",
+   "sign": "Jun 1, 2027",
+   "ncaa": true
+  },
+  {
+   "name": "Matthew Perkins",
+   "pos": "C",
+   "pick": "2023 R4 #119",
+   "sign": "Jun 1, 2027",
+   "ncaa": true
+  },
+  {
+   "name": "Daimon Gardner",
+   "pos": "C",
+   "pick": "2022 R4 #112",
+   "sign": "Jun 1, 2026",
+   "ncaa": true
+  }
+ ],
+ "updated": "Dec 5, 2026"
+}

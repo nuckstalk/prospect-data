@@ -180,13 +180,13 @@
    "ep": 14,
    "team": "Michigan State",
    "lg": "NCAA",
-   "gp": 13,
-   "g": 9,
+   "gp": 14,
+   "g": 11,
    "a": 6,
-   "tp": 15,
-   "ppg": 1.1538461538461537,
+   "tp": 17,
+   "ppg": 1.2142857142857142,
    "pim": 12,
-   "pm": 3
+   "pm": 4
   },
   "Sawyer Mynio": {
    "ep": 16,
@@ -264,13 +264,13 @@
    "ep": 22,
    "team": "Northeastern",
    "lg": "NCAA",
-   "gp": 7,
+   "gp": 8,
    "g": 2,
    "a": 1,
    "tp": 3,
-   "ppg": 0.42857142857142855,
+   "ppg": 0.375,
    "pim": 0,
-   "pm": 4
+   "pm": 3
   },
   "Aiden Celebrini": {
    "ep": 24,
@@ -349,7 +349,7 @@
    "gaa": 2.97,
    "svp": ".903",
    "so": 1,
-   "rec": "8-5-2",
+   "rec": "9-5-2",
    "toi": 948.18,
    "splits": [
     {
@@ -369,7 +369,7 @@
      "gaa": 2.52,
      "svp": ".917",
      "so": 1,
-     "rec": "5-2-0",
+     "rec": "6-2-0",
      "toi": 476.0
     }
    ]
@@ -406,10 +406,10 @@
      "k": "S",
      "name": "Anthony Romani",
      "lg": "NCAA",
-     "dgp": 1,
-     "dg": 2,
+     "dgp": 2,
+     "dg": 4,
      "da": 0,
-     "dtp": 2,
+     "dtp": 4,
      "sgp": 14,
      "sg": 11,
      "sa": 6,
@@ -472,15 +472,27 @@
      "name": "Alexei Medvedev",
      "lg": "OHL",
      "dgp": 1,
-     "res": "",
+     "res": "W",
      "gaa": 2.97,
      "svp": ".903",
      "sgp": 16,
-     "rec0": "8-5-2",
      "ga": 3,
      "min": 60.0,
      "bgaa": 2.97,
      "btoi": 888.18
+    },
+    {
+     "k": "S",
+     "name": "Matthew Perkins",
+     "lg": "NCAA",
+     "dgp": 1,
+     "dg": 0,
+     "da": 0,
+     "dtp": 0,
+     "sgp": 8,
+     "sg": 2,
+     "sa": 1,
+     "stp": 3
     }
    ]
   },

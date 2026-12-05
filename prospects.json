@@ -623,6 +623,32 @@
      "sg": 1,
      "sa": 5,
      "stp": 6
+    },
+    {
+     "k": "S",
+     "name": "Ty Mueller",
+     "lg": "NHL",
+     "dgp": 1,
+     "dg": 0,
+     "da": 1,
+     "dtp": 1,
+     "sgp": 7,
+     "sg": 0,
+     "sa": 1,
+     "stp": 1
+    },
+    {
+     "k": "S",
+     "name": "Kirill Kudryavtsev",
+     "lg": "NHL",
+     "dgp": 1,
+     "dg": 0,
+     "da": 0,
+     "dtp": 0,
+     "sgp": 2,
+     "sg": 0,
+     "sa": 0,
+     "stp": 0
     }
    ]
   },

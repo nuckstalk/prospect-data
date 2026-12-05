@@ -228,12 +228,12 @@
    "ep": 19,
    "team": "Colorado College",
    "lg": "NCAA",
-   "gp": 16,
+   "gp": 17,
    "g": 2,
    "a": 10,
    "tp": 12,
-   "ppg": 0.75,
-   "pim": 22,
+   "ppg": 0.7058823529411765,
+   "pim": 24,
    "pm": 4
   },
   "Samuel Eriksson": {
@@ -597,6 +597,19 @@
      "sg": 0,
      "sa": 0,
      "stp": 0
+    },
+    {
+     "k": "S",
+     "name": "Wilson Björck",
+     "lg": "NCAA",
+     "dgp": 1,
+     "dg": 0,
+     "da": 0,
+     "dtp": 0,
+     "sgp": 17,
+     "sg": 2,
+     "sa": 10,
+     "stp": 12
     }
    ]
   },

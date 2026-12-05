@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-05T02:15:16Z",
+ "updated": "2026-12-05T04:45:18Z",
  "results": [
+  {
+   "opp": "Buffalo Sabres",
+   "abbr": "BUF",
+   "home": true,
+   "date": "Dec 4",
+   "us": 4,
+   "them": 6,
+   "res": "L"
+  },
   {
    "opp": "Washington Capitals",
    "abbr": "WSH",
@@ -18,15 +27,6 @@
    "us": 3,
    "them": 4,
    "res": "OTL"
-  },
-  {
-   "opp": "Philadelphia Flyers",
-   "abbr": "PHI",
-   "home": false,
-   "date": "Nov 27",
-   "us": 2,
-   "them": 5,
-   "res": "L"
   }
  ],
  "upcoming": [

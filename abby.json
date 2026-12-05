@@ -6552,8 +6552,8 @@
    "otl": 0,
    "pts": 28,
    "gf": 77,
-   "ga": 57,
-   "diff": 20,
+   "ga": 58,
+   "diff": 19,
    "l10": "8-2-0",
    "strk": "8-0-0-0",
    "lseq": 11,
@@ -6911,9 +6911,9 @@
    "l": 8,
    "otl": 6,
    "pts": 18,
-   "gf": 48,
+   "gf": 49,
    "ga": 67,
-   "diff": -19,
+   "diff": -18,
    "l10": "3-4-0-3",
    "strk": "0-1-0-1",
    "lseq": 24,
@@ -7020,6 +7020,14 @@
    "opp": "Henderson Silver Knights",
    "home": true,
    "live": false
+  },
+  {
+   "iso": "2026-12-11T19:00:00-07:00",
+   "date": "Fri Dec 11",
+   "time": "7:00 PM PT",
+   "opp": "Bakersfield Condors",
+   "home": true,
+   "live": false
   }
  ],
  "upcoming": [
@@ -7066,5 +7074,5 @@
    "home": true
   }
  ],
- "updated": "2026-12-05T01:45:20Z"
+ "updated": "2026-12-05T02:00:20Z"
 }

@@ -768,6 +768,11 @@ if new_items:
         ex = next((x for x in day["items"] if x["name"] == it["name"]), None)
         if ex is None:
             day["items"].append(it)
+        elif it.get("sgp") is not None and ex.get("sgp") is not None and it["sgp"] <= ex["sgp"]:
+            # same game seen again: EliteProspects briefly showed his older season line, then this game came back.
+            # It is already counted today, so only refresh the season totals (never add the game a second time).
+            ex.update({k: v for k, v in it.items() if k in ("sgp", "sg", "sa", "stp", "gaa", "svp")})
+            print("watch: already counted, not added again:", it["name"], game_date)
         else:  # same player again today: add the new deltas, keep latest season totals
             for k in ("dgp", "dg", "da", "dtp", "ga", "so"):
                 if k in it: ex[k] = ex.get(k, 0) + it[k]
@@ -840,6 +845,23 @@ for d in watch:
                 gg = data["goalies"][it["name"]]
                 it["res"] = res; it["svp"] = gg["svp"]; it["gaa"] = gg["gaa"]; it.pop("rec0", None)
                 print("result filled in:", it["name"], res)
+# AHL skaters: EliteProspects sometimes counts an extra game - if the AHL log shows ONE game that date, trust the AHL (GP and points)
+for d in watch:
+    for it in d["items"]:
+        a = AHLS.get(norm(it["name"])) if it.get("k") == "S" and it.get("lg") == "AHL" else None
+        if a and a.get("log") and it.get("dgp", 1) > 1:
+            _h1 = [x for x in a["log"] if x and x[0] == d["date"]]
+            if len(_h1) == 1:
+                it["dgp"], it["dg"], it["da"], it["dtp"] = 1, _h1[0][1], _h1[0][2], _h1[0][1] + _h1[0][2]
+                print("AHL games played corrected:", it["name"], d["date"], "-> 1 GP")
+# one-off hand corrections to a skater's Prospect Watch line (confirmed from his game log): {(name, watch date): (GP, G, A)}
+SKATER_FIX = {("Anthony Romani", "2026-12-03"): (1, 1, 1), ("Anthony Romani", "2026-12-04"): (1, 2, 0)}
+for d in watch:
+    for it in d["items"]:
+        fx = SKATER_FIX.get((it["name"], d["date"]))
+        if fx and it.get("k") == "S" and (it.get("dgp"), it.get("dg"), it.get("da")) != fx:
+            it["dgp"], it["dg"], it["da"], it["dtp"] = fx[0], fx[1], fx[2], fx[1] + fx[2]
+            print("watch hand-corrected:", it["name"], d["date"], fx)
 # AHL goalies: make every logged game match the AHL game log (result + goals against) for that date
 for d in watch:
     for it in d["items"]:

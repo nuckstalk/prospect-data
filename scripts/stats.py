@@ -225,7 +225,24 @@ if season:
     except Exception as e:
         print("standings team stats skipped:", e)
 
+# ---- current NHL roster (for the Cap Tracker page: who is up with the Canucks right now, incl. injured players)
+roster = None
+try:
+    _r = get("https://api-web.nhle.com/v1/roster/VAN/current")
+    if _r and (_r.get("forwards") or _r.get("defensemen")):
+        roster = []
+        for grp, ps in (("F", _r.get("forwards", [])), ("D", _r.get("defensemen", [])), ("G", _r.get("goalies", []))):
+            for p in ps:
+                roster.append({"name": (nm(p.get("firstName")) + " " + nm(p.get("lastName"))).strip(), "id": p.get("id"), "pos": grp})
+        print("roster:", len(roster), "players")
+except Exception as e:
+    print("roster skipped:", e)
+if not roster:
+    try: roster = json.load(open("stats.json", encoding="utf-8")).get("roster")   # keep the last good roster
+    except Exception: roster = None
+
 data = {"season": season, "skaters": skaters, "goalies": goalies, "standings": standings, "team": team}
+if roster: data["roster"] = roster
 
 try:
     old = json.load(open("stats.json", encoding="utf-8"))

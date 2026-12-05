@@ -6391,8 +6391,8 @@
    "l": 3,
    "otl": 3,
    "pts": 35,
-   "gf": 76,
-   "ga": 48,
+   "gf": 77,
+   "ga": 49,
    "diff": 28,
    "l10": "8-1-1",
    "strk": "6-0-1-0",
@@ -6452,8 +6452,8 @@
    "otl": 4,
    "pts": 30,
    "gf": 77,
-   "ga": 76,
-   "diff": 1,
+   "ga": 77,
+   "diff": 0,
    "l10": "8-2-0",
    "strk": "0-1-0-0",
    "lseq": 11,
@@ -6571,9 +6571,9 @@
    "l": 10,
    "otl": 1,
    "pts": 27,
-   "gf": 73,
+   "gf": 74,
    "ga": 69,
-   "diff": 4,
+   "diff": 5,
    "l10": "6-3-1",
    "strk": "0-1-0-0",
    "lseq": 15,
@@ -6671,8 +6671,8 @@
    "l": 8,
    "otl": 4,
    "pts": 26,
-   "gf": 74,
-   "ga": 61,
+   "gf": 75,
+   "ga": 62,
    "diff": 13,
    "l10": "6-3-1",
    "strk": "0-1-0-0",
@@ -6801,6 +6801,26 @@
    "dseq": 6
   },
   {
+   "abbr": "SJ",
+   "name": "San Jose Barracuda",
+   "nick": "Barracuda",
+   "div": "Pacific",
+   "conf": "Western",
+   "gp": 24,
+   "w": 10,
+   "l": 14,
+   "otl": 0,
+   "pts": 20,
+   "gf": 68,
+   "ga": 89,
+   "diff": -21,
+   "l10": "4-6-0",
+   "strk": "2-0-0-0",
+   "lseq": 26,
+   "cseq": 13,
+   "dseq": 9
+  },
+  {
    "abbr": "HAM",
    "name": "Hamilton Hammers",
    "nick": "Hammers",
@@ -6846,19 +6866,19 @@
    "nick": "Stars",
    "div": "Central",
    "conf": "Western",
-   "gp": 24,
+   "gp": 25,
    "w": 8,
-   "l": 12,
+   "l": 13,
    "otl": 4,
    "pts": 20,
    "gf": 63,
    "ga": 86,
    "diff": -23,
-   "l10": "5-4-1",
-   "strk": "0-2-0-0",
-   "lseq": 26,
-   "cseq": 13,
-   "dseq": 5
+   "l10": "4-5-1",
+   "strk": "0-3-0-0",
+   "lseq": 29,
+   "cseq": 15,
+   "dseq": 6
   },
   {
    "abbr": "IA",
@@ -6878,7 +6898,7 @@
    "strk": "0-2-0-0",
    "lseq": 27,
    "cseq": 14,
-   "dseq": 6
+   "dseq": 5
   },
   {
    "abbr": "CLE",
@@ -6899,26 +6919,6 @@
    "lseq": 25,
    "cseq": 13,
    "dseq": 7
-  },
-  {
-   "abbr": "SJ",
-   "name": "San Jose Barracuda",
-   "nick": "Barracuda",
-   "div": "Pacific",
-   "conf": "Western",
-   "gp": 23,
-   "w": 9,
-   "l": 14,
-   "otl": 0,
-   "pts": 18,
-   "gf": 68,
-   "ga": 89,
-   "diff": -21,
-   "l10": "3-7-0",
-   "strk": "1-0-0-0",
-   "lseq": 29,
-   "cseq": 15,
-   "dseq": 9
   },
   {
    "abbr": "RFD",
@@ -6984,11 +6984,11 @@
  "team": {
   "gf": {
    "v": 2.95,
-   "rank": 17
+   "rank": 16
   },
   "ga": {
    "v": 3.18,
-   "rank": 22
+   "rank": 21
   },
   "pt": {
    "v": 54.5,
@@ -7074,5 +7074,5 @@
    "home": true
   }
  ],
- "updated": "2026-12-05T05:30:17Z"
+ "updated": "2026-12-05T05:45:17Z"
 }

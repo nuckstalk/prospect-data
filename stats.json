@@ -10043,5 +10043,147 @@
    "rank": 32
   }
  },
- "updated": "2026-12-05T06:30:16Z"
+ "roster": [
+  {
+   "name": "Arshdeep Bains",
+   "id": 8483395,
+   "pos": "F"
+  },
+  {
+   "name": "Brock Boeser",
+   "id": 8478444,
+   "pos": "F"
+  },
+  {
+   "name": "Filip Chytil",
+   "id": 8480078,
+   "pos": "F"
+  },
+  {
+   "name": "Paul Cotter",
+   "id": 8481032,
+   "pos": "F"
+  },
+  {
+   "name": "Jake DeBrusk",
+   "id": 8478498,
+   "pos": "F"
+  },
+  {
+   "name": "Brendan Gallagher",
+   "id": 8475848,
+   "pos": "F"
+  },
+  {
+   "name": "Linus Karlsson",
+   "id": 8481024,
+   "pos": "F"
+  },
+  {
+   "name": "Jonathan Lekkerimäki",
+   "id": 8483476,
+   "pos": "F"
+  },
+  {
+   "name": "Ty Mueller",
+   "id": 8484406,
+   "pos": "F"
+  },
+  {
+   "name": "Drew O'Connor",
+   "id": 8482055,
+   "pos": "F"
+  },
+  {
+   "name": "Liam Ohgren",
+   "id": 8483499,
+   "pos": "F"
+  },
+  {
+   "name": "Elias Pettersson",
+   "id": 8480012,
+   "pos": "F"
+  },
+  {
+   "name": "Jacob Quillan",
+   "id": 8484901,
+   "pos": "F"
+  },
+  {
+   "name": "Cole Reinhardt",
+   "id": 8481133,
+   "pos": "F"
+  },
+  {
+   "name": "Marco Rossi",
+   "id": 8482079,
+   "pos": "F"
+  },
+  {
+   "name": "Chase Wouters",
+   "id": 8481163,
+   "pos": "F"
+  },
+  {
+   "name": "Guillaume Brisebois",
+   "id": 8478465,
+   "pos": "D"
+  },
+  {
+   "name": "Zeev Buium",
+   "id": 8484798,
+   "pos": "D"
+  },
+  {
+   "name": "Cameron Crotty",
+   "id": 8480075,
+   "pos": "D"
+  },
+  {
+   "name": "Filip Hronek",
+   "id": 8479425,
+   "pos": "D"
+  },
+  {
+   "name": "Kirill Kudryavtsev",
+   "id": 8483467,
+   "pos": "D"
+  },
+  {
+   "name": "Jamie Oleksiak",
+   "id": 8476467,
+   "pos": "D"
+  },
+  {
+   "name": "Elias Pettersson",
+   "id": 8483678,
+   "pos": "D"
+  },
+  {
+   "name": "Luke Schenn",
+   "id": 8474568,
+   "pos": "D"
+  },
+  {
+   "name": "Tom Willander",
+   "id": 8484240,
+   "pos": "D"
+  },
+  {
+   "name": "Thatcher Demko",
+   "id": 8477967,
+   "pos": "G"
+  },
+  {
+   "name": "Kevin Lankinen",
+   "id": 8480947,
+   "pos": "G"
+  },
+  {
+   "name": "Leevi Meriläinen",
+   "id": 8482447,
+   "pos": "G"
+  }
+ ],
+ "updated": "2026-12-05T07:15:20Z"
 }

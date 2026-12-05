@@ -80,9 +80,9 @@
    "lg": "OHL",
    "gp": 24,
    "g": 5,
-   "a": 18,
-   "tp": 23,
-   "ppg": 0.9583333333333334,
+   "a": 17,
+   "tp": 22,
+   "ppg": 0.9166666666666666,
    "pim": 15,
    "pm": -1
   },
@@ -434,12 +434,12 @@
      "lg": "OHL",
      "dgp": 1,
      "dg": 0,
-     "da": 1,
-     "dtp": 1,
+     "da": 0,
+     "dtp": 0,
      "sgp": 24,
      "sg": 5,
-     "sa": 18,
-     "stp": 23
+     "sa": 17,
+     "stp": 22
     },
     {
      "k": "S",
@@ -1329,9 +1329,5 @@
     }
    ]
   }
- ],
- "status": {
-  "msg": "FETCH FAILED: urllib: HTTP Error 403: Forbidden; chrome: HTTP 403; safari: HTTP 403; edge: HTTP 403",
-  "at": "2026-12-05T07:30Z"
- }
+ ]
 }

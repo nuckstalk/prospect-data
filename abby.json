@@ -6361,6 +6361,26 @@
    "dseq": 1
   },
   {
+   "abbr": "MB",
+   "name": "Manitoba Moose",
+   "nick": "Moose",
+   "div": "Central",
+   "conf": "Western",
+   "gp": 27,
+   "w": 18,
+   "l": 8,
+   "otl": 1,
+   "pts": 37,
+   "gf": 91,
+   "ga": 70,
+   "diff": 21,
+   "l10": "7-2-1",
+   "strk": "2-0-0-0",
+   "lseq": 4,
+   "cseq": 4,
+   "dseq": 2
+  },
+  {
    "abbr": "TUC",
    "name": "Tucson Roadrunners",
    "nick": "Roadrunners",
@@ -6379,26 +6399,6 @@
    "lseq": 1,
    "cseq": 1,
    "dseq": 1
-  },
-  {
-   "abbr": "MB",
-   "name": "Manitoba Moose",
-   "nick": "Moose",
-   "div": "Central",
-   "conf": "Western",
-   "gp": 26,
-   "w": 17,
-   "l": 8,
-   "otl": 1,
-   "pts": 35,
-   "gf": 90,
-   "ga": 70,
-   "diff": 20,
-   "l10": "6-3-1",
-   "strk": "1-0-0-0",
-   "lseq": 6,
-   "cseq": 4,
-   "dseq": 2
   },
   {
    "abbr": "LAV",
@@ -6436,7 +6436,7 @@
    "diff": 20,
    "l10": "6-1-1-2",
    "strk": "5-0-0-2",
-   "lseq": 5,
+   "lseq": 6,
    "cseq": 2,
    "dseq": 2
   },
@@ -6636,7 +6636,7 @@
    "diff": 6,
    "l10": "5-4-1",
    "strk": "2-0-1-0",
-   "lseq": 4,
+   "lseq": 5,
    "cseq": 1,
    "dseq": 1
   },
@@ -6926,16 +6926,16 @@
    "nick": "IceHogs",
    "div": "Central",
    "conf": "Western",
-   "gp": 22,
+   "gp": 23,
    "w": 7,
-   "l": 14,
+   "l": 15,
    "otl": 1,
    "pts": 15,
    "gf": 53,
-   "ga": 79,
-   "diff": -26,
+   "ga": 80,
+   "diff": -27,
    "l10": "2-8-0",
-   "strk": "0-6-0-0",
+   "strk": "0-7-0-0",
    "lseq": 31,
    "cseq": 17,
    "dseq": 7
@@ -7074,5 +7074,5 @@
    "home": true
   }
  ],
- "updated": "2026-12-05T03:30:16Z"
+ "updated": "2026-12-05T03:45:16Z"
 }

@@ -6621,6 +6621,26 @@
    "dseq": 4
   },
   {
+   "abbr": "UTC",
+   "name": "Utica Comets",
+   "nick": "Comets",
+   "div": "North",
+   "conf": "Eastern",
+   "gp": 20,
+   "w": 13,
+   "l": 6,
+   "otl": 1,
+   "pts": 27,
+   "gf": 52,
+   "ga": 46,
+   "diff": 6,
+   "l10": "5-4-1",
+   "strk": "2-0-1-0",
+   "lseq": 4,
+   "cseq": 1,
+   "dseq": 1
+  },
+  {
    "abbr": "ONT",
    "name": "Ontario Reign",
    "nick": "Reign",
@@ -6639,26 +6659,6 @@
    "lseq": 13,
    "cseq": 7,
    "dseq": 4
-  },
-  {
-   "abbr": "UTC",
-   "name": "Utica Comets",
-   "nick": "Comets",
-   "div": "North",
-   "conf": "Eastern",
-   "gp": 19,
-   "w": 13,
-   "l": 6,
-   "otl": 0,
-   "pts": 26,
-   "gf": 52,
-   "ga": 46,
-   "diff": 6,
-   "l10": "6-4-0",
-   "strk": "2-0-0-0",
-   "lseq": 4,
-   "cseq": 1,
-   "dseq": 1
   },
   {
    "abbr": "SD",
@@ -6801,6 +6801,26 @@
    "dseq": 6
   },
   {
+   "abbr": "HAM",
+   "name": "Hamilton Hammers",
+   "nick": "Hammers",
+   "div": "North",
+   "conf": "Eastern",
+   "gp": 25,
+   "w": 9,
+   "l": 14,
+   "otl": 2,
+   "pts": 20,
+   "gf": 65,
+   "ga": 86,
+   "diff": -21,
+   "l10": "5-5-0",
+   "strk": "1-0-0-0",
+   "lseq": 28,
+   "cseq": 14,
+   "dseq": 8
+  },
+  {
    "abbr": "SPR",
    "name": "Springfield Thunderbirds",
    "nick": "Thunderbirds",
@@ -6881,26 +6901,6 @@
    "dseq": 7
   },
   {
-   "abbr": "HAM",
-   "name": "Hamilton Hammers",
-   "nick": "Hammers",
-   "div": "North",
-   "conf": "Eastern",
-   "gp": 24,
-   "w": 8,
-   "l": 14,
-   "otl": 2,
-   "pts": 18,
-   "gf": 65,
-   "ga": 86,
-   "diff": -21,
-   "l10": "5-5-0",
-   "strk": "0-1-0-0",
-   "lseq": 29,
-   "cseq": 14,
-   "dseq": 8
-  },
-  {
    "abbr": "SJ",
    "name": "San Jose Barracuda",
    "nick": "Barracuda",
@@ -6916,7 +6916,7 @@
    "diff": -22,
    "l10": "3-7-0",
    "strk": "1-0-0-0",
-   "lseq": 28,
+   "lseq": 29,
    "cseq": 15,
    "dseq": 9
   },
@@ -7074,5 +7074,5 @@
    "home": true
   }
  ],
- "updated": "2026-12-05T02:56:32Z"
+ "updated": "2026-12-05T03:00:20Z"
 }

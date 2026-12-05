@@ -67,12 +67,12 @@
    "team": "Medicine Hat Tigers",
    "lg": "WHL",
    "gp": 25,
-   "g": 6,
+   "g": 7,
    "a": 15,
-   "tp": 21,
-   "ppg": 0.84,
+   "tp": 22,
+   "ppg": 0.88,
    "pim": 22,
-   "pm": 11
+   "pm": 12
   },
   "Brooks Rogowski": {
    "ep": 7,
@@ -288,13 +288,13 @@
    "ep": 25,
    "team": "Minnesota State (Mankato)",
    "lg": "NCAA",
-   "gp": 13,
+   "gp": 14,
    "g": 0,
    "a": 0,
    "tp": 0,
    "ppg": 0,
    "pim": 2,
-   "pm": -4
+   "pm": -5
   },
   "Anri Ravinskis": {
    "ep": 26,
@@ -564,13 +564,26 @@
      "name": "Yaroslav Bryzgalov",
      "lg": "WHL",
      "dgp": 1,
+     "dg": 1,
+     "da": 0,
+     "dtp": 1,
+     "sgp": 25,
+     "sg": 7,
+     "sa": 15,
+     "stp": 22
+    },
+    {
+     "k": "S",
+     "name": "Daimon Gardner",
+     "lg": "NCAA",
+     "dgp": 1,
      "dg": 0,
      "da": 0,
      "dtp": 0,
-     "sgp": 25,
-     "sg": 6,
-     "sa": 15,
-     "stp": 21
+     "sgp": 14,
+     "sg": 0,
+     "sa": 0,
+     "stp": 0
     }
    ]
   },

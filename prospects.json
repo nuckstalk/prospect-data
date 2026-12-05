@@ -78,12 +78,12 @@
    "ep": 7,
    "team": "Oshawa Generals",
    "lg": "OHL",
-   "gp": 24,
+   "gp": 25,
    "g": 5,
-   "a": 17,
-   "tp": 22,
-   "ppg": 0.9166666666666666,
-   "pim": 15,
+   "a": 18,
+   "tp": 23,
+   "ppg": 0.92,
+   "pim": 17,
    "pm": -1
   },
   "Kieren Dervin": {
@@ -414,6 +414,19 @@
      "sg": 2,
      "sa": 1,
      "stp": 3
+    },
+    {
+     "k": "S",
+     "name": "Brooks Rogowski",
+     "lg": "OHL",
+     "dgp": 1,
+     "dg": 0,
+     "da": 1,
+     "dtp": 1,
+     "sgp": 25,
+     "sg": 5,
+     "sa": 18,
+     "stp": 23
     }
    ]
   },

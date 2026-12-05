@@ -2,6 +2,8 @@
  "_howto": "Hand-kept list of every Canucks contract. Who is on the NHL roster comes from the NHL feed automatically; 'nhl': true is only a backup if that feed is down. Change 'ir' to true/false when a player goes on or comes off injured reserve.",
  "season": "2026-27",
  "ceiling": 104000000,
+ "projected": 14420596,
+ "projectedAsOf": "Dec 5, 2026",
  "floor": 76900000,
  "years": [
   "2026-27",

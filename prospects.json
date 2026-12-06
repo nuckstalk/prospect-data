@@ -6,11 +6,11 @@
    "ep": 1,
    "team": "Abbotsford Canucks",
    "lg": "AHL",
-   "gp": 22,
+   "gp": 23,
    "g": 6,
    "a": 5,
    "tp": 11,
-   "ppg": 0.5,
+   "ppg": 0.4782608695652174,
    "pim": 8,
    "pm": 0
   },
@@ -90,13 +90,13 @@
    "ep": 8,
    "team": "Univ. of Michigan",
    "lg": "NCAA",
-   "gp": 8,
+   "gp": 9,
    "g": 0,
-   "a": 0,
-   "tp": 0,
-   "ppg": 0,
+   "a": 1,
+   "tp": 1,
+   "ppg": 0.1111111111111111,
    "pim": 6,
-   "pm": -2
+   "pm": -1
   },
   "Niklas Aaram-Olsen": {
    "ep": 9,
@@ -198,7 +198,7 @@
    "tp": 13,
    "ppg": 0.5909090909090909,
    "pim": 26,
-   "pm": -10
+   "pm": -11
   },
   "Kirill Kudryavtsev": {
    "ep": 17,
@@ -228,13 +228,13 @@
    "ep": 19,
    "team": "Colorado College",
    "lg": "NCAA",
-   "gp": 17,
-   "g": 2,
+   "gp": 18,
+   "g": 3,
    "a": 10,
-   "tp": 12,
-   "ppg": 0.7058823529411765,
+   "tp": 13,
+   "ppg": 0.7222222222222222,
    "pim": 24,
-   "pm": 4
+   "pm": 5
   },
   "Samuel Eriksson": {
    "ep": 20,
@@ -566,10 +566,36 @@
      "dg": 0,
      "da": 0,
      "dtp": 0,
-     "sgp": 22,
+     "sgp": 23,
      "sg": 6,
      "sa": 5,
      "stp": 11
+    },
+    {
+     "k": "S",
+     "name": "Kieren Dervin",
+     "lg": "NCAA",
+     "dgp": 1,
+     "dg": 0,
+     "da": 1,
+     "dtp": 1,
+     "sgp": 9,
+     "sg": 0,
+     "sa": 1,
+     "stp": 1
+    },
+    {
+     "k": "S",
+     "name": "Wilson Björck",
+     "lg": "NCAA",
+     "dgp": 1,
+     "dg": 1,
+     "da": 0,
+     "dtp": 1,
+     "sgp": 18,
+     "sg": 3,
+     "sa": 10,
+     "stp": 13
     }
    ]
   },

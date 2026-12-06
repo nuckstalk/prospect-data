@@ -240,11 +240,11 @@
    "ep": 20,
    "team": "Färjestad BK U20",
    "lg": "U20",
-   "gp": 25,
+   "gp": 26,
    "g": 1,
    "a": 1,
    "tp": 2,
-   "ppg": 0.08,
+   "ppg": 0.07692307692307693,
    "pim": 33,
    "pm": 6
   },
@@ -393,11 +393,11 @@
      "k": "S",
      "name": "Samuel Eriksson",
      "lg": "U20",
-     "dgp": 1,
+     "dgp": 2,
      "dg": 0,
      "da": 0,
      "dtp": 0,
-     "sgp": 25,
+     "sgp": 26,
      "sg": 1,
      "sa": 1,
      "stp": 2
@@ -1370,9 +1370,5 @@
     }
    ]
   }
- ],
- "status": {
-  "msg": "FETCH FAILED: urllib: HTTP Error 403: Forbidden; chrome: HTTP 403; safari: HTTP 403; edge: HTTP 403",
-  "at": "2026-12-06T14:15Z"
- }
+ ]
 }

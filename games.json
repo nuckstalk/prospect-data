@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-06T03:15:19Z",
+ "updated": "2026-12-06T05:45:17Z",
  "results": [
+  {
+   "opp": "Dallas Stars",
+   "abbr": "DAL",
+   "home": true,
+   "date": "Dec 5",
+   "us": 2,
+   "them": 5,
+   "res": "L"
+  },
   {
    "opp": "Buffalo Sabres",
    "abbr": "BUF",
@@ -18,15 +27,6 @@
    "us": 0,
    "them": 3,
    "res": "L"
-  },
-  {
-   "opp": "Boston Bruins",
-   "abbr": "BOS",
-   "home": false,
-   "date": "Nov 29",
-   "us": 3,
-   "them": 4,
-   "res": "OTL"
   }
  ],
  "upcoming": [

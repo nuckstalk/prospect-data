@@ -168,13 +168,13 @@
    "ep": 13,
    "team": "Quinnipiac Univ.",
    "lg": "NCAA",
-   "gp": 7,
-   "g": 2,
-   "a": 3,
-   "tp": 5,
-   "ppg": 0.7142857142857143,
+   "gp": 8,
+   "g": 3,
+   "a": 4,
+   "tp": 7,
+   "ppg": 0.875,
    "pim": 2,
-   "pm": 5
+   "pm": 8
   },
   "Anthony Romani": {
    "ep": 14,
@@ -216,13 +216,13 @@
    "ep": 18,
    "team": "Quinnipiac",
    "lg": "NCAA",
-   "gp": 15,
+   "gp": 16,
    "g": 1,
-   "a": 4,
-   "tp": 5,
-   "ppg": 0.3333333333333333,
-   "pim": 12,
-   "pm": 1
+   "a": 6,
+   "tp": 7,
+   "ppg": 0.4375,
+   "pim": 14,
+   "pm": 3
   },
   "Wilson Björck": {
    "ep": 19,
@@ -336,11 +336,11 @@
    "team": "Kalamazoo Wings",
    "lg": "ECHL",
    "gp": 9,
-   "gaa": 2.81,
-   "svp": ".917",
+   "gaa": 2.9,
+   "svp": ".914",
    "so": 0,
    "rec": "4-2-2",
-   "toi": 490.8
+   "toi": 537.95
   },
   "Alexei Medvedev": {
    "team": "Peterborough Petes",
@@ -616,14 +616,40 @@
      "lg": "ECHL",
      "dgp": 1,
      "res": "",
-     "gaa": 2.81,
-     "svp": ".917",
+     "gaa": 2.9,
+     "svp": ".914",
      "sgp": 9,
      "rec0": "4-2-2",
-     "ga": 0,
-     "min": 7.1,
+     "ga": 3,
+     "min": 54.2,
      "bgaa": 2.85,
      "btoi": 483.75
+    },
+    {
+     "k": "S",
+     "name": "Parker Alcos",
+     "lg": "NCAA",
+     "dgp": 1,
+     "dg": 1,
+     "da": 1,
+     "dtp": 2,
+     "sgp": 8,
+     "sg": 3,
+     "sa": 4,
+     "stp": 7
+    },
+    {
+     "k": "S",
+     "name": "Matthew Lansing",
+     "lg": "NCAA",
+     "dgp": 1,
+     "dg": 0,
+     "da": 2,
+     "dtp": 2,
+     "sgp": 16,
+     "sg": 1,
+     "sa": 6,
+     "stp": 7
     }
    ]
   },

@@ -6612,8 +6612,8 @@
    "diff": 28,
    "l10": "6-3-0-1",
    "strk": "0-2-0-0",
-   "lseq": 2,
-   "cseq": 2,
+   "lseq": 1,
+   "cseq": 1,
    "dseq": 1
   },
   {
@@ -6642,18 +6642,18 @@
    "nick": "Roadrunners",
    "div": "Pacific",
    "conf": "Western",
-   "gp": 23,
+   "gp": 24,
    "w": 16,
    "l": 4,
-   "otl": 3,
-   "pts": 35,
+   "otl": 4,
+   "pts": 36,
    "gf": 78,
    "ga": 51,
    "diff": 27,
-   "l10": "7-2-1",
-   "strk": "0-1-0-0",
-   "lseq": 1,
-   "cseq": 1,
+   "l10": "6-2-2",
+   "strk": "0-1-1-0",
+   "lseq": 2,
+   "cseq": 2,
    "dseq": 1
   },
   {
@@ -6755,6 +6755,26 @@
    "lseq": 8,
    "cseq": 3,
    "dseq": 1
+  },
+  {
+   "abbr": "SD",
+   "name": "San Diego Gulls",
+   "nick": "Gulls",
+   "div": "Pacific",
+   "conf": "Western",
+   "gp": 25,
+   "w": 13,
+   "l": 8,
+   "otl": 4,
+   "pts": 30,
+   "gf": 77,
+   "ga": 63,
+   "diff": 14,
+   "l10": "6-3-1",
+   "strk": "2-0-0-0",
+   "lseq": 12,
+   "cseq": 7,
+   "dseq": 4
   },
   {
    "abbr": "CGY",
@@ -6872,29 +6892,9 @@
    "diff": 16,
    "l10": "8-2-0",
    "strk": "0-2-0-0",
-   "lseq": 13,
+   "lseq": 14,
    "cseq": 6,
    "dseq": 2
-  },
-  {
-   "abbr": "SD",
-   "name": "San Diego Gulls",
-   "nick": "Gulls",
-   "div": "Pacific",
-   "conf": "Western",
-   "gp": 24,
-   "w": 12,
-   "l": 8,
-   "otl": 4,
-   "pts": 28,
-   "gf": 77,
-   "ga": 63,
-   "diff": 14,
-   "l10": "6-3-1",
-   "strk": "1-0-0-0",
-   "lseq": 14,
-   "cseq": 8,
-   "dseq": 5
   },
   {
    "abbr": "UTC",
@@ -6927,14 +6927,14 @@
    "l": 9,
    "otl": 1,
    "pts": 27,
-   "gf": 72,
+   "gf": 73,
    "ga": 70,
-   "diff": 2,
+   "diff": 3,
    "l10": "8-2-0",
    "strk": "1-0-0-0",
-   "lseq": 12,
-   "cseq": 7,
-   "dseq": 4
+   "lseq": 13,
+   "cseq": 8,
+   "dseq": 5
   },
   {
    "abbr": "BEL",
@@ -7208,8 +7208,8 @@
    "otl": 5,
    "pts": 15,
    "gf": 54,
-   "ga": 78,
-   "diff": -24,
+   "ga": 79,
+   "diff": -25,
    "l10": "1-5-2-2",
    "strk": "0-4-2-1",
    "lseq": 30,
@@ -7330,5 +7330,5 @@
    "home": false
   }
  ],
- "updated": "2026-12-06T04:45:17Z"
+ "updated": "2026-12-06T05:00:17Z"
 }

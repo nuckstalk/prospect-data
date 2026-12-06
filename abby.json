@@ -6330,7 +6330,7 @@
      "W",
      27,
      2,
-     3597,
+     3588,
      0,
      1
     ],
@@ -6602,18 +6602,18 @@
    "nick": "Griffins",
    "div": "Central",
    "conf": "Western",
-   "gp": 25,
+   "gp": 26,
    "w": 18,
-   "l": 4,
+   "l": 5,
    "otl": 3,
    "pts": 39,
    "gf": 99,
    "ga": 71,
    "diff": 28,
-   "l10": "7-2-0-1",
-   "strk": "0-1-0-0",
-   "lseq": 1,
-   "cseq": 1,
+   "l10": "6-3-0-1",
+   "strk": "0-2-0-0",
+   "lseq": 2,
+   "cseq": 2,
    "dseq": 1
   },
   {
@@ -6652,8 +6652,8 @@
    "diff": 27,
    "l10": "7-2-1",
    "strk": "0-1-0-0",
-   "lseq": 2,
-   "cseq": 2,
+   "lseq": 1,
+   "cseq": 1,
    "dseq": 1
   },
   {
@@ -6757,6 +6757,26 @@
    "dseq": 3
   },
   {
+   "abbr": "HFD",
+   "name": "Hartford Wolf Pack",
+   "nick": "Wolf Pack",
+   "div": "Atlantic",
+   "conf": "Eastern",
+   "gp": 25,
+   "w": 14,
+   "l": 10,
+   "otl": 1,
+   "pts": 29,
+   "gf": 69,
+   "ga": 64,
+   "diff": 5,
+   "l10": "8-2-0",
+   "strk": "2-0-0-0",
+   "lseq": 17,
+   "cseq": 8,
+   "dseq": 4
+  },
+  {
    "abbr": "ROC",
    "name": "Rochester Americans",
    "nick": "Americans",
@@ -6827,9 +6847,9 @@
    "l": 8,
    "otl": 0,
    "pts": 28,
-   "gf": 77,
+   "gf": 78,
    "ga": 63,
-   "diff": 14,
+   "diff": 15,
    "l10": "7-3-0",
    "strk": "2-0-0-0",
    "lseq": 9,
@@ -6842,17 +6862,17 @@
    "nick": "Bruins",
    "div": "Atlantic",
    "conf": "Eastern",
-   "gp": 23,
+   "gp": 24,
    "w": 14,
-   "l": 9,
+   "l": 10,
    "otl": 0,
    "pts": 28,
    "gf": 79,
    "ga": 63,
    "diff": 16,
    "l10": "8-2-0",
-   "strk": "0-1-0-0",
-   "lseq": 12,
+   "strk": "0-2-0-0",
+   "lseq": 13,
    "cseq": 6,
    "dseq": 2
   },
@@ -6875,26 +6895,6 @@
    "lseq": 14,
    "cseq": 8,
    "dseq": 5
-  },
-  {
-   "abbr": "HFD",
-   "name": "Hartford Wolf Pack",
-   "nick": "Wolf Pack",
-   "div": "Atlantic",
-   "conf": "Eastern",
-   "gp": 24,
-   "w": 13,
-   "l": 10,
-   "otl": 1,
-   "pts": 27,
-   "gf": 69,
-   "ga": 64,
-   "diff": 5,
-   "l10": "7-3-0",
-   "strk": "1-0-0-0",
-   "lseq": 18,
-   "cseq": 8,
-   "dseq": 4
   },
   {
    "abbr": "UTC",
@@ -6932,7 +6932,7 @@
    "diff": 3,
    "l10": "8-2-0",
    "strk": "1-0-0-0",
-   "lseq": 13,
+   "lseq": 12,
    "cseq": 7,
    "dseq": 4
   },
@@ -6972,7 +6972,7 @@
    "diff": -4,
    "l10": "3-5-0-2",
    "strk": "2-0-0-0",
-   "lseq": 17,
+   "lseq": 18,
    "cseq": 10,
    "dseq": 7
   },
@@ -7068,13 +7068,33 @@
    "otl": 3,
    "pts": 21,
    "gf": 56,
-   "ga": 64,
-   "diff": -8,
+   "ga": 65,
+   "diff": -9,
    "l10": "4-4-2",
    "strk": "0-1-0-0",
    "lseq": 23,
    "cseq": 12,
    "dseq": 6
+  },
+  {
+   "abbr": "IA",
+   "name": "Iowa Wild",
+   "nick": "Wild",
+   "div": "Central",
+   "conf": "Western",
+   "gp": 24,
+   "w": 9,
+   "l": 12,
+   "otl": 3,
+   "pts": 21,
+   "gf": 63,
+   "ga": 74,
+   "diff": -11,
+   "l10": "4-6-0",
+   "strk": "1-0-0-0",
+   "lseq": 25,
+   "cseq": 13,
+   "dseq": 5
   },
   {
    "abbr": "SJ",
@@ -7092,8 +7112,8 @@
    "diff": -20,
    "l10": "4-6-0",
    "strk": "2-0-0-0",
-   "lseq": 26,
-   "cseq": 13,
+   "lseq": 27,
+   "cseq": 14,
    "dseq": 9
   },
   {
@@ -7107,9 +7127,9 @@
    "l": 14,
    "otl": 2,
    "pts": 20,
-   "gf": 67,
+   "gf": 68,
    "ga": 88,
-   "diff": -21,
+   "diff": -20,
    "l10": "5-5-0",
    "strk": "1-0-0-0",
    "lseq": 28,
@@ -7137,26 +7157,6 @@
    "dseq": 6
   },
   {
-   "abbr": "IA",
-   "name": "Iowa Wild",
-   "nick": "Wild",
-   "div": "Central",
-   "conf": "Western",
-   "gp": 23,
-   "w": 8,
-   "l": 12,
-   "otl": 3,
-   "pts": 19,
-   "gf": 63,
-   "ga": 74,
-   "diff": -11,
-   "l10": "4-6-0",
-   "strk": "0-2-0-0",
-   "lseq": 27,
-   "cseq": 14,
-   "dseq": 5
-  },
-  {
    "abbr": "CLE",
    "name": "Cleveland Monsters",
    "nick": "Monsters",
@@ -7172,7 +7172,7 @@
    "diff": -12,
    "l10": "3-7-0",
    "strk": "0-3-0-0",
-   "lseq": 25,
+   "lseq": 26,
    "cseq": 13,
    "dseq": 7
   },
@@ -7228,8 +7228,8 @@
    "otl": 2,
    "pts": 14,
    "gf": 54,
-   "ga": 87,
-   "diff": -33,
+   "ga": 88,
+   "diff": -34,
    "l10": "1-8-0-1",
    "strk": "0-7-0-1",
    "lseq": 32,
@@ -7244,11 +7244,11 @@
   },
   "ga": {
    "v": 3.13,
-   "rank": 21
+   "rank": 22
   },
   "pt": {
    "v": 56.5,
-   "rank": 17
+   "rank": 18
   }
  },
  "live": false,
@@ -7330,5 +7330,5 @@
    "home": false
   }
  ],
- "updated": "2026-12-06T02:45:15Z"
+ "updated": "2026-12-06T03:00:25Z"
 }

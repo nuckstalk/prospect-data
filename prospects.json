@@ -18,13 +18,13 @@
    "ep": 2,
    "team": "Boston Univ.",
    "lg": "NCAA",
-   "gp": 17,
+   "gp": 18,
    "g": 7,
-   "a": 8,
-   "tp": 15,
-   "ppg": 0.8823529411764706,
+   "a": 11,
+   "tp": 18,
+   "ppg": 1.0,
    "pim": 12,
-   "pm": 5
+   "pm": 6
   },
   "Adam Novotný": {
    "ep": 3,
@@ -102,13 +102,13 @@
    "ep": 9,
    "team": "Boston Univ.",
    "lg": "NCAA",
-   "gp": 17,
-   "g": 3,
+   "gp": 18,
+   "g": 4,
    "a": 4,
-   "tp": 7,
-   "ppg": 0.4117647058823529,
+   "tp": 8,
+   "ppg": 0.4444444444444444,
    "pim": 8,
-   "pm": 2
+   "pm": 4
   },
   "Ty Mueller": {
    "ep": 10,
@@ -264,25 +264,25 @@
    "ep": 22,
    "team": "Northeastern",
    "lg": "NCAA",
-   "gp": 8,
+   "gp": 9,
    "g": 2,
    "a": 1,
    "tp": 3,
-   "ppg": 0.375,
-   "pim": 0,
+   "ppg": 0.3333333333333333,
+   "pim": 4,
    "pm": 3
   },
   "Aiden Celebrini": {
    "ep": 24,
    "team": "Boston Univ.",
    "lg": "NCAA",
-   "gp": 15,
+   "gp": 16,
    "g": 0,
    "a": 2,
    "tp": 2,
-   "ppg": 0.13333333333333333,
+   "ppg": 0.125,
    "pim": 6,
-   "pm": 0
+   "pm": -2
   },
   "Daimon Gardner": {
    "ep": 25,
@@ -440,6 +440,58 @@
      "sg": 7,
      "sa": 16,
      "stp": 23
+    },
+    {
+     "k": "S",
+     "name": "Caleb Malhotra",
+     "lg": "NCAA",
+     "dgp": 1,
+     "dg": 0,
+     "da": 3,
+     "dtp": 3,
+     "sgp": 18,
+     "sg": 7,
+     "sa": 11,
+     "stp": 18
+    },
+    {
+     "k": "S",
+     "name": "Niklas Aaram-Olsen",
+     "lg": "NCAA",
+     "dgp": 1,
+     "dg": 1,
+     "da": 0,
+     "dtp": 1,
+     "sgp": 18,
+     "sg": 4,
+     "sa": 4,
+     "stp": 8
+    },
+    {
+     "k": "S",
+     "name": "Matthew Perkins",
+     "lg": "NCAA",
+     "dgp": 1,
+     "dg": 0,
+     "da": 0,
+     "dtp": 0,
+     "sgp": 9,
+     "sg": 2,
+     "sa": 1,
+     "stp": 3
+    },
+    {
+     "k": "S",
+     "name": "Aiden Celebrini",
+     "lg": "NCAA",
+     "dgp": 1,
+     "dg": 0,
+     "da": 0,
+     "dtp": 0,
+     "sgp": 16,
+     "sg": 0,
+     "sa": 2,
+     "stp": 2
     }
    ]
   },

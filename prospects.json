@@ -6,11 +6,11 @@
    "ep": 1,
    "team": "Abbotsford Canucks",
    "lg": "AHL",
-   "gp": 23,
+   "gp": 24,
    "g": 6,
-   "a": 5,
-   "tp": 11,
-   "ppg": 0.4782608695652174,
+   "a": 6,
+   "tp": 12,
+   "ppg": 0.5,
    "pim": 8,
    "pm": 0
   },
@@ -80,11 +80,11 @@
    "lg": "OHL",
    "gp": 26,
    "g": 7,
-   "a": 18,
-   "tp": 25,
-   "ppg": 0.9615384615384616,
+   "a": 19,
+   "tp": 26,
+   "ppg": 1.0,
    "pim": 19,
-   "pm": -1
+   "pm": 0
   },
   "Kieren Dervin": {
    "ep": 8,
@@ -192,13 +192,13 @@
    "ep": 16,
    "team": "Abbotsford Canucks",
    "lg": "AHL",
-   "gp": 22,
+   "gp": 23,
    "g": 1,
    "a": 12,
    "tp": 13,
-   "ppg": 0.5909090909090909,
+   "ppg": 0.5652173913043478,
    "pim": 26,
-   "pm": -11
+   "pm": -10
   },
   "Kirill Kudryavtsev": {
    "ep": 17,
@@ -395,12 +395,38 @@
      "lg": "OHL",
      "dgp": 1,
      "dg": 2,
-     "da": 0,
-     "dtp": 2,
+     "da": 1,
+     "dtp": 3,
      "sgp": 26,
      "sg": 7,
-     "sa": 18,
-     "stp": 25
+     "sa": 19,
+     "stp": 26
+    },
+    {
+     "k": "S",
+     "name": "Riley Patterson",
+     "lg": "AHL",
+     "dgp": 1,
+     "dg": 0,
+     "da": 1,
+     "dtp": 1,
+     "sgp": 24,
+     "sg": 6,
+     "sa": 6,
+     "stp": 12
+    },
+    {
+     "k": "S",
+     "name": "Sawyer Mynio",
+     "lg": "AHL",
+     "dgp": 1,
+     "dg": 0,
+     "da": 0,
+     "dtp": 0,
+     "sgp": 23,
+     "sg": 1,
+     "sa": 12,
+     "stp": 13
     }
    ]
   },

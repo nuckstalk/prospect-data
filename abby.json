@@ -6917,6 +6917,26 @@
    "dseq": 2
   },
   {
+   "abbr": "CV",
+   "name": "Coachella Valley Firebirds",
+   "nick": "Firebirds",
+   "div": "Pacific",
+   "conf": "Western",
+   "gp": 26,
+   "w": 14,
+   "l": 7,
+   "otl": 5,
+   "pts": 33,
+   "gf": 81,
+   "ga": 78,
+   "diff": 3,
+   "l10": "7-2-1",
+   "strk": "1-0-1-0",
+   "lseq": 10,
+   "cseq": 6,
+   "dseq": 3
+  },
+  {
    "abbr": "HER",
    "name": "Hershey Bears",
    "nick": "Bears",
@@ -7017,26 +7037,6 @@
    "dseq": 1
   },
   {
-   "abbr": "CV",
-   "name": "Coachella Valley Firebirds",
-   "nick": "Firebirds",
-   "div": "Pacific",
-   "conf": "Western",
-   "gp": 25,
-   "w": 13,
-   "l": 7,
-   "otl": 5,
-   "pts": 31,
-   "gf": 81,
-   "ga": 78,
-   "diff": 3,
-   "l10": "7-2-1",
-   "strk": "0-1-1-0",
-   "lseq": 11,
-   "cseq": 6,
-   "dseq": 3
-  },
-  {
    "abbr": "PRO",
    "name": "Providence Bruins",
    "nick": "Bruins",
@@ -7112,7 +7112,7 @@
    "diff": 17,
    "l10": "7-3-0",
    "strk": "0-1-0-0",
-   "lseq": 10,
+   "lseq": 11,
    "cseq": 5,
    "dseq": 4
   },
@@ -7422,16 +7422,16 @@
    "nick": "Condors",
    "div": "Pacific",
    "conf": "Western",
-   "gp": 22,
+   "gp": 23,
    "w": 5,
-   "l": 11,
+   "l": 12,
    "otl": 6,
    "pts": 16,
    "gf": 55,
    "ga": 84,
    "diff": -29,
-   "l10": "1-4-2-3",
-   "strk": "0-4-2-2",
+   "l10": "1-5-2-2",
+   "strk": "0-5-2-2",
    "lseq": 30,
    "cseq": 16,
    "dseq": 10
@@ -7484,7 +7484,7 @@
   },
   "ga": {
    "v": 3.08,
-   "rank": 19
+   "rank": 20
   },
   "pt": {
    "v": 56.2,
@@ -7562,5 +7562,5 @@
    "home": false
   }
  ],
- "updated": "2026-12-07T02:45:17Z"
+ "updated": "2026-12-07T04:00:18Z"
 }

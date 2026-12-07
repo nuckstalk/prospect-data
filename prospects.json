@@ -1177,9 +1177,5 @@
     }
    ]
   }
- ],
- "status": {
-  "msg": "FETCH FAILED: urllib: HTTP Error 500: Internal Server Error; chrome: HTTP 403; safari: HTTP 403; edge: HTTP 403",
-  "at": "2026-12-07T21:15Z"
- }
+ ]
 }

@@ -6798,16 +6798,16 @@
    "nick": "Griffins",
    "div": "Central",
    "conf": "Western",
-   "gp": 26,
-   "w": 18,
+   "gp": 27,
+   "w": 19,
    "l": 5,
    "otl": 3,
-   "pts": 39,
+   "pts": 41,
    "gf": 104,
    "ga": 73,
    "diff": 31,
    "l10": "6-3-0-1",
-   "strk": "0-2-0-0",
+   "strk": "1-0-0-0",
    "lseq": 1,
    "cseq": 1,
    "dseq": 1
@@ -7004,8 +7004,8 @@
    "otl": 1,
    "pts": 29,
    "gf": 74,
-   "ga": 69,
-   "diff": 5,
+   "ga": 70,
+   "diff": 4,
    "l10": "6-3-1",
    "strk": "1-0-0-0",
    "lseq": 15,
@@ -7103,9 +7103,9 @@
    "l": 9,
    "otl": 1,
    "pts": 29,
-   "gf": 74,
+   "gf": 75,
    "ga": 70,
-   "diff": 4,
+   "diff": 5,
    "l10": "8-2-0",
    "strk": "2-0-0-0",
    "lseq": 12,
@@ -7148,7 +7148,7 @@
    "diff": -2,
    "l10": "5-5-0",
    "strk": "3-0-0-0",
-   "lseq": 21,
+   "lseq": 20,
    "cseq": 10,
    "dseq": 5
   },
@@ -7188,7 +7188,7 @@
    "diff": -3,
    "l10": "4-5-1",
    "strk": "1-0-0-0",
-   "lseq": 20,
+   "lseq": 19,
    "cseq": 9,
    "dseq": 5
   },
@@ -7198,17 +7198,17 @@
    "nick": "Wolves",
    "div": "Central",
    "conf": "Western",
-   "gp": 22,
+   "gp": 23,
    "w": 11,
-   "l": 10,
+   "l": 11,
    "otl": 1,
    "pts": 23,
    "gf": 67,
    "ga": 80,
    "diff": -13,
-   "l10": "6-4-0",
-   "strk": "3-0-0-0",
-   "lseq": 19,
+   "l10": "5-5-0",
+   "strk": "0-1-0-0",
+   "lseq": 21,
    "cseq": 11,
    "dseq": 4
   },
@@ -7309,8 +7309,8 @@
    "l10": "5-5-0",
    "strk": "2-0-0-0",
    "lseq": 27,
-   "cseq": 13,
-   "dseq": 7
+   "cseq": 14,
+   "dseq": 8
   },
   {
    "abbr": "IA",
@@ -7318,19 +7318,39 @@
    "nick": "Wild",
    "div": "Central",
    "conf": "Western",
-   "gp": 24,
+   "gp": 25,
    "w": 9,
-   "l": 12,
+   "l": 13,
    "otl": 3,
    "pts": 21,
    "gf": 65,
    "ga": 79,
    "diff": -14,
+   "l10": "3-7-0",
+   "strk": "0-1-0-0",
+   "lseq": 28,
+   "cseq": 14,
+   "dseq": 5
+  },
+  {
+   "abbr": "CLE",
+   "name": "Cleveland Monsters",
+   "nick": "Monsters",
+   "div": "North",
+   "conf": "Eastern",
+   "gp": 23,
+   "w": 10,
+   "l": 13,
+   "otl": 0,
+   "pts": 20,
+   "gf": 71,
+   "ga": 82,
+   "diff": -11,
    "l10": "4-6-0",
    "strk": "1-0-0-0",
    "lseq": 26,
-   "cseq": 14,
-   "dseq": 5
+   "cseq": 13,
+   "dseq": 7
   },
   {
    "abbr": "TEX",
@@ -7351,26 +7371,6 @@
    "lseq": 29,
    "cseq": 15,
    "dseq": 6
-  },
-  {
-   "abbr": "CLE",
-   "name": "Cleveland Monsters",
-   "nick": "Monsters",
-   "div": "North",
-   "conf": "Eastern",
-   "gp": 22,
-   "w": 9,
-   "l": 13,
-   "otl": 0,
-   "pts": 18,
-   "gf": 71,
-   "ga": 82,
-   "diff": -11,
-   "l10": "3-7-0",
-   "strk": "0-4-0-0",
-   "lseq": 28,
-   "cseq": 14,
-   "dseq": 8
   },
   {
    "abbr": "BAK",
@@ -7436,7 +7436,7 @@
  "team": {
   "gf": {
    "v": 3.0,
-   "rank": 16
+   "rank": 15
   },
   "ga": {
    "v": 3.13,
@@ -7526,5 +7526,5 @@
    "home": false
   }
  ],
- "updated": "2026-12-06T23:45:17Z"
+ "updated": "2026-12-07T00:00:17Z"
 }

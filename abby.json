@@ -3537,7 +3537,7 @@
      0,
      0,
      0,
-     0,
+     1,
      0,
      0
     ],
@@ -6515,9 +6515,9 @@
     [
      "2026-12-06",
      "",
-     23,
+     24,
      0,
-     2133,
+     2400,
      0,
      1
     ],
@@ -6853,6 +6853,26 @@
    "dseq": 1
   },
   {
+   "abbr": "MIL",
+   "name": "Milwaukee Admirals",
+   "nick": "Admirals",
+   "div": "Central",
+   "conf": "Western",
+   "gp": 24,
+   "w": 16,
+   "l": 7,
+   "otl": 1,
+   "pts": 33,
+   "gf": 65,
+   "ga": 53,
+   "diff": 12,
+   "l10": "8-2-0",
+   "strk": "6-0-0-0",
+   "lseq": 3,
+   "cseq": 3,
+   "dseq": 2
+  },
+  {
    "abbr": "HER",
    "name": "Hershey Bears",
    "nick": "Bears",
@@ -6889,26 +6909,6 @@
    "l10": "4-3-2-1",
    "strk": "0-1-1-1",
    "lseq": 6,
-   "cseq": 3,
-   "dseq": 2
-  },
-  {
-   "abbr": "MIL",
-   "name": "Milwaukee Admirals",
-   "nick": "Admirals",
-   "div": "Central",
-   "conf": "Western",
-   "gp": 23,
-   "w": 15,
-   "l": 7,
-   "otl": 1,
-   "pts": 31,
-   "gf": 65,
-   "ga": 53,
-   "diff": 12,
-   "l10": "7-2-1",
-   "strk": "5-0-0-0",
-   "lseq": 3,
    "cseq": 3,
    "dseq": 2
   },
@@ -7398,16 +7398,16 @@
    "nick": "IceHogs",
    "div": "Central",
    "conf": "Western",
-   "gp": 23,
+   "gp": 24,
    "w": 7,
-   "l": 15,
+   "l": 16,
    "otl": 1,
    "pts": 15,
    "gf": 54,
    "ga": 83,
    "diff": -29,
    "l10": "2-8-0",
-   "strk": "0-7-0-0",
+   "strk": "0-8-0-0",
    "lseq": 31,
    "cseq": 17,
    "dseq": 7
@@ -7526,5 +7526,5 @@
    "home": false
   }
  ],
- "updated": "2026-12-07T00:30:16Z"
+ "updated": "2026-12-07T00:45:16Z"
 }

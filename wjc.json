@@ -5,8 +5,8 @@
  "dates": "Dec 26 - Jan 5",
  "end": "2027-01-06T12:00:00Z",
  "players": [
-  {"name": "Caleb Malhotra", "c": "CAN", "club": "Boston Univ. (NCAA)", "status": "PROJECTED", "gp": null, "g": null, "a": null, "lastGame": ""},
-  {"name": "Braeden Cootes", "c": "CAN", "club": "Abbotsford (AHL)", "status": "PROJECTED", "gp": null, "g": null, "a": null, "lastGame": ""},
+  {"name": "Caleb Malhotra", "c": "CAN", "club": "Boston Univ. (NCAA)", "status": "CONFIRMED", "gp": null, "g": null, "a": null, "lastGame": ""},
+  {"name": "Braeden Cootes", "c": "CAN", "club": "Abbotsford (AHL)", "status": "CONFIRMED", "gp": null, "g": null, "a": null, "lastGame": ""},
   {"name": "Adam Novotný", "c": "CZE", "club": "Peterborough (OHL)", "status": "CONFIRMED", "gp": null, "g": null, "a": null, "lastGame": ""},
   {"name": "Niklas Aaram-Olsen", "c": "NOR", "club": "Boston Univ. (NCAA)", "status": "CONFIRMED", "gp": null, "g": null, "a": null, "lastGame": ""},
   {"name": "Brooks Rogowski", "c": "USA", "club": "Oshawa (OHL)", "status": "POTENTIAL", "gp": null, "g": null, "a": null, "lastGame": ""},

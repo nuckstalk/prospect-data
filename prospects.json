@@ -325,12 +325,12 @@
   "Dmitri Ivchenko": {
    "team": "Omskie Yastreby",
    "lg": "MHL",
-   "gp": 19,
-   "gaa": 2.49,
-   "svp": ".906",
+   "gp": 20,
+   "gaa": 2.42,
+   "svp": ".909",
    "so": 1,
    "rec": "9-5-4",
-   "toi": 1132.22
+   "toi": 1192.22
   },
   "Aku Koskenvuo": {
    "team": "Kalamazoo Wings",
@@ -386,6 +386,26 @@
   }
  },
  "watch": [
+  {
+   "date": "2026-12-08",
+   "items": [
+    {
+     "k": "G",
+     "name": "Dmitri Ivchenko",
+     "lg": "MHL",
+     "dgp": 1,
+     "res": "",
+     "gaa": 2.42,
+     "svp": ".909",
+     "sgp": 20,
+     "rec0": "9-5-4",
+     "ga": 1,
+     "min": 60.0,
+     "bgaa": 2.49,
+     "btoi": 1132.22
+    }
+   ]
+  },
   {
    "date": "2026-12-07",
    "items": [
@@ -1105,50 +1125,6 @@
      "sg": 2,
      "sa": 1,
      "stp": 3
-    }
-   ]
-  },
-  {
-   "date": "2026-12-01",
-   "items": [
-    {
-     "k": "S",
-     "name": "Yaroslav Bryzgalov",
-     "lg": "WHL",
-     "dgp": 1,
-     "dg": 0,
-     "da": 2,
-     "dtp": 2,
-     "sgp": 24,
-     "sg": 6,
-     "sa": 15,
-     "stp": 21
-    },
-    {
-     "k": "S",
-     "name": "Kirill Kudryavtsev",
-     "lg": "NHL",
-     "dgp": 1,
-     "dg": 0,
-     "da": 0,
-     "dtp": 0,
-     "sgp": 1,
-     "sg": 0,
-     "sa": 0,
-     "stp": 0
-    },
-    {
-     "k": "S",
-     "name": "Ty Mueller",
-     "lg": "NHL",
-     "dgp": 1,
-     "dg": 0,
-     "da": 0,
-     "dtp": 0,
-     "sgp": 6,
-     "sg": 0,
-     "sa": 0,
-     "stp": 0
     }
    ]
   }

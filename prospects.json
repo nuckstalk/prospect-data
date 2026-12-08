@@ -329,7 +329,7 @@
    "gaa": 2.42,
    "svp": ".909",
    "so": 1,
-   "rec": "9-5-4",
+   "rec": "10-5-4",
    "toi": 1192.22
   },
   "Aku Koskenvuo": {
@@ -394,11 +394,10 @@
      "name": "Dmitri Ivchenko",
      "lg": "MHL",
      "dgp": 1,
-     "res": "",
+     "res": "W",
      "gaa": 2.42,
      "svp": ".909",
      "sgp": 20,
-     "rec0": "9-5-4",
      "ga": 1,
      "min": 60.0,
      "bgaa": 2.49,

@@ -6997,6 +6997,26 @@
    "dseq": 5
   },
   {
+   "abbr": "CLT",
+   "name": "Charlotte Checkers",
+   "nick": "Checkers",
+   "div": "Atlantic",
+   "conf": "Eastern",
+   "gp": 26,
+   "w": 15,
+   "l": 10,
+   "otl": 1,
+   "pts": 31,
+   "gf": 75,
+   "ga": 71,
+   "diff": 4,
+   "l10": "6-4-0",
+   "strk": "3-0-0-0",
+   "lseq": 15,
+   "cseq": 7,
+   "dseq": 3
+  },
+  {
    "abbr": "HSK",
    "name": "Henderson Silver Knights",
    "nick": "Silver Knights",
@@ -7117,26 +7137,6 @@
    "dseq": 4
   },
   {
-   "abbr": "CLT",
-   "name": "Charlotte Checkers",
-   "nick": "Checkers",
-   "div": "Atlantic",
-   "conf": "Eastern",
-   "gp": 25,
-   "w": 14,
-   "l": 10,
-   "otl": 1,
-   "pts": 29,
-   "gf": 75,
-   "ga": 71,
-   "diff": 4,
-   "l10": "5-5-0",
-   "strk": "2-0-0-0",
-   "lseq": 15,
-   "cseq": 7,
-   "dseq": 3
-  },
-  {
    "abbr": "ONT",
    "name": "Ontario Reign",
    "nick": "Reign",
@@ -7212,8 +7212,8 @@
    "diff": -2,
    "l10": "5-5-0",
    "strk": "3-0-0-0",
-   "lseq": 20,
-   "cseq": 10,
+   "lseq": 19,
+   "cseq": 9,
    "dseq": 5
   },
   {
@@ -7222,18 +7222,18 @@
    "nick": "Penguins",
    "div": "Atlantic",
    "conf": "Eastern",
-   "gp": 24,
+   "gp": 25,
    "w": 11,
-   "l": 10,
+   "l": 11,
    "otl": 3,
    "pts": 25,
    "gf": 76,
    "ga": 82,
    "diff": -6,
-   "l10": "4-5-1",
-   "strk": "1-0-0-0",
-   "lseq": 19,
-   "cseq": 9,
+   "l10": "4-6-0",
+   "strk": "0-1-0-0",
+   "lseq": 20,
+   "cseq": 10,
    "dseq": 5
   },
   {
@@ -7562,5 +7562,5 @@
    "home": false
   }
  ],
- "updated": "2026-12-08T18:00:27Z"
+ "updated": "2026-12-08T18:15:22Z"
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T05:45:17Z",
+ "updated": "2026-12-08T02:15:32Z",
  "results": [
   {
    "opp": "Dallas Stars",
@@ -31,14 +31,6 @@
  ],
  "upcoming": [
   {
-   "opp": "Washington Capitals",
-   "abbr": "WSH",
-   "home": true,
-   "date": "Mon Dec 7",
-   "time": "7:00 PM PT",
-   "utc": "2026-12-08T02:00:00Z"
-  },
-  {
    "opp": "Nashville Predators",
    "abbr": "NSH",
    "home": true,
@@ -53,6 +45,14 @@
    "date": "Sat Dec 12",
    "time": "8:00 PM PT",
    "utc": "2026-12-13T03:00:00Z"
+  },
+  {
+   "opp": "San Jose Sharks",
+   "abbr": "SJS",
+   "home": false,
+   "date": "Mon Dec 14",
+   "time": "8:00 PM PT",
+   "utc": "2026-12-15T03:00:00Z"
   }
  ]
 }

@@ -16,3 +16,4 @@ jobs:
           gh workflow run abby.yml --repo ${{ github.repository }}
           gh workflow run games.yml --repo ${{ github.repository }}
           gh workflow run update.yml --repo ${{ github.repository }}
+          gh workflow run analytics.yml --repo ${{ github.repository }}

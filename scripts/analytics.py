@@ -9,7 +9,8 @@ Sources
 """
 import csv, io, json, sys, datetime, urllib.request
 
-USE_MONEYPUCK = False      # switch to True only if NucksTalk is non-commercial, or MoneyPuck has said yes
+USE_MONEYPUCK = True       # MoneyPuck.com expected goals (free for non-commercial use, credit MoneyPuck.com)
+MP_HOURS = 6               # download MoneyPuck at most every 6 hours (they update once a day)
 MIN_MINUTES = 200          # a player needs this many minutes to be in the percentile pool
 
 H = {"User-Agent": "Mozilla/5.0"}
@@ -96,6 +97,11 @@ for pid, s in summ.items():
     pts = num(s.get("points"))
     if t and pts is not None and t > 0:
         put("p60", pid, round(pts * 3600.0 / t, 2))
+    gl, shots = num(s.get("goals")), num(s.get("shots"))
+    if t and t > 0 and gl is not None:
+        put("g60", pid, round(gl * 3600.0 / t, 2))
+    if t and t > 0 and shots is not None:
+        put("s60", pid, round(shots * 3600.0 / t, 2))
     sh = num(s.get("shootingPct"))
     if sh is not None and num(s.get("shots")):
         put("shp", pid, round(sh * 100, 1))
@@ -104,7 +110,7 @@ for pid, s in summ.items():
         put("toi", pid, round(a))
 for pid, r in perc.items():
     for key, field, scale in (("cf", "satPercentage", 100), ("ff", "usatPercentage", 100),
-                              ("cfr", "satRelative", 100), ("ozs", "zoneStartPct5v5", 100)):
+                              ("cfr", "satRelative", 100), ("ffr", "usatRelative", 100), ("ozs", "zoneStartPct5v5", 100)):
         v = num(r.get(field))
         if v is not None:
             put(key, pid, round(v * scale, 1))
@@ -119,9 +125,27 @@ for pid, r in rate.items():
         put("p605", pid, round(v, 2))
 
 
+try:
+    prev = json.load(open("analytics.json", encoding="utf-8"))
+except Exception:
+    prev = {}
+prev_p = prev.get("p", {})
+
 # ---- MoneyPuck expected goals (only if switched on)
+MP_KEYS = ("xgf", "xgf60", "xga60", "ixg", "gax")
 mp_ok = False
-if USE_MONEYPUCK:
+mp_at = prev.get("mpAt")
+mp_reuse = False
+if USE_MONEYPUCK and prev.get("mp") and mp_at:
+    try:
+        age = (NOW - datetime.datetime.strptime(mp_at, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=datetime.timezone.utc)).total_seconds()
+        mp_reuse = age < MP_HOURS * 3600
+    except Exception:
+        mp_reuse = False
+if mp_reuse:
+    print("MoneyPuck: using values from", mp_at, "(downloaded less than", MP_HOURS, "hours ago)")
+    mp_ok = True
+elif USE_MONEYPUCK:
     txt = fetch("https://moneypuck.com/moneypuck/playerData/seasonSummary/%s/regular/skaters.csv" % season[:4], raw=True)
     if txt:
         rows = list(csv.DictReader(io.StringIO(txt)))
@@ -150,6 +174,8 @@ if USE_MONEYPUCK:
                 if x is not None and g is not None:
                     put("gax", pid, round(g - x, 1))
         mp_ok = any(p in M.get("xgf", {}) for p in van)
+        if mp_ok:
+            mp_at = NOW.strftime("%Y-%m-%dT%H:%M:%SZ")
         print("MoneyPuck players", len(by), "| Canucks matched", sum(1 for p in van if p in M.get("xgf", {})))
 
 
@@ -177,11 +203,6 @@ def pctile(key, pid, g):
 
 
 # ---- NHL EDGE: top speed + hardest shot for each Canucks skater (keeps last good values on a failure)
-try:
-    prev = json.load(open("analytics.json", encoding="utf-8"))
-except Exception:
-    prev = {}
-prev_p = prev.get("p", {})
 
 out = {}
 edge_ok = 0
@@ -191,9 +212,14 @@ for pid, p in van.items():
     t = total_toi(pid)
     q = bool(t and t >= MIN_MINUTES * 60)
     v = {}
-    for key in ("p60", "p605", "cf", "ff", "cfr", "xgf", "xgf60", "xga60", "ixg", "gax", "shp", "toi", "pptoi", "shtoi", "ozs"):
+    for key in ("p60", "p605", "g60", "s60", "cf", "ff", "cfr", "ffr", "xgf", "xgf60", "xga60", "ixg", "gax", "shp", "toi", "pptoi", "shtoi", "ozs"):
         if pid in M.get(key, {}):
             v[key] = [M[key][pid], pctile(key, pid, g) if q else None]
+    if mp_reuse:
+        old_v = (prev_p.get(str(pid)) or {}).get("v", {})
+        for key in MP_KEYS:
+            if key in old_v:
+                v[key] = old_v[key]
     e = fetch("https://api-web.nhle.com/v1/edge/skater-detail/%s/%s/2" % (pid, season))
     if e:
         sp = ((e.get("skatingSpeed") or {}).get("speedMax") or {})
@@ -212,6 +238,8 @@ for pid, p in van.items():
 print("EDGE fetched for", edge_ok, "of", len(van))
 
 data = {"season": season, "mp": mp_ok, "minMin": MIN_MINUTES, "p": out}
+if mp_ok and mp_at:
+    data["mpAt"] = mp_at
 if {k: v for k, v in prev.items() if k != "updated"} == data:
     print("no changes"); sys.exit(0)
 data["updated"] = NOW.strftime("%Y-%m-%dT%H:%M:%SZ")

@@ -7516,6 +7516,14 @@
    "opp": "Bakersfield Condors",
    "home": true,
    "live": false
+  },
+  {
+   "iso": "2026-12-15T19:00:00-07:00",
+   "date": "Tue Dec 15",
+   "time": "7:00 PM PT",
+   "opp": "Hamilton Hammers",
+   "home": true,
+   "live": false
   }
  ],
  "upcoming": [
@@ -7562,5 +7570,5 @@
    "home": false
   }
  ],
- "updated": "2026-12-09T01:45:16Z"
+ "updated": "2026-12-09T02:00:21Z"
 }

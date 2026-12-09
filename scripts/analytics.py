@@ -50,11 +50,21 @@ print("season", season, "| Canucks skaters", len(van))
 
 # ---- NHL stats API reports (whole league, regular season)
 def report(name):
-    url = ("https://api.nhle.com/stats/rest/en/skater/%s?limit=-1&sort=playerId"
-           "&cayenneExp=seasonId=%s%%20and%%20gameTypeId=2" % (name, season))
-    d = fetch(url)
-    rows = (d or {}).get("data") or []
-    print("report", name, "rows", len(rows))
+    # the NHL sends at most 100 rows at a time, so page through with start=
+    rows, start, total = [], 0, None
+    while start < 3000:
+        url = ("https://api.nhle.com/stats/rest/en/skater/%s?start=%d&limit=100&sort=playerId"
+               "&cayenneExp=seasonId=%s%%20and%%20gameTypeId=2" % (name, start, season))
+        d = fetch(url)
+        if not d:
+            break
+        chunk = d.get("data") or []
+        total = d.get("total", total)
+        rows += chunk
+        start += 100
+        if not chunk or (total is not None and start >= total):
+            break
+    print("report", name, "rows", len(rows), "of", total)
     return {r.get("playerId"): r for r in rows if r.get("playerId")}
 
 summ = report("summary")

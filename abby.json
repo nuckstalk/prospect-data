@@ -6937,6 +6937,26 @@
    "dseq": 2
   },
   {
+   "abbr": "HSK",
+   "name": "Henderson Silver Knights",
+   "nick": "Silver Knights",
+   "div": "Pacific",
+   "conf": "Western",
+   "gp": 24,
+   "w": 16,
+   "l": 7,
+   "otl": 1,
+   "pts": 33,
+   "gf": 65,
+   "ga": 47,
+   "diff": 18,
+   "l10": "7-2-0-1",
+   "strk": "2-0-0-0",
+   "lseq": 4,
+   "cseq": 4,
+   "dseq": 2
+  },
+  {
    "abbr": "CV",
    "name": "Coachella Valley Firebirds",
    "nick": "Firebirds",
@@ -6972,7 +6992,7 @@
    "diff": 21,
    "l10": "7-1-0-2",
    "strk": "6-0-0-2",
-   "lseq": 4,
+   "lseq": 5,
    "cseq": 1,
    "dseq": 1
   },
@@ -7035,26 +7055,6 @@
    "lseq": 16,
    "cseq": 7,
    "dseq": 3
-  },
-  {
-   "abbr": "HSK",
-   "name": "Henderson Silver Knights",
-   "nick": "Silver Knights",
-   "div": "Pacific",
-   "conf": "Western",
-   "gp": 23,
-   "w": 15,
-   "l": 7,
-   "otl": 1,
-   "pts": 31,
-   "gf": 65,
-   "ga": 47,
-   "diff": 18,
-   "l10": "7-2-0-1",
-   "strk": "1-0-0-0",
-   "lseq": 5,
-   "cseq": 4,
-   "dseq": 2
   },
   {
    "abbr": "PRO",
@@ -7422,16 +7422,16 @@
    "nick": "Condors",
    "div": "Pacific",
    "conf": "Western",
-   "gp": 23,
+   "gp": 24,
    "w": 5,
-   "l": 12,
+   "l": 13,
    "otl": 6,
    "pts": 16,
    "gf": 55,
    "ga": 87,
    "diff": -32,
-   "l10": "1-5-2-2",
-   "strk": "0-5-2-2",
+   "l10": "0-6-2-2",
+   "strk": "0-6-2-2",
    "lseq": 30,
    "cseq": 16,
    "dseq": 10
@@ -7578,5 +7578,5 @@
    "home": false
   }
  ],
- "updated": "2026-12-10T06:00:19Z"
+ "updated": "2026-12-10T06:15:16Z"
 }

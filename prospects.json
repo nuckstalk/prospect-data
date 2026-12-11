@@ -30,13 +30,13 @@
    "ep": 3,
    "team": "Peterborough Petes",
    "lg": "OHL",
-   "gp": 27,
+   "gp": 28,
    "g": 17,
-   "a": 18,
-   "tp": 35,
-   "ppg": 1.2962962962962963,
+   "a": 19,
+   "tp": 36,
+   "ppg": 1.2857142857142858,
    "pim": 16,
-   "pm": 8
+   "pm": 9
   },
   "Braeden Cootes": {
    "ep": 4,
@@ -78,11 +78,11 @@
    "ep": 7,
    "team": "Oshawa Generals",
    "lg": "OHL",
-   "gp": 26,
+   "gp": 27,
    "g": 7,
    "a": 19,
    "tp": 26,
-   "ppg": 1.0,
+   "ppg": 0.9629629629629629,
    "pim": 19,
    "pm": 0
   },
@@ -156,13 +156,13 @@
    "ep": 12,
    "team": "Owen Sound Attack",
    "lg": "OHL",
-   "gp": 25,
+   "gp": 26,
    "g": 4,
    "a": 9,
    "tp": 13,
-   "ppg": 0.52,
+   "ppg": 0.5,
    "pim": 18,
-   "pm": -11
+   "pm": -12
   },
   "Parker Alcos": {
    "ep": 13,
@@ -345,12 +345,12 @@
   "Alexei Medvedev": {
    "team": "Peterborough Petes",
    "lg": "OHL",
-   "gp": 16,
-   "gaa": 2.97,
-   "svp": ".903",
+   "gp": 17,
+   "gaa": 2.85,
+   "svp": ".907",
    "so": 1,
    "rec": "9-5-2",
-   "toi": 948.18,
+   "toi": 988.18,
    "splits": [
     {
      "team": "London Knights",
@@ -365,12 +365,12 @@
     {
      "team": "Peterborough Petes",
      "lg": "OHL",
-     "gp": 8,
-     "gaa": 2.52,
-     "svp": ".917",
+     "gp": 9,
+     "gaa": 2.33,
+     "svp": ".923",
      "so": 1,
      "rec": "6-2-0",
-     "toi": 476.0
+     "toi": 516.0
     }
    ]
   },
@@ -386,6 +386,65 @@
   }
  },
  "watch": [
+  {
+   "date": "2026-12-10",
+   "items": [
+    {
+     "k": "S",
+     "name": "Adam Novotný",
+     "lg": "OHL",
+     "dgp": 1,
+     "dg": 0,
+     "da": 1,
+     "dtp": 1,
+     "sgp": 28,
+     "sg": 17,
+     "sa": 19,
+     "stp": 36
+    },
+    {
+     "k": "S",
+     "name": "Brooks Rogowski",
+     "lg": "OHL",
+     "dgp": 1,
+     "dg": 0,
+     "da": 0,
+     "dtp": 0,
+     "sgp": 27,
+     "sg": 7,
+     "sa": 19,
+     "stp": 26
+    },
+    {
+     "k": "S",
+     "name": "Lucian Bernat",
+     "lg": "OHL",
+     "dgp": 1,
+     "dg": 0,
+     "da": 0,
+     "dtp": 0,
+     "sgp": 26,
+     "sg": 4,
+     "sa": 9,
+     "stp": 13
+    },
+    {
+     "k": "G",
+     "name": "Alexei Medvedev",
+     "lg": "OHL",
+     "dgp": 1,
+     "res": "",
+     "gaa": 2.85,
+     "svp": ".907",
+     "sgp": 17,
+     "rec0": "9-5-2",
+     "ga": 0,
+     "min": 40.0,
+     "bgaa": 2.97,
+     "btoi": 948.18
+    }
+   ]
+  },
   {
    "date": "2026-12-08",
    "items": [
@@ -1119,24 +1178,6 @@
      "sg": 9,
      "sa": 6,
      "stp": 15
-    }
-   ]
-  },
-  {
-   "date": "2026-12-02",
-   "items": [
-    {
-     "k": "S",
-     "name": "Basile Sansonnens",
-     "lg": "NL",
-     "dgp": 1,
-     "dg": 0,
-     "da": 0,
-     "dtp": 0,
-     "sgp": 26,
-     "sg": 2,
-     "sa": 1,
-     "stp": 3
     }
    ]
   }

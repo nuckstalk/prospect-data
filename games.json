@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-11T02:15:30Z",
+ "updated": "2026-12-11T04:45:19Z",
  "results": [
+  {
+   "opp": "Nashville Predators",
+   "abbr": "NSH",
+   "home": true,
+   "date": "Dec 10",
+   "us": 1,
+   "them": 5,
+   "res": "L"
+  },
   {
    "opp": "Washington Capitals",
    "abbr": "WSH",
@@ -17,15 +26,6 @@
    "date": "Dec 5",
    "us": 2,
    "them": 5,
-   "res": "L"
-  },
-  {
-   "opp": "Buffalo Sabres",
-   "abbr": "BUF",
-   "home": true,
-   "date": "Dec 4",
-   "us": 4,
-   "them": 6,
    "res": "L"
   }
  ],

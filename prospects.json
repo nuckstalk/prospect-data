@@ -79,12 +79,12 @@
    "team": "Oshawa Generals",
    "lg": "OHL",
    "gp": 27,
-   "g": 7,
+   "g": 8,
    "a": 19,
-   "tp": 26,
-   "ppg": 0.9629629629629629,
+   "tp": 27,
+   "ppg": 1.0,
    "pim": 19,
-   "pm": 0
+   "pm": 1
   },
   "Kieren Dervin": {
    "ep": 8,
@@ -346,11 +346,11 @@
    "team": "Peterborough Petes",
    "lg": "OHL",
    "gp": 17,
-   "gaa": 2.85,
+   "gaa": 2.86,
    "svp": ".907",
    "so": 1,
    "rec": "9-5-2",
-   "toi": 988.18,
+   "toi": 1006.1,
    "splits": [
     {
      "team": "London Knights",
@@ -366,11 +366,11 @@
      "team": "Peterborough Petes",
      "lg": "OHL",
      "gp": 9,
-     "gaa": 2.33,
-     "svp": ".923",
+     "gaa": 2.36,
+     "svp": ".922",
      "so": 1,
      "rec": "6-2-0",
-     "toi": 516.0
+     "toi": 533.92
     }
    ]
   },
@@ -407,13 +407,13 @@
      "name": "Brooks Rogowski",
      "lg": "OHL",
      "dgp": 1,
-     "dg": 0,
+     "dg": 1,
      "da": 0,
-     "dtp": 0,
+     "dtp": 1,
      "sgp": 27,
-     "sg": 7,
+     "sg": 8,
      "sa": 19,
-     "stp": 26
+     "stp": 27
     },
     {
      "k": "S",
@@ -434,12 +434,12 @@
      "lg": "OHL",
      "dgp": 1,
      "res": "",
-     "gaa": 2.85,
+     "gaa": 2.86,
      "svp": ".907",
      "sgp": 17,
      "rec0": "9-5-2",
-     "ga": 0,
-     "min": 40.0,
+     "ga": 1,
+     "min": 57.9,
      "bgaa": 2.97,
      "btoi": 948.18
     }

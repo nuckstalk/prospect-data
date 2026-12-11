@@ -5,6 +5,7 @@ on:
   workflow_dispatch: {}
 permissions:
   contents: write
+  actions: write
 jobs:
   update:
     runs-on: ubuntu-latest
@@ -15,6 +16,7 @@ jobs:
           python-version: "3.12"
       - run: python scripts/stats.py
       - name: Commit if changed
+        id: commit
         run: |
           git config user.name "prospect-bot"
           git config user.email "bot@users.noreply.github.com"
@@ -22,7 +24,13 @@ jobs:
           git diff --cached --quiet && exit 0
           git commit -m "Update stats"
           for i in 1 2 3 4 5 6; do
-            git pull --rebase && git push && exit 0
+            git pull --rebase && git push && echo "pushed=1" >> $GITHUB_OUTPUT && exit 0
             sleep $((RANDOM % 10 + 3))
           done
           exit 1
+      # new NHL numbers were saved: run the prospect update right away so Canucks call-ups show up on Prospect Watch
+      - name: Start prospect update
+        if: steps.commit.outputs.pushed == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run update.yml --repo ${{ github.repository }}

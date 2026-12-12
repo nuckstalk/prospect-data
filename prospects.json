@@ -66,13 +66,13 @@
    "ep": 6,
    "team": "Medicine Hat Tigers",
    "lg": "WHL",
-   "gp": 26,
+   "gp": 27,
    "g": 7,
    "a": 16,
    "tp": 23,
-   "ppg": 0.8846153846153846,
+   "ppg": 0.8518518518518519,
    "pim": 22,
-   "pm": 12
+   "pm": 14
   },
   "Brooks Rogowski": {
    "ep": 7,
@@ -346,11 +346,11 @@
    "team": "Peterborough Petes",
    "lg": "OHL",
    "gp": 18,
-   "gaa": 2.95,
-   "svp": ".905",
+   "gaa": 2.9,
+   "svp": ".906",
    "so": 1,
-   "rec": "10-5-2",
-   "toi": 1057.12,
+   "rec": "10-5-3",
+   "toi": 1074.5,
    "splits": [
     {
      "team": "London Knights",
@@ -366,11 +366,11 @@
      "team": "Peterborough Petes",
      "lg": "OHL",
      "gp": 10,
-     "gaa": 2.56,
-     "svp": ".917",
+     "gaa": 2.49,
+     "svp": ".918",
      "so": 1,
-     "rec": "7-2-0",
-     "toi": 584.93
+     "rec": "7-2-1",
+     "toi": 602.32
     }
    ]
   },
@@ -460,13 +460,12 @@
      "name": "Alexei Medvedev",
      "lg": "OHL",
      "dgp": 1,
-     "res": "",
-     "gaa": 2.95,
-     "svp": ".905",
+     "res": "OTL",
+     "gaa": 2.9,
+     "svp": ".906",
      "sgp": 18,
-     "rec0": "10-5-2",
      "ga": 4,
-     "min": 47.2,
+     "min": 64.5,
      "bgaa": 2.85,
      "btoi": 1009.95
     },
@@ -482,6 +481,19 @@
      "sg": 11,
      "sa": 7,
      "stp": 18
+    },
+    {
+     "k": "S",
+     "name": "Yaroslav Bryzgalov",
+     "lg": "WHL",
+     "dgp": 1,
+     "dg": 0,
+     "da": 0,
+     "dtp": 0,
+     "sgp": 27,
+     "sg": 7,
+     "sa": 16,
+     "stp": 23
     }
    ]
   },

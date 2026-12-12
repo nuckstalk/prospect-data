@@ -6,11 +6,11 @@
    "ep": 1,
    "team": "Abbotsford Canucks",
    "lg": "AHL",
-   "gp": 24,
+   "gp": 25,
    "g": 6,
-   "a": 6,
-   "tp": 12,
-   "ppg": 0.5,
+   "a": 7,
+   "tp": 13,
+   "ppg": 0.52,
    "pim": 8,
    "pm": 0
   },
@@ -192,13 +192,13 @@
    "ep": 16,
    "team": "Abbotsford Canucks",
    "lg": "AHL",
-   "gp": 23,
+   "gp": 24,
    "g": 1,
-   "a": 12,
-   "tp": 13,
-   "ppg": 0.5652173913043478,
+   "a": 14,
+   "tp": 15,
+   "ppg": 0.625,
    "pim": 26,
-   "pm": -10
+   "pm": -9
   },
   "Kirill Kudryavtsev": {
    "ep": 17,
@@ -559,6 +559,32 @@
      "sg": 0,
      "sa": 0,
      "stp": 0
+    },
+    {
+     "k": "S",
+     "name": "Riley Patterson",
+     "lg": "AHL",
+     "dgp": 1,
+     "dg": 0,
+     "da": 1,
+     "dtp": 1,
+     "sgp": 25,
+     "sg": 6,
+     "sa": 7,
+     "stp": 13
+    },
+    {
+     "k": "S",
+     "name": "Sawyer Mynio",
+     "lg": "AHL",
+     "dgp": 1,
+     "dg": 0,
+     "da": 2,
+     "dtp": 2,
+     "sgp": 24,
+     "sg": 1,
+     "sa": 14,
+     "stp": 15
     }
    ]
   },
@@ -1350,9 +1376,5 @@
     }
    ]
   }
- ],
- "status": {
-  "msg": "FETCH FAILED: urllib: HTTP Error 403: Forbidden; chrome: HTTP 403; safari: HTTP 403; edge: HTTP 403",
-  "at": "2026-12-12T05:00Z"
- }
+ ]
 }

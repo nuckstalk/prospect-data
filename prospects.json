@@ -35,7 +35,7 @@
    "a": 19,
    "tp": 37,
    "ppg": 1.2758620689655173,
-   "pim": 16,
+   "pim": 18,
    "pm": 9
   },
   "Braeden Cootes": {
@@ -180,13 +180,13 @@
    "ep": 14,
    "team": "Michigan State",
    "lg": "NCAA",
-   "gp": 14,
+   "gp": 15,
    "g": 11,
    "a": 7,
    "tp": 18,
-   "ppg": 1.2857142857142858,
+   "ppg": 1.2,
    "pim": 12,
-   "pm": 4
+   "pm": 6
   },
   "Sawyer Mynio": {
    "ep": 16,
@@ -336,11 +336,11 @@
    "team": "Kalamazoo Wings",
    "lg": "ECHL",
    "gp": 10,
-   "gaa": 2.89,
-   "svp": ".919",
+   "gaa": 2.77,
+   "svp": ".922",
    "so": 0,
    "rec": "5-2-2",
-   "toi": 582.28
+   "toi": 605.9
   },
   "Alexei Medvedev": {
    "team": "Peterborough Petes",
@@ -447,12 +447,12 @@
      "lg": "ECHL",
      "dgp": 1,
      "res": "",
-     "gaa": 2.89,
-     "svp": ".919",
+     "gaa": 2.77,
+     "svp": ".922",
      "sgp": 10,
      "rec0": "5-2-2",
      "ga": 2,
-     "min": 33.8,
+     "min": 57.4,
      "bgaa": 2.84,
      "btoi": 548.47
     },
@@ -470,6 +470,19 @@
      "min": 47.2,
      "bgaa": 2.85,
      "btoi": 1009.95
+    },
+    {
+     "k": "S",
+     "name": "Anthony Romani",
+     "lg": "NCAA",
+     "dgp": 1,
+     "dg": 0,
+     "da": 0,
+     "dtp": 0,
+     "sgp": 15,
+     "sg": 11,
+     "sa": 7,
+     "stp": 18
     }
    ]
   },

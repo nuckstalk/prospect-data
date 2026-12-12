@@ -7711,24 +7711,44 @@
    "dseq": 4
   },
   {
+   "abbr": "COL",
+   "name": "Colorado Eagles",
+   "nick": "Eagles",
+   "div": "Pacific",
+   "conf": "Western",
+   "gp": 26,
+   "w": 10,
+   "l": 11,
+   "otl": 5,
+   "pts": 25,
+   "gf": 75,
+   "ga": 80,
+   "diff": -5,
+   "l10": "2-5-3",
+   "strk": "1-0-1-0",
+   "lseq": 23,
+   "cseq": 12,
+   "dseq": 8
+  },
+  {
    "abbr": "SJ",
    "name": "San Jose Barracuda",
    "nick": "Barracuda",
    "div": "Pacific",
    "conf": "Western",
-   "gp": 26,
+   "gp": 27,
    "w": 12,
-   "l": 14,
+   "l": 15,
    "otl": 0,
    "pts": 24,
    "gf": 79,
    "ga": 98,
    "diff": -19,
    "l10": "5-5-0",
-   "strk": "4-0-0-0",
-   "lseq": 24,
-   "cseq": 12,
-   "dseq": 8
+   "strk": "0-1-0-0",
+   "lseq": 26,
+   "cseq": 13,
+   "dseq": 9
   },
   {
    "abbr": "HAM",
@@ -7771,26 +7791,6 @@
    "dseq": 7
   },
   {
-   "abbr": "COL",
-   "name": "Colorado Eagles",
-   "nick": "Eagles",
-   "div": "Pacific",
-   "conf": "Western",
-   "gp": 25,
-   "w": 9,
-   "l": 11,
-   "otl": 5,
-   "pts": 23,
-   "gf": 75,
-   "ga": 80,
-   "diff": -5,
-   "l10": "1-6-3",
-   "strk": "0-3-3-0",
-   "lseq": 26,
-   "cseq": 13,
-   "dseq": 9
-  },
-  {
    "abbr": "SYR",
    "name": "Syracuse Crunch",
    "nick": "Crunch",
@@ -7806,7 +7806,7 @@
    "diff": -11,
    "l10": "4-4-2",
    "strk": "0-2-1-0",
-   "lseq": 23,
+   "lseq": 24,
    "cseq": 12,
    "dseq": 6
   },
@@ -7914,7 +7914,7 @@
  "team": {
   "gf": {
    "v": 2.96,
-   "rank": 19
+   "rank": 17
   },
   "ga": {
    "v": 3.04,
@@ -8012,5 +8012,5 @@
    "home": false
   }
  ],
- "updated": "2026-12-12T05:00:22Z"
+ "updated": "2026-12-12T05:15:16Z"
 }

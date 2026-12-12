@@ -719,8 +719,8 @@
    "shg": 0,
    "gwg": null,
    "otg": null,
-   "sog": 48,
-   "shp": 2.1,
+   "sog": 49,
+   "shp": 2.0,
    "toi": null,
    "fo": null,
    "img": "https://assets.leaguestat.com/ahl/240x240/10077.jpg",
@@ -1032,8 +1032,8 @@
    "shg": 0,
    "gwg": null,
    "otg": null,
-   "sog": 49,
-   "shp": 12.2,
+   "sog": 50,
+   "shp": 12.0,
    "toi": null,
    "fo": null,
    "img": "https://assets.leaguestat.com/ahl/240x240/11053.jpg",
@@ -1761,7 +1761,7 @@
    "name": "Kole Lind",
    "id": "7101",
    "pos": "RW",
-   "gp": 24,
+   "gp": 25,
    "g": 4,
    "a": 8,
    "pts": 12,
@@ -1771,8 +1771,8 @@
    "shg": 0,
    "gwg": null,
    "otg": null,
-   "sog": 40,
-   "shp": 10.0,
+   "sog": 41,
+   "shp": 9.8,
    "toi": null,
    "fo": null,
    "img": "https://assets.leaguestat.com/ahl/240x240/7101.jpg",
@@ -1781,7 +1781,7 @@
     [
      "2026-27",
      "Abbotsford Canucks",
-     24,
+     25,
      4,
      8,
      12
@@ -2997,8 +2997,8 @@
    "shg": 0,
    "gwg": null,
    "otg": null,
-   "sog": 33,
-   "shp": 9.1,
+   "sog": 34,
+   "shp": 8.8,
    "toi": null,
    "fo": null,
    "img": "https://assets.leaguestat.com/ahl/240x240/9962.jpg",
@@ -4135,7 +4135,7 @@
    "name": "Akil Thomas",
    "id": "7682",
    "pos": "C",
-   "gp": 10,
+   "gp": 11,
    "g": 5,
    "a": 1,
    "pts": 6,
@@ -4145,8 +4145,8 @@
    "shg": 0,
    "gwg": null,
    "otg": null,
-   "sog": 14,
-   "shp": 35.7,
+   "sog": 15,
+   "shp": 33.3,
    "toi": null,
    "fo": null,
    "img": "https://assets.leaguestat.com/ahl/240x240/7682.jpg",
@@ -4155,7 +4155,7 @@
     [
      "2026-27",
      "Abbotsford Canucks",
-     10,
+     11,
      5,
      1,
      6
@@ -5360,7 +5360,7 @@
    "name": "Austin Brimmer",
    "id": "10973",
    "pos": "RW",
-   "gp": 18,
+   "gp": 19,
    "g": 1,
    "a": 3,
    "pts": 4,
@@ -5370,8 +5370,8 @@
    "shg": 0,
    "gwg": null,
    "otg": null,
-   "sog": 11,
-   "shp": 9.1,
+   "sog": 14,
+   "shp": 7.1,
    "toi": null,
    "fo": null,
    "img": "https://assets.leaguestat.com/ahl/240x240/10973.jpg",
@@ -5380,7 +5380,7 @@
     [
      "2026-27",
      "Abbotsford Canucks",
-     18,
+     19,
      1,
      3,
      4
@@ -6711,7 +6711,7 @@
    "shg": 0,
    "gwg": null,
    "otg": null,
-   "sog": 5,
+   "sog": 7,
    "shp": 0.0,
    "toi": null,
    "fo": null,
@@ -6855,23 +6855,75 @@
      0
     ]
    ]
+  },
+  {
+   "name": "Zach Urdahl",
+   "id": "10852",
+   "pos": "LW",
+   "gp": 1,
+   "g": 0,
+   "a": 0,
+   "pts": 0,
+   "pm": 0,
+   "pim": 0,
+   "ppg": 0,
+   "shg": 0,
+   "gwg": null,
+   "otg": null,
+   "sog": 2,
+   "shp": 0.0,
+   "toi": null,
+   "fo": null,
+   "img": "https://assets.leaguestat.com/ahl/240x240/10852.jpg",
+   "bd": "2001-10-13",
+   "career": [
+    [
+     "2026-27",
+     "Abbotsford Canucks",
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     "2025-26",
+     "Wilkes-Barre/Scranton Penguins",
+     12,
+     0,
+     1,
+     1
+    ]
+   ],
+   "log": [
+    [
+     "2026-12-11",
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0
+    ]
+   ]
   }
  ],
  "goalies": [
   {
    "name": "Nikita Tolopilo",
    "id": "9983",
-   "gp": 18,
+   "gp": 17,
    "gs": null,
    "w": 9,
    "l": 4,
    "otl": 4,
-   "gaa": 2.54,
-   "svp": ".900",
+   "gaa": 2.57,
+   "svp": ".901",
    "so": 0,
-   "sa": 462,
-   "sv": 416,
-   "ga": 46,
+   "sa": 443,
+   "sv": 399,
+   "ga": 44,
    "img": "https://assets.leaguestat.com/ahl/240x240/9983.jpg",
    "bd": "2000-04-06",
    "career": [
@@ -6879,14 +6931,14 @@
      "2026-27",
      "Abbotsford Canucks",
      17,
-     8,
+     9,
      4,
      7,
      2.57,
-     ".900",
+     ".901",
      44,
-     442,
-     1027.0
+     443,
+     1029.0
     ],
     [
      "2025-26",
@@ -7572,7 +7624,7 @@
    "gf": 74,
    "ga": 76,
    "diff": -2,
-   "l10": "3-5-1-2",
+   "l10": "3-4-1-2",
    "strk": "1-0-0-0",
    "lseq": 14,
    "cseq": 8,
@@ -7814,8 +7866,8 @@
    "diff": -32,
    "l10": "1-9-0",
    "strk": "1-0-0-0",
-   "lseq": 32,
-   "cseq": 17,
+   "lseq": 31,
+   "cseq": 16,
    "dseq": 7
   },
   {
@@ -7844,18 +7896,18 @@
    "nick": "Condors",
    "div": "Pacific",
    "conf": "Western",
-   "gp": 24,
+   "gp": 25,
    "w": 5,
-   "l": 13,
+   "l": 14,
    "otl": 6,
    "pts": 16,
    "gf": 57,
    "ga": 92,
    "diff": -35,
-   "l10": "0-6-2-2",
-   "strk": "0-6-2-2",
-   "lseq": 31,
-   "cseq": 16,
+   "l10": "0-7-2-1",
+   "strk": "0-7-2-2",
+   "lseq": 32,
+   "cseq": 17,
    "dseq": 10
   }
  ],
@@ -7960,5 +8012,5 @@
    "home": false
   }
  ],
- "updated": "2026-12-12T04:45:18Z"
+ "updated": "2026-12-12T05:00:22Z"
 }

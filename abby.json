@@ -7306,7 +7306,7 @@
    "diff": 19,
    "l10": "5-3-1-1",
    "strk": "0-1-0-1",
-   "lseq": 8,
+   "lseq": 9,
    "cseq": 5,
    "dseq": 3
   },
@@ -7391,6 +7391,26 @@
    "dseq": 2
   },
   {
+   "abbr": "HER",
+   "name": "Hershey Bears",
+   "nick": "Bears",
+   "div": "Atlantic",
+   "conf": "Eastern",
+   "gp": 26,
+   "w": 17,
+   "l": 9,
+   "otl": 0,
+   "pts": 34,
+   "gf": 86,
+   "ga": 69,
+   "diff": 17,
+   "l10": "7-3-0",
+   "strk": "1-0-0-0",
+   "lseq": 7,
+   "cseq": 3,
+   "dseq": 1
+  },
+  {
    "abbr": "LAV",
    "name": "Laval Rocket",
    "nick": "Rocket",
@@ -7441,33 +7461,13 @@
    "l": 5,
    "otl": 5,
    "pts": 33,
-   "gf": 89,
+   "gf": 91,
    "ga": 66,
-   "diff": 23,
+   "diff": 25,
    "l10": "7-1-0-2",
    "strk": "6-0-0-2",
    "lseq": 4,
    "cseq": 1,
-   "dseq": 1
-  },
-  {
-   "abbr": "HER",
-   "name": "Hershey Bears",
-   "nick": "Bears",
-   "div": "Atlantic",
-   "conf": "Eastern",
-   "gp": 25,
-   "w": 16,
-   "l": 9,
-   "otl": 0,
-   "pts": 32,
-   "gf": 86,
-   "ga": 69,
-   "diff": 17,
-   "l10": "7-3-0",
-   "strk": "0-1-0-0",
-   "lseq": 9,
-   "cseq": 4,
    "dseq": 1
   },
   {
@@ -7526,8 +7526,8 @@
    "diff": 19,
    "l10": "8-2-0",
    "strk": "1-0-0-0",
-   "lseq": 7,
-   "cseq": 3,
+   "lseq": 8,
+   "cseq": 4,
    "dseq": 3
   },
   {
@@ -7636,16 +7636,16 @@
    "nick": "Penguins",
    "div": "Atlantic",
    "conf": "Eastern",
-   "gp": 26,
+   "gp": 27,
    "w": 12,
-   "l": 11,
+   "l": 12,
    "otl": 3,
    "pts": 27,
    "gf": 80,
    "ga": 84,
    "diff": -4,
    "l10": "4-6-0",
-   "strk": "1-0-0-0",
+   "strk": "0-1-0-0",
    "lseq": 21,
    "cseq": 10,
    "dseq": 6
@@ -7762,8 +7762,8 @@
    "otl": 2,
    "pts": 24,
    "gf": 72,
-   "ga": 91,
-   "diff": -19,
+   "ga": 93,
+   "diff": -21,
    "l10": "6-4-0",
    "strk": "3-0-0-0",
    "lseq": 26,
@@ -8012,5 +8012,5 @@
    "home": false
   }
  ],
- "updated": "2026-12-12T22:30:17Z"
+ "updated": "2026-12-12T22:45:15Z"
 }

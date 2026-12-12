@@ -7266,8 +7266,8 @@
    "otl": 2,
    "pts": 30,
    "gf": 76,
-   "ga": 77,
-   "diff": -1,
+   "ga": 78,
+   "diff": -2,
    "l10": "6-3-1",
    "strk": "0-1-1-0",
    "lseq": 18,
@@ -7325,9 +7325,9 @@
    "l": 7,
    "otl": 1,
    "pts": 29,
-   "gf": 61,
+   "gf": 62,
    "ga": 54,
-   "diff": 7,
+   "diff": 8,
    "l10": "4-5-1",
    "strk": "1-0-0-0",
    "lseq": 7,
@@ -7345,9 +7345,9 @@
    "l": 8,
    "otl": 1,
    "pts": 29,
-   "gf": 80,
+   "gf": 81,
    "ga": 62,
-   "diff": 18,
+   "diff": 19,
    "l10": "7-3-0",
    "strk": "0-1-0-0",
    "lseq": 10,
@@ -7506,8 +7506,8 @@
    "otl": 4,
    "pts": 22,
    "gf": 57,
-   "ga": 66,
-   "diff": -9,
+   "ga": 67,
+   "diff": -10,
    "l10": "4-4-2",
    "strk": "0-1-1-0",
    "lseq": 23,
@@ -7710,6 +7710,14 @@
    "opp": "Hamilton Hammers",
    "home": true,
    "live": false
+  },
+  {
+   "iso": "2026-12-18T18:00:00-07:00",
+   "date": "Fri Dec 18",
+   "time": "6:00 PM PT",
+   "opp": "Calgary Wranglers",
+   "home": false,
+   "live": false
   }
  ],
  "upcoming": [
@@ -7756,5 +7764,5 @@
    "home": false
   }
  ],
- "updated": "2026-12-12T00:45:16Z"
+ "updated": "2026-12-12T01:00:21Z"
 }

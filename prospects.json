@@ -264,13 +264,13 @@
    "ep": 22,
    "team": "Northeastern",
    "lg": "NCAA",
-   "gp": 9,
-   "g": 2,
+   "gp": 10,
+   "g": 3,
    "a": 1,
-   "tp": 3,
-   "ppg": 0.3333333333333333,
+   "tp": 4,
+   "ppg": 0.4,
    "pim": 4,
-   "pm": 3
+   "pm": 4
   },
   "Aiden Celebrini": {
    "ep": 24,
@@ -494,6 +494,19 @@
      "sg": 7,
      "sa": 16,
      "stp": 23
+    },
+    {
+     "k": "S",
+     "name": "Matthew Perkins",
+     "lg": "NCAA",
+     "dgp": 1,
+     "dg": 1,
+     "da": 0,
+     "dtp": 1,
+     "sgp": 10,
+     "sg": 3,
+     "sa": 1,
+     "stp": 4
     }
    ]
   },

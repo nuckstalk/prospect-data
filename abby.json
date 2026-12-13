@@ -7713,6 +7713,26 @@
    "diff": 0,
    "l10": "6-3-1",
    "strk": "0-2-0-0",
+   "lseq": 15,
+   "cseq": 9,
+   "dseq": 6
+  },
+  {
+   "abbr": "ONT",
+   "name": "Ontario Reign",
+   "nick": "Reign",
+   "div": "Pacific",
+   "conf": "Western",
+   "gp": 27,
+   "w": 15,
+   "l": 10,
+   "otl": 2,
+   "pts": 32,
+   "gf": 83,
+   "ga": 80,
+   "diff": 3,
+   "l10": "6-3-1",
+   "strk": "1-0-1-0",
    "lseq": 14,
    "cseq": 8,
    "dseq": 5
@@ -7798,41 +7818,21 @@
    "dseq": 4
   },
   {
-   "abbr": "ONT",
-   "name": "Ontario Reign",
-   "nick": "Reign",
-   "div": "Pacific",
-   "conf": "Western",
-   "gp": 26,
-   "w": 14,
-   "l": 10,
-   "otl": 2,
-   "pts": 30,
-   "gf": 83,
-   "ga": 80,
-   "diff": 3,
-   "l10": "6-3-1",
-   "strk": "0-1-1-0",
-   "lseq": 15,
-   "cseq": 9,
-   "dseq": 6
-  },
-  {
    "abbr": "SD",
    "name": "San Diego Gulls",
    "nick": "Gulls",
    "div": "Pacific",
    "conf": "Western",
-   "gp": 26,
+   "gp": 27,
    "w": 13,
    "l": 9,
-   "otl": 4,
-   "pts": 30,
+   "otl": 5,
+   "pts": 31,
    "gf": 83,
    "ga": 74,
    "diff": 9,
-   "l10": "6-3-1",
-   "strk": "0-1-0-0",
+   "l10": "5-3-2",
+   "strk": "0-1-1-0",
    "lseq": 16,
    "cseq": 10,
    "dseq": 7
@@ -8125,7 +8125,7 @@
   },
   "ga": {
    "v": 3.0,
-   "rank": 17
+   "rank": 18
   },
   "pt": {
    "v": 59.6,
@@ -8211,5 +8211,5 @@
    "home": false
   }
  ],
- "updated": "2026-12-13T05:00:18Z"
+ "updated": "2026-12-13T05:15:19Z"
 }

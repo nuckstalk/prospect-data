@@ -18,13 +18,13 @@
    "ep": 2,
    "team": "Boston Univ.",
    "lg": "NCAA",
-   "gp": 19,
+   "gp": 20,
    "g": 7,
    "a": 11,
    "tp": 18,
-   "ppg": 0.9473684210526315,
+   "ppg": 0.9,
    "pim": 12,
-   "pm": 4
+   "pm": 8
   },
   "Adam Novotný": {
    "ep": 3,
@@ -102,13 +102,13 @@
    "ep": 9,
    "team": "Boston Univ.",
    "lg": "NCAA",
-   "gp": 19,
+   "gp": 20,
    "g": 4,
    "a": 4,
    "tp": 8,
-   "ppg": 0.42105263157894735,
+   "ppg": 0.4,
    "pim": 8,
-   "pm": 3
+   "pm": 4
   },
   "Ty Mueller": {
    "ep": 10,
@@ -264,25 +264,25 @@
    "ep": 22,
    "team": "Northeastern",
    "lg": "NCAA",
-   "gp": 10,
+   "gp": 11,
    "g": 3,
    "a": 1,
    "tp": 4,
-   "ppg": 0.4,
+   "ppg": 0.36363636363636365,
    "pim": 4,
-   "pm": 4
+   "pm": 3
   },
   "Aiden Celebrini": {
    "ep": 24,
    "team": "Boston Univ.",
    "lg": "NCAA",
-   "gp": 17,
+   "gp": 18,
    "g": 0,
    "a": 2,
    "tp": 2,
-   "ppg": 0.11764705882352941,
+   "ppg": 0.1111111111111111,
    "pim": 6,
-   "pm": -2
+   "pm": -1
   },
   "Daimon Gardner": {
    "ep": 25,
@@ -400,6 +400,58 @@
      "sgp": 27,
      "sg": 1,
      "sa": 1,
+     "stp": 2
+    },
+    {
+     "k": "S",
+     "name": "Caleb Malhotra",
+     "lg": "NCAA",
+     "dgp": 1,
+     "dg": 0,
+     "da": 0,
+     "dtp": 0,
+     "sgp": 20,
+     "sg": 7,
+     "sa": 11,
+     "stp": 18
+    },
+    {
+     "k": "S",
+     "name": "Niklas Aaram-Olsen",
+     "lg": "NCAA",
+     "dgp": 1,
+     "dg": 0,
+     "da": 0,
+     "dtp": 0,
+     "sgp": 20,
+     "sg": 4,
+     "sa": 4,
+     "stp": 8
+    },
+    {
+     "k": "S",
+     "name": "Matthew Perkins",
+     "lg": "NCAA",
+     "dgp": 1,
+     "dg": 0,
+     "da": 0,
+     "dtp": 0,
+     "sgp": 11,
+     "sg": 3,
+     "sa": 1,
+     "stp": 4
+    },
+    {
+     "k": "S",
+     "name": "Aiden Celebrini",
+     "lg": "NCAA",
+     "dgp": 1,
+     "dg": 0,
+     "da": 0,
+     "dtp": 0,
+     "sgp": 18,
+     "sg": 0,
+     "sa": 2,
      "stp": 2
     }
    ]

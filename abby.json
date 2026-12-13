@@ -8165,6 +8165,14 @@
    "opp": "Calgary Wranglers",
    "home": false,
    "live": false
+  },
+  {
+   "iso": "2026-12-20T12:00:00-07:00",
+   "date": "Sun Dec 20",
+   "time": "12:00 PM PT",
+   "opp": "Calgary Wranglers",
+   "home": false,
+   "live": false
   }
  ],
  "upcoming": [
@@ -8211,5 +8219,5 @@
    "home": false
   }
  ],
- "updated": "2026-12-13T05:15:19Z"
+ "updated": "2026-12-13T19:00:23Z"
 }

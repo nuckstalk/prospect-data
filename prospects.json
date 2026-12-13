@@ -335,7 +335,7 @@
   "Aku Koskenvuo": {
    "team": "Kalamazoo Wings",
    "lg": "ECHL",
-   "gp": 10,
+   "gp": 11,
    "gaa": 2.77,
    "svp": ".922",
    "so": 0,
@@ -401,6 +401,21 @@
      "sg": 19,
      "sa": 19,
      "stp": 38
+    },
+    {
+     "k": "G",
+     "name": "Aku Koskenvuo",
+     "lg": "ECHL",
+     "dgp": 1,
+     "res": "",
+     "gaa": 2.77,
+     "svp": ".922",
+     "sgp": 11,
+     "rec0": "5-3-2",
+     "gaa0": 2.77,
+     "toi0": 606.37,
+     "bgaa": 2.77,
+     "btoi": 606.37
     }
    ]
   },

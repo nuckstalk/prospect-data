@@ -7513,7 +7513,7 @@
    "diff": 20,
    "l10": "6-3-0-1",
    "strk": "1-0-0-1",
-   "lseq": 8,
+   "lseq": 7,
    "cseq": 5,
    "dseq": 3
   },
@@ -7553,7 +7553,7 @@
    "diff": 14,
    "l10": "8-2-0",
    "strk": "5-0-0-0",
-   "lseq": 10,
+   "lseq": 9,
    "cseq": 6,
    "dseq": 3
   },
@@ -7608,8 +7608,8 @@
    "l": 5,
    "otl": 5,
    "pts": 35,
-   "gf": 96,
-   "ga": 73,
+   "gf": 97,
+   "ga": 74,
    "diff": 23,
    "l10": "7-1-0-2",
    "strk": "7-0-0-2",
@@ -7633,8 +7633,8 @@
    "diff": 18,
    "l10": "7-3-0",
    "strk": "1-0-0-0",
-   "lseq": 9,
-   "cseq": 4,
+   "lseq": 8,
+   "cseq": 3,
    "dseq": 1
   },
   {
@@ -7658,23 +7658,43 @@
    "dseq": 4
   },
   {
+   "abbr": "PRO",
+   "name": "Providence Bruins",
+   "nick": "Bruins",
+   "div": "Atlantic",
+   "conf": "Eastern",
+   "gp": 27,
+   "w": 16,
+   "l": 10,
+   "otl": 1,
+   "pts": 33,
+   "gf": 93,
+   "ga": 73,
+   "diff": 20,
+   "l10": "7-2-1",
+   "strk": "2-0-1-0",
+   "lseq": 12,
+   "cseq": 6,
+   "dseq": 2
+  },
+  {
    "abbr": "ROC",
    "name": "Rochester Americans",
    "nick": "Americans",
    "div": "North",
    "conf": "Eastern",
-   "gp": 25,
+   "gp": 26,
    "w": 16,
-   "l": 8,
+   "l": 9,
    "otl": 1,
    "pts": 33,
    "gf": 92,
    "ga": 72,
    "diff": 20,
-   "l10": "8-2-0",
-   "strk": "2-0-0-0",
-   "lseq": 7,
-   "cseq": 3,
+   "l10": "7-3-0",
+   "strk": "0-1-0-0",
+   "lseq": 10,
+   "cseq": 4,
    "dseq": 3
   },
   {
@@ -7736,26 +7756,6 @@
    "lseq": 14,
    "cseq": 8,
    "dseq": 5
-  },
-  {
-   "abbr": "PRO",
-   "name": "Providence Bruins",
-   "nick": "Bruins",
-   "div": "Atlantic",
-   "conf": "Eastern",
-   "gp": 26,
-   "w": 15,
-   "l": 10,
-   "otl": 1,
-   "pts": 31,
-   "gf": 93,
-   "ga": 73,
-   "diff": 20,
-   "l10": "7-2-1",
-   "strk": "1-0-1-0",
-   "lseq": 12,
-   "cseq": 6,
-   "dseq": 2
   },
   {
    "abbr": "CLT",
@@ -7848,9 +7848,9 @@
    "l": 12,
    "otl": 3,
    "pts": 27,
-   "gf": 80,
+   "gf": 81,
    "ga": 85,
-   "diff": -5,
+   "diff": -4,
    "l10": "4-6-0",
    "strk": "0-1-0-0",
    "lseq": 20,
@@ -7988,8 +7988,8 @@
    "l": 10,
    "otl": 4,
    "pts": 24,
-   "gf": 65,
-   "ga": 72,
+   "gf": 66,
+   "ga": 73,
    "diff": -7,
    "l10": "5-4-1",
    "strk": "1-0-0-0",
@@ -8089,8 +8089,8 @@
    "otl": 3,
    "pts": 19,
    "gf": 66,
-   "ga": 97,
-   "diff": -31,
+   "ga": 98,
+   "diff": -32,
    "l10": "2-6-1-1",
    "strk": "2-0-0-0",
    "lseq": 29,
@@ -8129,7 +8129,7 @@
   },
   "pt": {
    "v": 59.6,
-   "rank": 12
+   "rank": 13
   }
  },
  "live": false,
@@ -8219,5 +8219,5 @@
    "home": false
   }
  ],
- "updated": "2026-12-13T22:30:21Z"
+ "updated": "2026-12-13T22:45:16Z"
 }

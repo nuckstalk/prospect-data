@@ -581,6 +581,45 @@
      "sg": 3,
      "sa": 11,
      "stp": 14
+    },
+    {
+     "k": "S",
+     "name": "Ty Mueller",
+     "lg": "NHL",
+     "dgp": 1,
+     "dg": 0,
+     "da": 2,
+     "dtp": 2,
+     "sgp": 11,
+     "sg": 0,
+     "sa": 4,
+     "stp": 4
+    },
+    {
+     "k": "S",
+     "name": "Braeden Cootes",
+     "lg": "NHL",
+     "dgp": 1,
+     "dg": 0,
+     "da": 0,
+     "dtp": 0,
+     "sgp": 3,
+     "sg": 0,
+     "sa": 0,
+     "stp": 0
+    },
+    {
+     "k": "S",
+     "name": "Kirill Kudryavtsev",
+     "lg": "NHL",
+     "dgp": 1,
+     "dg": 0,
+     "da": 0,
+     "dtp": 0,
+     "sgp": 6,
+     "sg": 0,
+     "sa": 0,
+     "stp": 0
     }
    ]
   },

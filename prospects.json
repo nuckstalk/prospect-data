@@ -168,11 +168,11 @@
    "ep": 13,
    "team": "Quinnipiac Univ.",
    "lg": "NCAA",
-   "gp": 8,
+   "gp": 9,
    "g": 3,
    "a": 4,
    "tp": 7,
-   "ppg": 0.875,
+   "ppg": 0.7777777777777778,
    "pim": 2,
    "pm": 8
   },
@@ -216,11 +216,11 @@
    "ep": 18,
    "team": "Quinnipiac",
    "lg": "NCAA",
-   "gp": 16,
+   "gp": 17,
    "g": 1,
    "a": 6,
    "tp": 7,
-   "ppg": 0.4375,
+   "ppg": 0.4117647058823529,
    "pim": 14,
    "pm": 3
   },
@@ -529,6 +529,32 @@
      "svp": ".906",
      "sgp": 10,
      "ga": 2
+    },
+    {
+     "k": "S",
+     "name": "Parker Alcos",
+     "lg": "NCAA",
+     "dgp": 1,
+     "dg": 0,
+     "da": 0,
+     "dtp": 0,
+     "sgp": 9,
+     "sg": 3,
+     "sa": 4,
+     "stp": 7
+    },
+    {
+     "k": "S",
+     "name": "Matthew Lansing",
+     "lg": "NCAA",
+     "dgp": 1,
+     "dg": 0,
+     "da": 0,
+     "dtp": 0,
+     "sgp": 17,
+     "sg": 1,
+     "sa": 6,
+     "stp": 7
     }
    ]
   },

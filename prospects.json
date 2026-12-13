@@ -31,12 +31,12 @@
    "team": "Peterborough Petes",
    "lg": "OHL",
    "gp": 30,
-   "g": 18,
+   "g": 19,
    "a": 19,
-   "tp": 37,
-   "ppg": 1.2333333333333334,
+   "tp": 38,
+   "ppg": 1.2666666666666666,
    "pim": 18,
-   "pm": 9
+   "pm": 10
   },
   "Braeden Cootes": {
    "ep": 4,
@@ -394,13 +394,13 @@
      "name": "Adam Novotný",
      "lg": "OHL",
      "dgp": 1,
-     "dg": 0,
+     "dg": 1,
      "da": 0,
-     "dtp": 0,
+     "dtp": 1,
      "sgp": 30,
-     "sg": 18,
+     "sg": 19,
      "sa": 19,
-     "stp": 37
+     "stp": 38
     }
    ]
   },

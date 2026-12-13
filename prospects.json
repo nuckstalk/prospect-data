@@ -66,13 +66,13 @@
    "ep": 6,
    "team": "Medicine Hat Tigers",
    "lg": "WHL",
-   "gp": 27,
+   "gp": 28,
    "g": 7,
-   "a": 16,
-   "tp": 23,
-   "ppg": 0.8518518518518519,
+   "a": 17,
+   "tp": 24,
+   "ppg": 0.8571428571428571,
    "pim": 22,
-   "pm": 14
+   "pm": 15
   },
   "Brooks Rogowski": {
    "ep": 7,
@@ -555,6 +555,19 @@
      "sg": 1,
      "sa": 6,
      "stp": 7
+    },
+    {
+     "k": "S",
+     "name": "Yaroslav Bryzgalov",
+     "lg": "WHL",
+     "dgp": 1,
+     "dg": 0,
+     "da": 1,
+     "dtp": 1,
+     "sgp": 28,
+     "sg": 7,
+     "sa": 17,
+     "stp": 24
     }
    ]
   },

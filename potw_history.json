@@ -1,12 +1,22 @@
 [
  {
+  "week": "Dec 7 - 13",
+  "name": "Ty Mueller",
+  "lg": "NHL",
+  "gp": 3,
+  "g": 0,
+  "a": 3,
+  "pts": 3
+ },
+ {
   "week": "Nov 30 - Dec 6",
   "name": "Parker Alcos",
   "lg": "NCAA",
   "gp": 2,
   "g": 2,
   "a": 3,
-  "pts": 5
+  "pts": 5,
+  "url": "https://www.nuckstalk.com/post/five-points-in-his-return-for-parker-alcos"
  },
  {
   "week": "Nov 23 - 29",

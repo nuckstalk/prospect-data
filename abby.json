@@ -7558,6 +7558,26 @@
    "dseq": 1
   },
   {
+   "abbr": "MIL",
+   "name": "Milwaukee Admirals",
+   "nick": "Admirals",
+   "div": "Central",
+   "conf": "Western",
+   "gp": 27,
+   "w": 18,
+   "l": 8,
+   "otl": 1,
+   "pts": 37,
+   "gf": 75,
+   "ga": 62,
+   "diff": 13,
+   "l10": "8-2-0",
+   "strk": "1-0-0-0",
+   "lseq": 5,
+   "cseq": 4,
+   "dseq": 2
+  },
+  {
    "abbr": "HSK",
    "name": "Henderson Silver Knights",
    "nick": "Silver Knights",
@@ -7575,26 +7595,6 @@
    "strk": "3-0-1-0",
    "lseq": 3,
    "cseq": 3,
-   "dseq": 2
-  },
-  {
-   "abbr": "MIL",
-   "name": "Milwaukee Admirals",
-   "nick": "Admirals",
-   "div": "Central",
-   "conf": "Western",
-   "gp": 26,
-   "w": 17,
-   "l": 8,
-   "otl": 1,
-   "pts": 35,
-   "gf": 74,
-   "ga": 62,
-   "diff": 12,
-   "l10": "7-3-0",
-   "strk": "0-1-0-0",
-   "lseq": 5,
-   "cseq": 4,
    "dseq": 2
   },
   {
@@ -7848,9 +7848,9 @@
    "l": 12,
    "otl": 3,
    "pts": 27,
-   "gf": 81,
+   "gf": 83,
    "ga": 85,
-   "diff": -4,
+   "diff": -2,
    "l10": "4-6-0",
    "strk": "0-1-0-0",
    "lseq": 21,
@@ -7896,6 +7896,26 @@
    "lseq": 19,
    "cseq": 9,
    "dseq": 5
+  },
+  {
+   "abbr": "CHI",
+   "name": "Chicago Wolves",
+   "nick": "Wolves",
+   "div": "Central",
+   "conf": "Western",
+   "gp": 26,
+   "w": 12,
+   "l": 12,
+   "otl": 2,
+   "pts": 26,
+   "gf": 74,
+   "ga": 89,
+   "diff": -15,
+   "l10": "5-4-0-1",
+   "strk": "0-1-0-1",
+   "lseq": 22,
+   "cseq": 11,
+   "dseq": 4
   },
   {
    "abbr": "SJ",
@@ -7956,26 +7976,6 @@
    "lseq": 24,
    "cseq": 12,
    "dseq": 8
-  },
-  {
-   "abbr": "CHI",
-   "name": "Chicago Wolves",
-   "nick": "Wolves",
-   "div": "Central",
-   "conf": "Western",
-   "gp": 25,
-   "w": 12,
-   "l": 12,
-   "otl": 1,
-   "pts": 25,
-   "gf": 74,
-   "ga": 88,
-   "diff": -14,
-   "l10": "6-4-0",
-   "strk": "0-1-0-0",
-   "lseq": 22,
-   "cseq": 11,
-   "dseq": 4
   },
   {
    "abbr": "IA",
@@ -8089,8 +8089,8 @@
    "otl": 3,
    "pts": 19,
    "gf": 66,
-   "ga": 98,
-   "diff": -32,
+   "ga": 100,
+   "diff": -34,
    "l10": "2-6-1-1",
    "strk": "2-0-0-0",
    "lseq": 29,
@@ -8219,5 +8219,5 @@
    "home": false
   }
  ],
- "updated": "2026-12-14T00:00:23Z"
+ "updated": "2026-12-14T00:15:22Z"
 }

@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-15T03:15:24Z",
+ "updated": "2026-12-15T05:45:21Z",
  "results": [
+  {
+   "opp": "San Jose Sharks",
+   "abbr": "SJS",
+   "home": false,
+   "date": "Dec 14",
+   "us": 2,
+   "them": 5,
+   "res": "L"
+  },
   {
    "opp": "Los Angeles Kings",
    "abbr": "LAK",
@@ -17,15 +26,6 @@
    "date": "Dec 10",
    "us": 1,
    "them": 5,
-   "res": "L"
-  },
-  {
-   "opp": "Washington Capitals",
-   "abbr": "WSH",
-   "home": true,
-   "date": "Dec 7",
-   "us": 2,
-   "them": 4,
    "res": "L"
   }
  ],

@@ -457,7 +457,7 @@
      0,
      0,
      0,
-     0,
+     1,
      0,
      0
     ],
@@ -803,7 +803,7 @@
      0,
      0,
      0,
-     0,
+     1,
      0,
      0
     ],
@@ -3794,12 +3794,12 @@
    "name": "Jimmy Schuldt",
    "id": "7767",
    "pos": "D",
-   "gp": 26,
+   "gp": 27,
    "g": 2,
    "a": 6,
    "pts": 8,
    "pm": 0,
-   "pim": 18,
+   "pim": 23,
    "ppg": 0,
    "shg": 0,
    "gwg": null,
@@ -3814,7 +3814,7 @@
     [
      "2026-27",
      "Abbotsford Canucks",
-     26,
+     27,
      2,
      6,
      8
@@ -3883,7 +3883,7 @@
      0,
      0,
      0,
-     0,
+     5,
      0,
      0,
      0
@@ -7021,7 +7021,7 @@
      0,
      0,
      0,
-     0,
+     1,
      0,
      0
     ],
@@ -7309,7 +7309,7 @@
   {
    "name": "Nikita Tolopilo",
    "id": "9983",
-   "gp": 17,
+   "gp": 18,
    "gs": null,
    "w": 9,
    "l": 4,
@@ -7326,7 +7326,7 @@
     [
      "2026-27",
      "Abbotsford Canucks",
-     17,
+     18,
      9,
      4,
      7,
@@ -7377,6 +7377,15 @@
     ]
    ],
    "log": [
+    [
+     "2026-12-15",
+     "",
+     3,
+     0,
+     396,
+     0,
+     1
+    ],
     [
      "2026-12-11",
      "W",
@@ -7826,9 +7835,9 @@
    "l": 6,
    "otl": 5,
    "pts": 35,
-   "gf": 98,
+   "gf": 99,
    "ga": 80,
-   "diff": 18,
+   "diff": 19,
    "l10": "7-1-0-2",
    "strk": "0-1-0-0",
    "lseq": 6,
@@ -7847,8 +7856,8 @@
    "otl": 4,
    "pts": 34,
    "gf": 98,
-   "ga": 69,
-   "diff": 29,
+   "ga": 70,
+   "diff": 28,
    "l10": "3-5-1-1",
    "strk": "1-0-0-0",
    "lseq": 11,
@@ -7961,19 +7970,19 @@
    "nick": "Checkers",
    "div": "Atlantic",
    "conf": "Eastern",
-   "gp": 29,
+   "gp": 30,
    "w": 15,
-   "l": 13,
+   "l": 14,
    "otl": 1,
    "pts": 31,
    "gf": 80,
    "ga": 86,
    "diff": -6,
-   "l10": "5-5-0",
-   "strk": "0-3-0-0",
-   "lseq": 17,
-   "cseq": 7,
-   "dseq": 3
+   "l10": "4-6-0",
+   "strk": "0-4-0-0",
+   "lseq": 21,
+   "cseq": 11,
+   "dseq": 6
   },
   {
    "abbr": "HFD",
@@ -7991,9 +8000,9 @@
    "diff": -3,
    "l10": "4-4-2",
    "strk": "0-2-2-0",
-   "lseq": 18,
-   "cseq": 8,
-   "dseq": 4
+   "lseq": 17,
+   "cseq": 7,
+   "dseq": 3
   },
   {
    "abbr": "ABB",
@@ -8010,9 +8019,29 @@
    "ga": 78,
    "diff": -1,
    "l10": "4-4-1-1",
-   "strk": "2-0-0-0",
+   "strk": "4-0-1-1",
    "lseq": 13,
    "cseq": 7,
+   "dseq": 4
+  },
+  {
+   "abbr": "WBS",
+   "name": "Wilkes-Barre/Scranton Penguins",
+   "nick": "Penguins",
+   "div": "Atlantic",
+   "conf": "Eastern",
+   "gp": 29,
+   "w": 14,
+   "l": 12,
+   "otl": 3,
+   "pts": 31,
+   "gf": 87,
+   "ga": 88,
+   "diff": -1,
+   "l10": "5-5-0",
+   "strk": "2-0-0-0",
+   "lseq": 18,
+   "cseq": 8,
    "dseq": 4
   },
   {
@@ -8033,26 +8062,6 @@
    "strk": "0-1-1-0",
    "lseq": 15,
    "cseq": 9,
-   "dseq": 6
-  },
-  {
-   "abbr": "WBS",
-   "name": "Wilkes-Barre/Scranton Penguins",
-   "nick": "Penguins",
-   "div": "Atlantic",
-   "conf": "Eastern",
-   "gp": 28,
-   "w": 13,
-   "l": 12,
-   "otl": 3,
-   "pts": 29,
-   "gf": 87,
-   "ga": 88,
-   "diff": -1,
-   "l10": "4-6-0",
-   "strk": "1-0-0-0",
-   "lseq": 21,
-   "cseq": 11,
    "dseq": 6
   },
   {
@@ -8337,7 +8346,7 @@
   "time": "7:00 PM PT",
   "opp": "Hamilton Hammers",
   "home": true,
-  "live": false
+  "live": true
  },
  "sched": [
   {
@@ -8346,7 +8355,7 @@
    "time": "7:00 PM PT",
    "opp": "Hamilton Hammers",
    "home": true,
-   "live": false
+   "live": true
   },
   {
    "iso": "2026-12-16T19:00:00-07:00",
@@ -8417,5 +8426,5 @@
    "home": false
   }
  ],
- "updated": "2026-12-16T02:00:24Z"
+ "updated": "2026-12-16T02:15:20Z"
 }

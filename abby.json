@@ -3218,7 +3218,7 @@
      1,
      1,
      5,
-     1,
+     2,
      0,
      0
     ],
@@ -7380,9 +7380,9 @@
     [
      "2026-12-15",
      "",
-     29,
-     1,
-     2400,
+     37,
+     2,
+     2913,
      0,
      1
     ],
@@ -7725,6 +7725,26 @@
    "dseq": 3
   },
   {
+   "abbr": "TUC",
+   "name": "Tucson Roadrunners",
+   "nick": "Roadrunners",
+   "div": "Pacific",
+   "conf": "Western",
+   "gp": 27,
+   "w": 18,
+   "l": 5,
+   "otl": 4,
+   "pts": 40,
+   "gf": 88,
+   "ga": 60,
+   "diff": 28,
+   "l10": "6-2-2",
+   "strk": "2-0-0-0",
+   "lseq": 2,
+   "cseq": 2,
+   "dseq": 1
+  },
+  {
    "abbr": "CGY",
    "name": "Calgary Wranglers",
    "nick": "Wranglers",
@@ -7743,26 +7763,6 @@
    "lseq": 8,
    "cseq": 6,
    "dseq": 3
-  },
-  {
-   "abbr": "TUC",
-   "name": "Tucson Roadrunners",
-   "nick": "Roadrunners",
-   "div": "Pacific",
-   "conf": "Western",
-   "gp": 26,
-   "w": 17,
-   "l": 5,
-   "otl": 4,
-   "pts": 38,
-   "gf": 87,
-   "ga": 60,
-   "diff": 27,
-   "l10": "6-2-2",
-   "strk": "1-0-0-0",
-   "lseq": 2,
-   "cseq": 2,
-   "dseq": 1
   },
   {
    "abbr": "MIL",
@@ -7950,19 +7950,19 @@
    "nick": "Reign",
    "div": "Pacific",
    "conf": "Western",
-   "gp": 27,
+   "gp": 28,
    "w": 15,
-   "l": 10,
+   "l": 11,
    "otl": 2,
    "pts": 32,
    "gf": 85,
-   "ga": 84,
-   "diff": 1,
+   "ga": 85,
+   "diff": 0,
    "l10": "6-3-1",
-   "strk": "1-0-1-0",
-   "lseq": 14,
-   "cseq": 8,
-   "dseq": 5
+   "strk": "0-1-0-0",
+   "lseq": 15,
+   "cseq": 9,
+   "dseq": 6
   },
   {
    "abbr": "CLT",
@@ -8016,8 +8016,8 @@
    "otl": 5,
    "pts": 31,
    "gf": 78,
-   "ga": 79,
-   "diff": -1,
+   "ga": 80,
+   "diff": -2,
    "l10": "4-4-1-1",
    "strk": "4-0-1-1",
    "lseq": 13,
@@ -8060,9 +8060,9 @@
    "diff": 8,
    "l10": "5-3-2",
    "strk": "0-1-1-0",
-   "lseq": 15,
-   "cseq": 9,
-   "dseq": 6
+   "lseq": 14,
+   "cseq": 8,
+   "dseq": 5
   },
   {
    "abbr": "BEL",
@@ -8215,9 +8215,9 @@
    "l": 15,
    "otl": 2,
    "pts": 24,
-   "gf": 76,
+   "gf": 77,
    "ga": 98,
-   "diff": -22,
+   "diff": -21,
    "l10": "5-5-0",
    "strk": "0-1-0-0",
    "lseq": 28,
@@ -8331,8 +8331,8 @@
    "rank": 16
   },
   "ga": {
-   "v": 3.04,
-   "rank": 18
+   "v": 3.08,
+   "rank": 19
   },
   "pt": {
    "v": 59.6,
@@ -8426,5 +8426,5 @@
    "home": false
   }
  ],
- "updated": "2026-12-16T03:45:26Z"
+ "updated": "2026-12-16T04:00:17Z"
 }

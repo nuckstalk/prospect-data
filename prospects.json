@@ -66,13 +66,13 @@
    "ep": 6,
    "team": "Medicine Hat Tigers",
    "lg": "WHL",
-   "gp": 28,
+   "gp": 29,
    "g": 7,
    "a": 17,
    "tp": 24,
-   "ppg": 0.8571428571428571,
+   "ppg": 0.8275862068965517,
    "pim": 22,
-   "pm": 15
+   "pm": 14
   },
   "Brooks Rogowski": {
    "ep": 7,
@@ -386,6 +386,24 @@
   }
  },
  "watch": [
+  {
+   "date": "2026-12-15",
+   "items": [
+    {
+     "k": "S",
+     "name": "Yaroslav Bryzgalov",
+     "lg": "WHL",
+     "dgp": 1,
+     "dg": 0,
+     "da": 0,
+     "dtp": 0,
+     "sgp": 29,
+     "sg": 7,
+     "sa": 17,
+     "stp": 24
+    }
+   ]
+  },
   {
    "date": "2026-12-14",
    "items": [
@@ -1054,50 +1072,6 @@
      "sg": 2,
      "sa": 4,
      "stp": 6
-    }
-   ]
-  },
-  {
-   "date": "2026-12-07",
-   "items": [
-    {
-     "k": "S",
-     "name": "Ty Mueller",
-     "lg": "NHL",
-     "dgp": 1,
-     "dg": 0,
-     "da": 0,
-     "dtp": 0,
-     "sgp": 9,
-     "sg": 0,
-     "sa": 1,
-     "stp": 1
-    },
-    {
-     "k": "S",
-     "name": "Braeden Cootes",
-     "lg": "NHL",
-     "dgp": 1,
-     "dg": 0,
-     "da": 0,
-     "dtp": 0,
-     "sgp": 1,
-     "sg": 0,
-     "sa": 0,
-     "stp": 0
-    },
-    {
-     "k": "S",
-     "name": "Kirill Kudryavtsev",
-     "lg": "NHL",
-     "dgp": 1,
-     "dg": 0,
-     "da": 0,
-     "dtp": 0,
-     "sgp": 4,
-     "sg": 0,
-     "sa": 0,
-     "stp": 0
     }
    ]
   }

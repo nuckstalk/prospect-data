@@ -377,9 +377,9 @@
   "Ty Young": {
    "team": "Abbotsford Canucks",
    "lg": "AHL",
-   "gp": 11,
-   "gaa": 2.96,
-   "svp": ".903",
+   "gp": 10,
+   "gaa": 2.85,
+   "svp": ".906",
    "so": 0,
    "rec": "4-4-1",
    "toi": 547.08
@@ -421,8 +421,8 @@
      "lg": "AHL",
      "dgp": 1,
      "res": "",
-     "gaa": 2.96,
-     "svp": ".903",
+     "gaa": 2.85,
+     "svp": ".906",
      "sgp": 11,
      "ga": 0
     }

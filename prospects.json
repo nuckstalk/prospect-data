@@ -323,14 +323,36 @@
  },
  "goalies": {
   "Dmitri Ivchenko": {
-   "team": "Omskie Yastreby",
-   "lg": "MHL",
-   "gp": 21,
-   "gaa": 2.49,
-   "svp": ".907",
+   "team": "Avangard Omsk",
+   "lg": "KHL",
+   "gp": 22,
+   "gaa": 2.44,
+   "svp": ".911",
    "so": 1,
    "rec": "10-6-4",
-   "toi": 1250.53
+   "toi": 1302.33,
+   "splits": [
+    {
+     "team": "Omskie Yastreby",
+     "lg": "MHL",
+     "gp": 21,
+     "gaa": 2.49,
+     "svp": ".907",
+     "so": 1,
+     "rec": "10-6-4",
+     "toi": 1250.53
+    },
+    {
+     "team": "Avangard Omsk",
+     "lg": "KHL",
+     "gp": 1,
+     "gaa": 1.16,
+     "svp": ".969",
+     "so": 0,
+     "rec": "1-0-0",
+     "toi": 51.8
+    }
+   ]
   },
   "Aku Koskenvuo": {
    "team": "Kalamazoo Wings",
@@ -425,6 +447,21 @@
      "svp": ".906",
      "sgp": 11,
      "ga": 0
+    },
+    {
+     "k": "G",
+     "name": "Dmitri Ivchenko",
+     "lg": "KHL",
+     "dgp": 1,
+     "res": "",
+     "gaa": 2.44,
+     "svp": ".911",
+     "sgp": 22,
+     "rec0": "10-6-4",
+     "ga": 1,
+     "min": 51.8,
+     "bgaa": 2.49,
+     "btoi": 1250.53
     }
    ]
   },

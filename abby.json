@@ -7949,9 +7949,9 @@
    "diff": -3,
    "l10": "5-4-1",
    "strk": "0-3-0-0",
-   "lseq": 16,
-   "cseq": 10,
-   "dseq": 7
+   "lseq": 15,
+   "cseq": 9,
+   "dseq": 6
   },
   {
    "abbr": "ONT",
@@ -7969,9 +7969,9 @@
    "diff": 0,
    "l10": "6-3-1",
    "strk": "0-1-0-0",
-   "lseq": 15,
-   "cseq": 9,
-   "dseq": 6
+   "lseq": 14,
+   "cseq": 8,
+   "dseq": 5
   },
   {
    "abbr": "CLT",
@@ -8059,19 +8059,39 @@
    "nick": "Gulls",
    "div": "Pacific",
    "conf": "Western",
-   "gp": 27,
+   "gp": 28,
    "w": 13,
-   "l": 9,
+   "l": 10,
    "otl": 5,
    "pts": 31,
    "gf": 87,
    "ga": 82,
    "diff": 5,
-   "l10": "5-3-2",
-   "strk": "0-1-1-0",
-   "lseq": 14,
-   "cseq": 8,
-   "dseq": 5
+   "l10": "4-4-2",
+   "strk": "0-2-1-0",
+   "lseq": 16,
+   "cseq": 10,
+   "dseq": 7
+  },
+  {
+   "abbr": "COL",
+   "name": "Colorado Eagles",
+   "nick": "Eagles",
+   "div": "Pacific",
+   "conf": "Western",
+   "gp": 28,
+   "w": 11,
+   "l": 11,
+   "otl": 6,
+   "pts": 28,
+   "gf": 89,
+   "ga": 91,
+   "diff": -2,
+   "l10": "3-3-4",
+   "strk": "2-0-2-0",
+   "lseq": 22,
+   "cseq": 11,
+   "dseq": 8
   },
   {
    "abbr": "BEL",
@@ -8089,7 +8109,7 @@
    "diff": -6,
    "l10": "4-6-0",
    "strk": "0-2-0-0",
-   "lseq": 23,
+   "lseq": 24,
    "cseq": 12,
    "dseq": 6
   },
@@ -8129,8 +8149,8 @@
    "diff": -15,
    "l10": "5-4-0-1",
    "strk": "0-1-0-1",
-   "lseq": 22,
-   "cseq": 11,
+   "lseq": 23,
+   "cseq": 12,
    "dseq": 4
   },
   {
@@ -8192,26 +8212,6 @@
    "lseq": 20,
    "cseq": 10,
    "dseq": 5
-  },
-  {
-   "abbr": "COL",
-   "name": "Colorado Eagles",
-   "nick": "Eagles",
-   "div": "Pacific",
-   "conf": "Western",
-   "gp": 27,
-   "w": 10,
-   "l": 11,
-   "otl": 6,
-   "pts": 26,
-   "gf": 89,
-   "ga": 91,
-   "diff": -2,
-   "l10": "2-4-4",
-   "strk": "1-0-2-0",
-   "lseq": 24,
-   "cseq": 12,
-   "dseq": 8
   },
   {
    "abbr": "IA",
@@ -8341,7 +8341,7 @@
   },
   "ga": {
    "v": 3.04,
-   "rank": 18
+   "rank": 19
   },
   "pt": {
    "v": 57.4,
@@ -8427,5 +8427,5 @@
    "home": true
   }
  ],
- "updated": "2026-12-16T04:45:16Z"
+ "updated": "2026-12-16T05:30:21Z"
 }

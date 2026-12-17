@@ -8542,6 +8542,26 @@
    "dseq": 6
   },
   {
+   "abbr": "SD",
+   "name": "San Diego Gulls",
+   "nick": "Gulls",
+   "div": "Pacific",
+   "conf": "Western",
+   "gp": 29,
+   "w": 14,
+   "l": 10,
+   "otl": 5,
+   "pts": 33,
+   "gf": 91,
+   "ga": 84,
+   "diff": 7,
+   "l10": "5-4-1",
+   "strk": "1-0-0-0",
+   "lseq": 16,
+   "cseq": 10,
+   "dseq": 7
+  },
+  {
    "abbr": "CLT",
    "name": "Charlotte Checkers",
    "nick": "Checkers",
@@ -8602,26 +8622,6 @@
    "dseq": 5
   },
   {
-   "abbr": "SD",
-   "name": "San Diego Gulls",
-   "nick": "Gulls",
-   "div": "Pacific",
-   "conf": "Western",
-   "gp": 28,
-   "w": 13,
-   "l": 10,
-   "otl": 5,
-   "pts": 31,
-   "gf": 91,
-   "ga": 84,
-   "diff": 7,
-   "l10": "4-4-2",
-   "strk": "0-2-1-0",
-   "lseq": 16,
-   "cseq": 10,
-   "dseq": 7
-  },
-  {
    "abbr": "BEL",
    "name": "Belleville Senators",
    "nick": "Senators",
@@ -8647,17 +8647,17 @@
    "nick": "Eagles",
    "div": "Pacific",
    "conf": "Western",
-   "gp": 28,
+   "gp": 29,
    "w": 11,
-   "l": 11,
+   "l": 12,
    "otl": 6,
    "pts": 28,
    "gf": 91,
    "ga": 95,
    "diff": -4,
-   "l10": "3-3-4",
-   "strk": "2-0-2-0",
-   "lseq": 22,
+   "l10": "2-4-4",
+   "strk": "0-1-0-0",
+   "lseq": 23,
    "cseq": 11,
    "dseq": 8
   },
@@ -8697,7 +8697,7 @@
    "diff": -8,
    "l10": "5-4-1",
    "strk": "0-1-0-0",
-   "lseq": 23,
+   "lseq": 22,
    "cseq": 12,
    "dseq": 6
   },
@@ -8889,7 +8889,7 @@
   },
   "ga": {
    "v": 2.93,
-   "rank": 14
+   "rank": 15
   },
   "pt": {
    "v": 58.9,
@@ -8967,5 +8967,5 @@
    "home": true
   }
  ],
- "updated": "2026-12-17T05:00:22Z"
+ "updated": "2026-12-17T05:15:19Z"
 }

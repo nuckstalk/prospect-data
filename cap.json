@@ -460,15 +460,14 @@
    "type": "Two-way"
   },
   {
-   "name": "Victor Mancini",
+   "name": "Vincent Iorio",
    "pos": "D",
    "grp": "D",
    "cap": {
-    "2026-27": 1000000,
-    "2027-28": 1000000
+    "2026-27": 850000
    },
    "then": "RFA",
-   "type": "Standard"
+   "type": "Two-way"
   },
   {
    "name": "Sawyer Mynio",
@@ -810,5 +809,5 @@
    "ncaa": true
   }
  ],
- "updated": "Dec 5, 2026"
+ "updated": "Dec 16, 2026"
 }

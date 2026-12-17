@@ -192,13 +192,13 @@
    "ep": 16,
    "team": "Abbotsford Canucks",
    "lg": "AHL",
-   "gp": 26,
+   "gp": 27,
    "g": 1,
-   "a": 15,
-   "tp": 16,
-   "ppg": 0.6153846153846154,
-   "pim": 26,
-   "pm": -12
+   "a": 16,
+   "tp": 17,
+   "ppg": 0.6296296296296297,
+   "pim": 28,
+   "pm": -11
   },
   "Kirill Kudryavtsev": {
    "ep": 17,
@@ -399,12 +399,12 @@
   "Ty Young": {
    "team": "Abbotsford Canucks",
    "lg": "AHL",
-   "gp": 9,
-   "gaa": 2.86,
-   "svp": ".906",
+   "gp": 11,
+   "gaa": 2.36,
+   "svp": ".921",
    "so": 0,
-   "rec": "4-4-1",
-   "toi": 545.8
+   "rec": "5-4-1",
+   "toi": 605.68
   }
  },
  "watch": [
@@ -423,6 +423,32 @@
      "sg": 10,
      "sa": 19,
      "stp": 29
+    },
+    {
+     "k": "S",
+     "name": "Sawyer Mynio",
+     "lg": "AHL",
+     "dgp": 1,
+     "dg": 0,
+     "da": 1,
+     "dtp": 1,
+     "sgp": 27,
+     "sg": 1,
+     "sa": 16,
+     "stp": 17
+    },
+    {
+     "k": "G",
+     "name": "Ty Young",
+     "lg": "AHL",
+     "dgp": 1,
+     "res": "W",
+     "gaa": 2.36,
+     "svp": ".921",
+     "sgp": 11,
+     "gaa0": 2.86,
+     "toi0": 545.8,
+     "ga": 0
     }
    ]
   },

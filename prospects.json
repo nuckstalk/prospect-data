@@ -66,13 +66,13 @@
    "ep": 6,
    "team": "Medicine Hat Tigers",
    "lg": "WHL",
-   "gp": 29,
-   "g": 8,
-   "a": 18,
-   "tp": 26,
-   "ppg": 0.896551724137931,
-   "pim": 22,
-   "pm": 13
+   "gp": 30,
+   "g": 10,
+   "a": 19,
+   "tp": 29,
+   "ppg": 0.9666666666666667,
+   "pim": 24,
+   "pm": 15
   },
   "Brooks Rogowski": {
    "ep": 7,
@@ -408,6 +408,24 @@
   }
  },
  "watch": [
+  {
+   "date": "2026-12-16",
+   "items": [
+    {
+     "k": "S",
+     "name": "Yaroslav Bryzgalov",
+     "lg": "WHL",
+     "dgp": 1,
+     "dg": 2,
+     "da": 1,
+     "dtp": 3,
+     "sgp": 30,
+     "sg": 10,
+     "sa": 19,
+     "stp": 29
+    }
+   ]
+  },
   {
    "date": "2026-12-15",
    "items": [
@@ -1100,38 +1118,6 @@
      "sg": 0,
      "sa": 0,
      "stp": 0
-    }
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "items": [
-    {
-     "k": "G",
-     "name": "Dmitri Ivchenko",
-     "lg": "MHL",
-     "dgp": 1,
-     "res": "W",
-     "gaa": 2.42,
-     "svp": ".909",
-     "sgp": 20,
-     "ga": 1,
-     "min": 60.0,
-     "bgaa": 2.49,
-     "btoi": 1132.22
-    },
-    {
-     "k": "S",
-     "name": "Gabriel Chiarot",
-     "lg": "OHL",
-     "dgp": 1,
-     "dg": 0,
-     "da": 1,
-     "dtp": 1,
-     "sgp": 14,
-     "sg": 2,
-     "sa": 4,
-     "stp": 6
     }
    ]
   }

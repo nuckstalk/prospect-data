@@ -8527,19 +8527,19 @@
    "nick": "Firebirds",
    "div": "Pacific",
    "conf": "Western",
-   "gp": 29,
+   "gp": 30,
    "w": 14,
-   "l": 10,
+   "l": 11,
    "otl": 5,
    "pts": 33,
    "gf": 90,
    "ga": 97,
    "diff": -7,
-   "l10": "5-4-1",
-   "strk": "0-3-0-0",
-   "lseq": 15,
-   "cseq": 9,
-   "dseq": 6
+   "l10": "4-5-1",
+   "strk": "0-4-0-0",
+   "lseq": 16,
+   "cseq": 10,
+   "dseq": 7
   },
   {
    "abbr": "SD",
@@ -8557,9 +8557,9 @@
    "diff": 7,
    "l10": "5-4-1",
    "strk": "1-0-0-0",
-   "lseq": 16,
-   "cseq": 10,
-   "dseq": 7
+   "lseq": 15,
+   "cseq": 9,
+   "dseq": 6
   },
   {
    "abbr": "CLT",
@@ -8642,6 +8642,26 @@
    "dseq": 5
   },
   {
+   "abbr": "SJ",
+   "name": "San Jose Barracuda",
+   "nick": "Barracuda",
+   "div": "Pacific",
+   "conf": "Western",
+   "gp": 29,
+   "w": 14,
+   "l": 15,
+   "otl": 0,
+   "pts": 28,
+   "gf": 92,
+   "ga": 106,
+   "diff": -14,
+   "l10": "6-4-0",
+   "strk": "2-0-0-0",
+   "lseq": 23,
+   "cseq": 11,
+   "dseq": 8
+  },
+  {
    "abbr": "COL",
    "name": "Colorado Eagles",
    "nick": "Eagles",
@@ -8657,9 +8677,9 @@
    "diff": -4,
    "l10": "2-4-4",
    "strk": "0-1-0-0",
-   "lseq": 23,
-   "cseq": 11,
-   "dseq": 8
+   "lseq": 24,
+   "cseq": 12,
+   "dseq": 9
   },
   {
    "abbr": "SPR",
@@ -8717,8 +8737,8 @@
    "diff": -17,
    "l10": "4-5-0-1",
    "strk": "0-2-0-1",
-   "lseq": 24,
-   "cseq": 12,
+   "lseq": 25,
+   "cseq": 13,
    "dseq": 4
   },
   {
@@ -8740,26 +8760,6 @@
    "lseq": 28,
    "cseq": 14,
    "dseq": 8
-  },
-  {
-   "abbr": "SJ",
-   "name": "San Jose Barracuda",
-   "nick": "Barracuda",
-   "div": "Pacific",
-   "conf": "Western",
-   "gp": 28,
-   "w": 13,
-   "l": 15,
-   "otl": 0,
-   "pts": 26,
-   "gf": 92,
-   "ga": 106,
-   "diff": -14,
-   "l10": "5-5-0",
-   "strk": "1-0-0-0",
-   "lseq": 25,
-   "cseq": 13,
-   "dseq": 9
   },
   {
    "abbr": "IA",
@@ -8967,5 +8967,5 @@
    "home": true
   }
  ],
- "updated": "2026-12-17T05:45:18Z"
+ "updated": "2026-12-17T06:00:20Z"
 }

@@ -22,6 +22,10 @@ def bail(msg):
         json.dump(out, open("prospects.json", "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     sys.exit(0)
 
+# Already away with their World Juniors team: their club games are hidden. Add a name here when a player leaves (everyone CONFIRMED in wjc.json joins by himself on Dec 21).
+WJC_AWAY = ["Braeden Cootes", "Caleb Malhotra"]
+WJC_NAMES = {"CAN": "Canada", "CZE": "Czechia", "NOR": "Norway", "SUI": "Switzerland", "LAT": "Latvia", "USA": "United States", "SVK": "Slovakia", "SWE": "Sweden", "FIN": "Finland", "GER": "Germany"}
+
 def run_next():
     global data
     # =============================================================================================
@@ -418,6 +422,62 @@ def run_next():
                 for g in lst:
                     if datetime.datetime.fromisoformat(g["iso"]) > NOW - datetime.timedelta(hours=4): nx_all.setdefault(nm, []).append(g)
         except Exception: pass
+        # ---- Who is really where: called up to Vancouver = Canucks schedule, at the World Juniors = tournament games only ----
+        try:
+            def _k(x): return re.sub(r"[^a-z]", "", unicodedata.normalize("NFKD", str(x)).encode("ascii", "ignore").decode().lower())
+            def _put(nm, lst):
+                """Replace everything this player has with lst (no games known = show nothing, never a game he won't play)."""
+                nx_res.pop(nm, None); nx_all.pop(nm, None)
+                lst = sorted(lst, key=lambda x: x[0])
+                for w, lg, opp, home, live in lst:
+                    n_add(nm, lg, w, "" if home else opp, opp if home else "", home, live)
+                if lst:
+                    w, lg, opp, home, live = lst[0]
+                    nx_res[nm] = {"lg": lg, "iso": w.isoformat(), "date": w.strftime("%a %b ") + str(w.day),
+                                  "time": w.strftime("%-I:%M %p") + " PT", "opp": opp, "home": home, "live": live}
+            _mine = [n for grp in ("skaters", "goalies") for n in (data.get(grp) or {})]
+            _old = NOW - datetime.timedelta(hours=4)
+            def _utc(t): return datetime.datetime.fromisoformat(str(t).replace("Z", "+00:00")).astimezone(PT)
+            # 1) on the Canucks roster right now (stats.json, straight from the NHL)
+            try: _up_now = {_k(p.get("name")) for p in (json.load(open("stats.json", encoding="utf-8")).get("roster") or [])}
+            except Exception: _up_now = set()
+            _called = [n for n in _mine if _k(n) in _up_now]
+            if _called:
+                _van = []
+                try:
+                    for g in n_get("https://api-web.nhle.com/v1/club-schedule-season/VAN/now").get("games") or []:
+                        if g.get("gameState") in ("OFF", "FINAL") or g.get("gameScheduleState", "OK") != "OK": continue
+                        w = _utc(g["startTimeUTC"])
+                        if w < _old: continue
+                        ish = g["homeTeam"].get("abbrev") == "VAN"; o = g["awayTeam" if ish else "homeTeam"]
+                        _van.append((w, "NHL", ((o.get("placeName") or {}).get("default", "") + " " + (o.get("commonName") or {}).get("default", "")).strip(), ish, g.get("gameState") in ("LIVE", "CRIT")))
+                except Exception as e: print("next games: NHL schedule failed:", str(e)[:100], "- using games.json")
+                if not _van:
+                    for g in json.load(open("games.json", encoding="utf-8")).get("upcoming") or []:
+                        w = _utc(g["utc"])
+                        if w >= _old: _van.append((w, "NHL", g["opp"], bool(g.get("home")), False))
+                for n in _called: _put(n, _van)
+                print("next games: with Vancouver:", _called, "| Canucks games:", len(_van))
+            for n in _mine:   # sent back down: drop any Canucks games left over from the call-up
+                if n in _called or not _up_now: continue
+                if (nx_res.get(n) or {}).get("lg") == "NHL": nx_res.pop(n)
+                if n in nx_all:
+                    nx_all[n] = [x for x in nx_all[n] if x.get("lg") != "NHL"]
+                    if not nx_all[n]: nx_all.pop(n)
+            # 2) at the World Juniors (wjc.json): the names in WJC_AWAY now, everyone CONFIRMED from five days before the first game
+            _wj = json.load(open("wjc.json", encoding="utf-8"))
+            _gm = [(_utc(g["utc"]), g) for g in _wj.get("games") or [] if g.get("utc")]
+            if _gm and NOW < _utc(_wj["end"]):
+                _soon = NOW >= min(x[0] for x in _gm) - datetime.timedelta(days=5)
+                for p in _wj.get("players") or []:
+                    if str(p.get("status", "")).upper() != "CONFIRMED" or not (_soon or p["name"] in WJC_AWAY): continue
+                    n = next((m for m in _mine if _k(m) == _k(p["name"])), None)
+                    if not n: continue
+                    _put(n, [(w, "WJC", WJC_NAMES.get(g["b"] if g["a"] == p["c"] else g["a"], g["b"] if g["a"] == p["c"] else g["a"]), True, False)
+                             for w, g in _gm if p["c"] in (g["a"], g["b"]) and w >= _old and "final" not in str(g.get("status", "")).lower()])
+                    print("next games: at the World Juniors:", n, "->", (nx_res.get(n) or {}).get("date"))
+            for n in [x for x in nx_all if nx_all[x][0].get("lg") not in ("NHL", "WJC")]: nx_all[n] = nx_all.pop(n)   # same start time: Canucks and World Juniors players are listed first
+        except Exception as e: print("next games: call-up / World Juniors step skipped:", str(e)[:150])
         for _l in nx_all.values(): _l.sort(key=lambda x: x["iso"])
         print("next games: schedule for", len(nx_all), "players,", sum(len(v) for v in nx_all.values()), "games in 7 days")
         if nx_res:

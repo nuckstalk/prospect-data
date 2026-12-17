@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T05:45:21Z",
+ "updated": "2026-12-17T02:15:19Z",
  "results": [
   {
    "opp": "San Jose Sharks",
@@ -31,14 +31,6 @@
  ],
  "upcoming": [
   {
-   "opp": "Anaheim Ducks",
-   "abbr": "ANA",
-   "home": false,
-   "date": "Wed Dec 16",
-   "time": "7:00 PM PT",
-   "utc": "2026-12-17T02:00:00Z"
-  },
-  {
    "opp": "San Jose Sharks",
    "abbr": "SJS",
    "home": true,
@@ -53,6 +45,14 @@
    "date": "Mon Dec 21",
    "time": "7:00 PM PT",
    "utc": "2026-12-22T02:00:00Z"
+  },
+  {
+   "opp": "Calgary Flames",
+   "abbr": "CGY",
+   "home": false,
+   "date": "Sat Dec 26",
+   "time": "8:00 PM PT",
+   "utc": "2026-12-27T03:00:00Z"
   }
  ]
 }

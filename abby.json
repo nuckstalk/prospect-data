@@ -15,8 +15,8 @@
    "shg": 0,
    "gwg": null,
    "otg": null,
-   "sog": 79,
-   "shp": 8.9,
+   "sog": 80,
+   "shp": 8.8,
    "toi": null,
    "fo": null,
    "img": "https://assets.leaguestat.com/ahl/240x240/7669.jpg",
@@ -2927,8 +2927,8 @@
    "shg": 0,
    "gwg": null,
    "otg": null,
-   "sog": 31,
-   "shp": 6.5,
+   "sog": 32,
+   "shp": 6.2,
    "toi": null,
    "fo": null,
    "img": "https://assets.leaguestat.com/ahl/240x240/10974.jpg",
@@ -8092,16 +8092,16 @@
   {
    "name": "Ty Young",
    "id": "10454",
-   "gp": 11,
+   "gp": 10,
    "gs": null,
    "w": 5,
    "l": 4,
    "otl": 1,
-   "gaa": 2.36,
-   "svp": ".921",
-   "so": 0,
-   "sa": 331,
-   "sv": 305,
+   "gaa": 2.58,
+   "svp": ".914",
+   "so": 1,
+   "sa": 304,
+   "sv": 278,
    "ga": 26,
    "img": "https://assets.leaguestat.com/ahl/240x240/10454.jpg",
    "bd": "2004-09-11",
@@ -8110,14 +8110,14 @@
      "2026-27",
      "Abbotsford Canucks",
      10,
-     4,
+     5,
      4,
      2,
-     2.59,
+     2.58,
      ".914",
      26,
-     303,
-     602.0
+     304,
+     606.0
     ],
     [
      "2025-26",
@@ -8502,6 +8502,26 @@
    "dseq": 1
   },
   {
+   "abbr": "ABB",
+   "name": "Abbotsford Canucks",
+   "nick": "Canucks",
+   "div": "Pacific",
+   "conf": "Western",
+   "gp": 28,
+   "w": 14,
+   "l": 9,
+   "otl": 5,
+   "pts": 33,
+   "gf": 83,
+   "ga": 82,
+   "diff": 1,
+   "l10": "5-3-1-1",
+   "strk": "1-0-0-0",
+   "lseq": 13,
+   "cseq": 7,
+   "dseq": 4
+  },
+  {
    "abbr": "CV",
    "name": "Coachella Valley Firebirds",
    "nick": "Firebirds",
@@ -8559,26 +8579,6 @@
    "strk": "0-2-2-0",
    "lseq": 18,
    "cseq": 8,
-   "dseq": 4
-  },
-  {
-   "abbr": "ABB",
-   "name": "Abbotsford Canucks",
-   "nick": "Canucks",
-   "div": "Pacific",
-   "conf": "Western",
-   "gp": 28,
-   "w": 14,
-   "l": 9,
-   "otl": 5,
-   "pts": 33,
-   "gf": 83,
-   "ga": 82,
-   "diff": 1,
-   "l10": "5-4-1-1",
-   "strk": "1-0-0-0",
-   "lseq": 13,
-   "cseq": 7,
    "dseq": 4
   },
   {
@@ -8727,19 +8727,19 @@
    "nick": "Hammers",
    "div": "North",
    "conf": "Eastern",
-   "gp": 29,
+   "gp": 30,
    "w": 12,
-   "l": 15,
+   "l": 16,
    "otl": 2,
    "pts": 26,
    "gf": 79,
    "ga": 103,
    "diff": -24,
    "l10": "6-4-0",
-   "strk": "1-0-0-0",
-   "lseq": 26,
-   "cseq": 13,
-   "dseq": 7
+   "strk": "0-1-0-0",
+   "lseq": 28,
+   "cseq": 14,
+   "dseq": 8
   },
   {
    "abbr": "SJ",
@@ -8777,7 +8777,7 @@
    "diff": -15,
    "l10": "4-4-1-1",
    "strk": "1-0-1-1",
-   "lseq": 27,
+   "lseq": 26,
    "cseq": 14,
    "dseq": 5
   },
@@ -8797,9 +8797,9 @@
    "diff": -16,
    "l10": "3-6-1",
    "strk": "0-1-0-0",
-   "lseq": 28,
-   "cseq": 14,
-   "dseq": 8
+   "lseq": 27,
+   "cseq": 13,
+   "dseq": 7
   },
   {
    "abbr": "RFD",
@@ -8967,5 +8967,5 @@
    "home": true
   }
  ],
- "updated": "2026-12-17T04:45:19Z"
+ "updated": "2026-12-17T05:00:22Z"
 }

@@ -329,7 +329,7 @@
    "gaa": 2.44,
    "svp": ".911",
    "so": 1,
-   "rec": "10-6-4",
+   "rec": "11-6-4",
    "toi": 1302.33,
    "splits": [
     {
@@ -1173,9 +1173,5 @@
     }
    ]
   }
- ],
- "status": {
-  "msg": "FETCH FAILED: urllib: HTTP Error 403: Forbidden; chrome: HTTP 403; safari: HTTP 403; edge: HTTP 403",
-  "at": "2026-12-17T18:30Z"
- }
+ ]
 }

@@ -181,7 +181,8 @@ if st and st.get("standings"):
             "lseq": int(num(t.get("leagueSequence")))})
     print("standings teams:", len(standings))
 else:
-    print("no standings")
+    standings = [dict(t) for t in prev.get("standings") or []]   # keep the last good standings
+    print("no standings from the NHL - keeping the last good ones:", len(standings))
 
 # ---- team stats with league rank
 team = {}
@@ -224,6 +225,47 @@ if season:
         print("team stats added to standings for", hit, "of", len(standings), "teams")
     except Exception as e:
         print("standings team stats skipped:", e)
+
+# ---- backup for the home page matchup + team stats: used only when the NHL's league-wide team report sends nothing.
+# Starts from the last good numbers, then refreshes the Canucks and their next 3 opponents from the NHL's own game pages.
+TKEYS = ("pp", "pk", "fo", "ptp", "sf", "sa", "gfpg", "gapg")
+if not team:
+    try:
+        good = prev
+        if not good.get("team") or not any("pp" in t for t in good.get("standings") or []):
+            good = get("https://raw.githubusercontent.com/nuckstalk/prospect-data/973dd46ed804ae4947088e9b3c8ccb2b18182c08/stats.json") or {}
+        if str(good.get("season", "")) != season: good = {}      # never carry numbers into a new season
+        last = {t.get("abbr"): t for t in good.get("standings") or []}
+        for t in standings:
+            for k in TKEYS:
+                if k not in t and k in last.get(t["abbr"], {}): t[k] = last[t["abbr"]][k]
+            if t.get("gp"): t["ptp"] = round(100.0 * t["pts"] / (2 * t["gp"]), 1)
+        team = {k: dict(v) for k, v in (good.get("team") or {}).items()}
+        row = {t["abbr"]: t for t in standings}
+        if "VAN" in row and "ptp" in row["VAN"]:
+            exact = lambda t: t["pts"] / (2.0 * t["gp"]) if t.get("gp") else 0
+            team["pt"] = {"v": row["VAN"]["ptp"], "rank": 1 + sum(1 for t in standings if exact(t) > exact(row["VAN"]))}
+        FIELDS = (("pp", "pp", "ppPctg", True), ("pk", "pk", "pkPctg", True), ("fo", "fo", "faceoffWinningPctg", True),
+                  ("gfpg", "gf", "goalsForPerGamePlayed", False), ("gapg", "ga", "goalsAgainstPerGamePlayed", False))
+        games = [g for g in (get("https://api-web.nhle.com/v1/club-schedule-season/VAN/now") or {}).get("games") or []
+                 if g.get("gameType") == 2 and g.get("gameState") in ("FUT", "PRE") and g.get("gameScheduleState", "OK") == "OK"]
+        games.sort(key=lambda g: g.get("startTimeUTC", ""))
+        fresh = []
+        for g in games[:3]:
+            ss = (get("https://api-web.nhle.com/v1/gamecenter/%s/right-rail" % g["id"]) or {}).get("teamSeasonStats") or {}
+            if str(ss.get("contextSeason", "")) != season or ss.get("contextLabel") != "regular_season": continue
+            for side in ("awayTeam", "homeTeam"):
+                ab, x = (g.get(side) or {}).get("abbrev"), ss.get(side) or {}
+                if ab not in row: continue
+                for sk, tk, field, is_pct in FIELDS:
+                    if x.get(field) is None: continue
+                    v = pct(x[field]) if is_pct else round(num(x[field]), 2)
+                    row[ab][sk] = v
+                    if ab == "VAN" and x.get(field + "Rank"): team[tk] = {"v": v, "rank": int(x[field + "Rank"])}
+                fresh.append(ab)
+        print("team stats backup used | refreshed from game pages:", sorted(set(fresh)))
+    except Exception as e:
+        print("team stats backup skipped:", e)
 
 # ---- current NHL roster (for the Cap Tracker page: who is up with the Canucks right now, incl. injured players)
 roster = None

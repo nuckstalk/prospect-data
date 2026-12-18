@@ -312,13 +312,13 @@
    "ep": 27,
    "team": "Lausanne HC",
    "lg": "NL",
-   "gp": 28,
+   "gp": 29,
    "g": 2,
    "a": 1,
    "tp": 3,
-   "ppg": 0.10714285714285714,
+   "ppg": 0.10344827586206896,
    "pim": 52,
-   "pm": -6
+   "pm": -5
   }
  },
  "goalies": {
@@ -408,6 +408,24 @@
   }
  },
  "watch": [
+  {
+   "date": "2026-12-18",
+   "items": [
+    {
+     "k": "S",
+     "name": "Basile Sansonnens",
+     "lg": "NL",
+     "dgp": 1,
+     "dg": 0,
+     "da": 0,
+     "dtp": 0,
+     "sgp": 29,
+     "sg": 2,
+     "sa": 1,
+     "stp": 3
+    }
+   ]
+  },
   {
    "date": "2026-12-17",
    "items": [
@@ -877,221 +895,6 @@
      "min": 58.3,
      "bgaa": 2.42,
      "btoi": 1192.22
-    }
-   ]
-  },
-  {
-   "date": "2026-12-11",
-   "items": [
-    {
-     "k": "S",
-     "name": "Adam Novotný",
-     "lg": "OHL",
-     "dgp": 1,
-     "dg": 1,
-     "da": 0,
-     "dtp": 1,
-     "sgp": 29,
-     "sg": 18,
-     "sa": 19,
-     "stp": 37
-    },
-    {
-     "k": "S",
-     "name": "Brooks Rogowski",
-     "lg": "OHL",
-     "dgp": 1,
-     "dg": 0,
-     "da": 0,
-     "dtp": 0,
-     "sgp": 28,
-     "sg": 8,
-     "sa": 19,
-     "stp": 27
-    },
-    {
-     "k": "S",
-     "name": "Gabriel Chiarot",
-     "lg": "OHL",
-     "dgp": 1,
-     "dg": 2,
-     "da": 0,
-     "dtp": 2,
-     "sgp": 15,
-     "sg": 4,
-     "sa": 4,
-     "stp": 8
-    },
-    {
-     "k": "S",
-     "name": "Lucian Bernat",
-     "lg": "OHL",
-     "dgp": 1,
-     "dg": 0,
-     "da": 0,
-     "dtp": 0,
-     "sgp": 27,
-     "sg": 4,
-     "sa": 9,
-     "stp": 13
-    },
-    {
-     "k": "G",
-     "name": "Aku Koskenvuo",
-     "lg": "ECHL",
-     "dgp": 1,
-     "res": "L",
-     "gaa": 2.77,
-     "svp": ".922",
-     "sgp": 10,
-     "ga": 2,
-     "min": 57.9,
-     "bgaa": 2.84,
-     "btoi": 548.47
-    },
-    {
-     "k": "G",
-     "name": "Alexei Medvedev",
-     "lg": "OHL",
-     "dgp": 1,
-     "res": "OTL",
-     "gaa": 2.9,
-     "svp": ".906",
-     "sgp": 18,
-     "ga": 4,
-     "min": 64.5,
-     "bgaa": 2.85,
-     "btoi": 1009.95
-    },
-    {
-     "k": "S",
-     "name": "Anthony Romani",
-     "lg": "NCAA",
-     "dgp": 1,
-     "dg": 0,
-     "da": 0,
-     "dtp": 0,
-     "sgp": 15,
-     "sg": 11,
-     "sa": 7,
-     "stp": 18
-    },
-    {
-     "k": "S",
-     "name": "Yaroslav Bryzgalov",
-     "lg": "WHL",
-     "dgp": 1,
-     "dg": 0,
-     "da": 0,
-     "dtp": 0,
-     "sgp": 27,
-     "sg": 7,
-     "sa": 16,
-     "stp": 23
-    },
-    {
-     "k": "S",
-     "name": "Matthew Perkins",
-     "lg": "NCAA",
-     "dgp": 1,
-     "dg": 1,
-     "da": 0,
-     "dtp": 1,
-     "sgp": 10,
-     "sg": 3,
-     "sa": 1,
-     "stp": 4
-    },
-    {
-     "k": "S",
-     "name": "Caleb Malhotra",
-     "lg": "NCAA",
-     "dgp": 1,
-     "dg": 0,
-     "da": 0,
-     "dtp": 0,
-     "sgp": 19,
-     "sg": 7,
-     "sa": 11,
-     "stp": 18
-    },
-    {
-     "k": "S",
-     "name": "Niklas Aaram-Olsen",
-     "lg": "NCAA",
-     "dgp": 1,
-     "dg": 0,
-     "da": 0,
-     "dtp": 0,
-     "sgp": 19,
-     "sg": 4,
-     "sa": 4,
-     "stp": 8
-    },
-    {
-     "k": "S",
-     "name": "Aiden Celebrini",
-     "lg": "NCAA",
-     "dgp": 1,
-     "dg": 0,
-     "da": 0,
-     "dtp": 0,
-     "sgp": 17,
-     "sg": 0,
-     "sa": 2,
-     "stp": 2
-    },
-    {
-     "k": "S",
-     "name": "Daimon Gardner",
-     "lg": "NCAA",
-     "dgp": 1,
-     "dg": 0,
-     "da": 0,
-     "dtp": 0,
-     "sgp": 16,
-     "sg": 0,
-     "sa": 0,
-     "stp": 0
-    },
-    {
-     "k": "S",
-     "name": "Riley Patterson",
-     "lg": "AHL",
-     "dgp": 1,
-     "dg": 0,
-     "da": 1,
-     "dtp": 1,
-     "sgp": 25,
-     "sg": 6,
-     "sa": 7,
-     "stp": 13
-    },
-    {
-     "k": "S",
-     "name": "Sawyer Mynio",
-     "lg": "AHL",
-     "dgp": 1,
-     "dg": 0,
-     "da": 2,
-     "dtp": 2,
-     "sgp": 24,
-     "sg": 1,
-     "sa": 14,
-     "stp": 15
-    },
-    {
-     "k": "S",
-     "name": "Wilson Björck",
-     "lg": "NCAA",
-     "dgp": 1,
-     "dg": 0,
-     "da": 0,
-     "dtp": 0,
-     "sgp": 19,
-     "sg": 3,
-     "sa": 10,
-     "stp": 13
     }
    ]
   }

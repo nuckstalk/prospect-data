@@ -368,11 +368,11 @@
    "team": "Peterborough Petes",
    "lg": "OHL",
    "gp": 19,
-   "gaa": 2.86,
-   "svp": ".906",
+   "gaa": 2.91,
+   "svp": ".905",
    "so": 1,
    "rec": "10-5-3",
-   "toi": 1132.07,
+   "toi": 1133.73,
    "splits": [
     {
      "team": "London Knights",
@@ -388,11 +388,11 @@
      "team": "Peterborough Petes",
      "lg": "OHL",
      "gp": 11,
-     "gaa": 2.45,
-     "svp": ".918",
+     "gaa": 2.54,
+     "svp": ".915",
      "so": 1,
      "rec": "7-2-1",
-     "toi": 659.88
+     "toi": 661.55
     }
    ]
   },
@@ -417,14 +417,14 @@
      "lg": "OHL",
      "dgp": 1,
      "res": "",
-     "gaa": 2.86,
-     "svp": ".906",
+     "gaa": 2.91,
+     "svp": ".905",
      "sgp": 19,
      "rec0": "10-5-3",
      "bgaa": 2.9,
      "btoi": 1074.5,
-     "min": 57.6,
-     "ga": 2
+     "min": 59.2,
+     "ga": 3
     }
    ]
   },

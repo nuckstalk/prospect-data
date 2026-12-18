@@ -367,7 +367,7 @@
   "Alexei Medvedev": {
    "team": "Peterborough Petes",
    "lg": "OHL",
-   "gp": 18,
+   "gp": 19,
    "gaa": 2.9,
    "svp": ".906",
    "so": 1,
@@ -387,7 +387,7 @@
     {
      "team": "Peterborough Petes",
      "lg": "OHL",
-     "gp": 10,
+     "gp": 11,
      "gaa": 2.49,
      "svp": ".918",
      "so": 1,
@@ -408,6 +408,26 @@
   }
  },
  "watch": [
+  {
+   "date": "2026-12-17",
+   "items": [
+    {
+     "k": "G",
+     "name": "Alexei Medvedev",
+     "lg": "OHL",
+     "dgp": 1,
+     "res": "",
+     "gaa": 2.9,
+     "svp": ".906",
+     "sgp": 19,
+     "rec0": "10-5-3",
+     "gaa0": 2.9,
+     "toi0": 1074.5,
+     "bgaa": 2.9,
+     "btoi": 1074.5
+    }
+   ]
+  },
   {
    "date": "2026-12-16",
    "items": [
@@ -1073,103 +1093,6 @@
      "sg": 3,
      "sa": 10,
      "stp": 13
-    }
-   ]
-  },
-  {
-   "date": "2026-12-10",
-   "items": [
-    {
-     "k": "S",
-     "name": "Adam Novotný",
-     "lg": "OHL",
-     "dgp": 1,
-     "dg": 0,
-     "da": 1,
-     "dtp": 1,
-     "sgp": 28,
-     "sg": 17,
-     "sa": 19,
-     "stp": 36
-    },
-    {
-     "k": "S",
-     "name": "Brooks Rogowski",
-     "lg": "OHL",
-     "dgp": 1,
-     "dg": 1,
-     "da": 0,
-     "dtp": 1,
-     "sgp": 27,
-     "sg": 8,
-     "sa": 19,
-     "stp": 27
-    },
-    {
-     "k": "S",
-     "name": "Lucian Bernat",
-     "lg": "OHL",
-     "dgp": 1,
-     "dg": 0,
-     "da": 0,
-     "dtp": 0,
-     "sgp": 26,
-     "sg": 4,
-     "sa": 9,
-     "stp": 13
-    },
-    {
-     "k": "G",
-     "name": "Alexei Medvedev",
-     "lg": "OHL",
-     "dgp": 1,
-     "res": "W",
-     "gaa": 2.85,
-     "svp": ".907",
-     "sgp": 17,
-     "ga": 1,
-     "min": 61.8,
-     "bgaa": 2.97,
-     "btoi": 948.18
-    },
-    {
-     "k": "S",
-     "name": "Ty Mueller",
-     "lg": "NHL",
-     "dgp": 1,
-     "dg": 0,
-     "da": 1,
-     "dtp": 1,
-     "sgp": 10,
-     "sg": 0,
-     "sa": 2,
-     "stp": 2
-    },
-    {
-     "k": "S",
-     "name": "Braeden Cootes",
-     "lg": "NHL",
-     "dgp": 1,
-     "dg": 0,
-     "da": 0,
-     "dtp": 0,
-     "sgp": 2,
-     "sg": 0,
-     "sa": 0,
-     "stp": 0
-    },
-    {
-     "k": "S",
-     "name": "Kirill Kudryavtsev",
-     "lg": "NHL",
-     "dgp": 1,
-     "dg": 0,
-     "da": 0,
-     "dtp": 0,
-     "sgp": 5,
-     "sg": 0,
-     "sa": 0,
-     "stp": 0
     }
    ]
   }

@@ -42,7 +42,7 @@ for g in sorted(games, key=lambda x: x["startTimeUTC"]):
                              utc=g["startTimeUTC"]))
 
 out = {"updated": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-       "results": results[-3:][::-1], "upcoming": upcoming[:3]}
+       "results": results[-3:][::-1], "upcoming": upcoming[:4]}
 if not out["results"] and not out["upcoming"]:
     print("nothing found - no change"); sys.exit(0)
 try:

@@ -8837,6 +8837,26 @@
    "dseq": 5
   },
   {
+   "abbr": "SJ",
+   "name": "San Jose Barracuda",
+   "nick": "Barracuda",
+   "div": "Pacific",
+   "conf": "Western",
+   "gp": 30,
+   "w": 14,
+   "l": 15,
+   "otl": 1,
+   "pts": 29,
+   "gf": 95,
+   "ga": 110,
+   "diff": -15,
+   "l10": "6-3-1",
+   "strk": "2-0-1-0",
+   "lseq": 23,
+   "cseq": 12,
+   "dseq": 8
+  },
+  {
    "abbr": "BEL",
    "name": "Belleville Senators",
    "nick": "Senators",
@@ -8895,26 +8915,6 @@
    "lseq": 22,
    "cseq": 11,
    "dseq": 4
-  },
-  {
-   "abbr": "SJ",
-   "name": "San Jose Barracuda",
-   "nick": "Barracuda",
-   "div": "Pacific",
-   "conf": "Western",
-   "gp": 29,
-   "w": 14,
-   "l": 15,
-   "otl": 0,
-   "pts": 28,
-   "gf": 95,
-   "ga": 110,
-   "diff": -15,
-   "l10": "6-4-0",
-   "strk": "2-0-0-0",
-   "lseq": 23,
-   "cseq": 12,
-   "dseq": 8
   },
   {
    "abbr": "COL",
@@ -9082,16 +9082,16 @@
    "nick": "Condors",
    "div": "Pacific",
    "conf": "Western",
-   "gp": 27,
-   "w": 5,
+   "gp": 28,
+   "w": 6,
    "l": 16,
    "otl": 6,
-   "pts": 16,
+   "pts": 18,
    "gf": 66,
    "ga": 103,
    "diff": -37,
-   "l10": "0-7-2-1",
-   "strk": "0-9-2-2",
+   "l10": "1-6-2-1",
+   "strk": "1-0-0-0",
    "lseq": 32,
    "cseq": 17,
    "dseq": 10
@@ -9174,5 +9174,5 @@
    "home": true
   }
  ],
- "updated": "2026-12-19T06:00:27Z"
+ "updated": "2026-12-19T06:15:43Z"
 }

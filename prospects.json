@@ -368,11 +368,11 @@
    "team": "Peterborough Petes",
    "lg": "OHL",
    "gp": 20,
-   "gaa": 2.9,
+   "gaa": 2.89,
    "svp": ".905",
    "so": 1,
-   "rec": "11-5-3",
-   "toi": 1139.5,
+   "rec": "12-5-3",
+   "toi": 1204.5,
    "splits": [
     {
      "team": "London Knights",
@@ -388,11 +388,11 @@
      "team": "Peterborough Petes",
      "lg": "OHL",
      "gp": 12,
-     "gaa": 2.52,
-     "svp": ".916",
+     "gaa": 2.54,
+     "svp": ".914",
      "so": 1,
-     "rec": "8-2-1",
-     "toi": 667.32
+     "rec": "9-2-1",
+     "toi": 732.32
     }
    ]
   },
@@ -442,15 +442,14 @@
      "name": "Alexei Medvedev",
      "lg": "OHL",
      "dgp": 1,
-     "res": "",
-     "gaa": 2.9,
+     "res": "W",
+     "gaa": 2.89,
      "svp": ".905",
      "sgp": 20,
-     "rec0": "11-5-3",
-     "gaa0": 2.9,
-     "toi0": 1139.5,
      "bgaa": 2.9,
-     "btoi": 1139.5
+     "btoi": 1139.5,
+     "min": 65.0,
+     "ga": 3
     }
    ]
   },

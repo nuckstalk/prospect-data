@@ -367,7 +367,7 @@
   "Alexei Medvedev": {
    "team": "Peterborough Petes",
    "lg": "OHL",
-   "gp": 19,
+   "gp": 20,
    "gaa": 2.9,
    "svp": ".905",
    "so": 1,
@@ -387,7 +387,7 @@
     {
      "team": "Peterborough Petes",
      "lg": "OHL",
-     "gp": 11,
+     "gp": 12,
      "gaa": 2.52,
      "svp": ".916",
      "so": 1,
@@ -436,6 +436,21 @@
      "sg": 4,
      "sa": 4,
      "stp": 8
+    },
+    {
+     "k": "G",
+     "name": "Alexei Medvedev",
+     "lg": "OHL",
+     "dgp": 1,
+     "res": "",
+     "gaa": 2.9,
+     "svp": ".905",
+     "sgp": 20,
+     "rec0": "11-5-3",
+     "gaa0": 2.9,
+     "toi0": 1139.5,
+     "bgaa": 2.9,
+     "btoi": 1139.5
     }
    ]
   },

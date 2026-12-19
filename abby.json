@@ -8523,7 +8523,7 @@
    "diff": 19,
    "l10": "8-2-0",
    "strk": "7-0-0-0",
-   "lseq": 6,
+   "lseq": 7,
    "cseq": 5,
    "dseq": 3
   },
@@ -8568,6 +8568,26 @@
    "dseq": 1
   },
   {
+   "abbr": "ROC",
+   "name": "Rochester Americans",
+   "nick": "Americans",
+   "div": "North",
+   "conf": "Eastern",
+   "gp": 29,
+   "w": 19,
+   "l": 9,
+   "otl": 1,
+   "pts": 39,
+   "gf": 104,
+   "ga": 75,
+   "diff": 29,
+   "l10": "7-3-0",
+   "strk": "3-0-0-0",
+   "lseq": 6,
+   "cseq": 2,
+   "dseq": 2
+  },
+  {
    "abbr": "HSK",
    "name": "Henderson Silver Knights",
    "nick": "Silver Knights",
@@ -8585,26 +8605,6 @@
    "strk": "4-0-1-0",
    "lseq": 4,
    "cseq": 4,
-   "dseq": 2
-  },
-  {
-   "abbr": "ROC",
-   "name": "Rochester Americans",
-   "nick": "Americans",
-   "div": "North",
-   "conf": "Eastern",
-   "gp": 28,
-   "w": 18,
-   "l": 9,
-   "otl": 1,
-   "pts": 37,
-   "gf": 104,
-   "ga": 75,
-   "diff": 29,
-   "l10": "7-3-0",
-   "strk": "2-0-0-0",
-   "lseq": 7,
-   "cseq": 2,
    "dseq": 2
   },
   {
@@ -8819,8 +8819,8 @@
    "otl": 1,
    "pts": 31,
    "gf": 82,
-   "ga": 86,
-   "diff": -4,
+   "ga": 87,
+   "diff": -5,
    "l10": "4-6-0",
    "strk": "0-4-0-0",
    "lseq": 21,
@@ -8958,9 +8958,9 @@
    "l": 9,
    "otl": 6,
    "pts": 28,
-   "gf": 71,
+   "gf": 72,
    "ga": 85,
-   "diff": -14,
+   "diff": -13,
    "l10": "7-2-0-1",
    "strk": "1-0-0-0",
    "lseq": 18,
@@ -8973,19 +8973,19 @@
    "nick": "Hammers",
    "div": "North",
    "conf": "Eastern",
-   "gp": 30,
+   "gp": 31,
    "w": 12,
-   "l": 16,
+   "l": 17,
    "otl": 2,
    "pts": 26,
    "gf": 79,
    "ga": 106,
    "diff": -27,
    "l10": "6-4-0",
-   "strk": "0-1-0-0",
-   "lseq": 27,
-   "cseq": 13,
-   "dseq": 7
+   "strk": "0-2-0-0",
+   "lseq": 28,
+   "cseq": 14,
+   "dseq": 8
   },
   {
    "abbr": "IA",
@@ -9043,9 +9043,9 @@
    "diff": -21,
    "l10": "3-6-1",
    "strk": "0-2-0-0",
-   "lseq": 28,
-   "cseq": 14,
-   "dseq": 8
+   "lseq": 27,
+   "cseq": 13,
+   "dseq": 7
   },
   {
    "abbr": "LV",
@@ -9185,5 +9185,5 @@
    "home": true
   }
  ],
- "updated": "2026-12-19T22:45:27Z"
+ "updated": "2026-12-19T23:00:28Z"
 }

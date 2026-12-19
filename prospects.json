@@ -126,13 +126,13 @@
    "ep": 11,
    "team": "Kitchener Rangers",
    "lg": "OHL",
-   "gp": 16,
+   "gp": 17,
    "g": 4,
    "a": 4,
    "tp": 8,
-   "ppg": 0.5,
+   "ppg": 0.47058823529411764,
    "pim": 14,
-   "pm": 11,
+   "pm": 9,
    "splits": [
     {
      "team": "Abbotsford Canucks",
@@ -145,7 +145,7 @@
     {
      "team": "Kitchener Rangers",
      "lg": "OHL",
-     "gp": 14,
+     "gp": 15,
      "g": 4,
      "a": 3,
      "tp": 7
@@ -423,6 +423,19 @@
      "sg": 2,
      "sa": 1,
      "stp": 3
+    },
+    {
+     "k": "S",
+     "name": "Gabriel Chiarot",
+     "lg": "OHL",
+     "dgp": 1,
+     "dg": 0,
+     "da": 0,
+     "dtp": 0,
+     "sgp": 17,
+     "sg": 4,
+     "sa": 4,
+     "stp": 8
     }
    ]
   },

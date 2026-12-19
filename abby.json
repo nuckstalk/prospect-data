@@ -8503,7 +8503,7 @@
    "diff": 15,
    "l10": "4-5-0-1",
    "strk": "0-2-0-0",
-   "lseq": 11,
+   "lseq": 10,
    "cseq": 6,
    "dseq": 3
   },
@@ -8588,6 +8588,26 @@
    "dseq": 2
   },
   {
+   "abbr": "LAV",
+   "name": "Laval Rocket",
+   "nick": "Rocket",
+   "div": "North",
+   "conf": "Eastern",
+   "gp": 30,
+   "w": 17,
+   "l": 9,
+   "otl": 4,
+   "pts": 38,
+   "gf": 104,
+   "ga": 74,
+   "diff": 30,
+   "l10": "4-4-1-1",
+   "strk": "1-0-0-0",
+   "lseq": 9,
+   "cseq": 4,
+   "dseq": 3
+  },
+  {
    "abbr": "HSK",
    "name": "Henderson Silver Knights",
    "nick": "Silver Knights",
@@ -8628,26 +8648,6 @@
    "dseq": 1
   },
   {
-   "abbr": "LAV",
-   "name": "Laval Rocket",
-   "nick": "Rocket",
-   "div": "North",
-   "conf": "Eastern",
-   "gp": 29,
-   "w": 16,
-   "l": 9,
-   "otl": 4,
-   "pts": 36,
-   "gf": 103,
-   "ga": 74,
-   "diff": 29,
-   "l10": "3-5-1-1",
-   "strk": "0-1-0-0",
-   "lseq": 10,
-   "cseq": 5,
-   "dseq": 4
-  },
-  {
    "abbr": "UTC",
    "name": "Utica Comets",
    "nick": "Comets",
@@ -8673,19 +8673,19 @@
    "nick": "Marlies",
    "div": "North",
    "conf": "Eastern",
-   "gp": 28,
+   "gp": 29,
    "w": 15,
-   "l": 8,
+   "l": 9,
    "otl": 5,
    "pts": 35,
    "gf": 103,
-   "ga": 89,
-   "diff": 14,
-   "l10": "6-3-0-1",
-   "strk": "0-3-0-0",
-   "lseq": 9,
-   "cseq": 4,
-   "dseq": 3
+   "ga": 90,
+   "diff": 13,
+   "l10": "5-4-0-1",
+   "strk": "0-4-0-0",
+   "lseq": 12,
+   "cseq": 6,
+   "dseq": 4
   },
   {
    "abbr": "PRO",
@@ -8703,8 +8703,8 @@
    "diff": 19,
    "l10": "6-2-1-1",
    "strk": "2-0-1-1",
-   "lseq": 12,
-   "cseq": 6,
+   "lseq": 11,
+   "cseq": 5,
    "dseq": 2
   },
   {
@@ -8726,6 +8726,26 @@
    "lseq": 13,
    "cseq": 7,
    "dseq": 4
+  },
+  {
+   "abbr": "CLT",
+   "name": "Charlotte Checkers",
+   "nick": "Checkers",
+   "div": "Atlantic",
+   "conf": "Eastern",
+   "gp": 31,
+   "w": 16,
+   "l": 14,
+   "otl": 1,
+   "pts": 33,
+   "gf": 84,
+   "ga": 87,
+   "diff": -3,
+   "l10": "5-5-0",
+   "strk": "1-0-0-0",
+   "lseq": 19,
+   "cseq": 9,
+   "dseq": 5
   },
   {
    "abbr": "ABB",
@@ -8808,26 +8828,6 @@
    "dseq": 6
   },
   {
-   "abbr": "CLT",
-   "name": "Charlotte Checkers",
-   "nick": "Checkers",
-   "div": "Atlantic",
-   "conf": "Eastern",
-   "gp": 30,
-   "w": 15,
-   "l": 14,
-   "otl": 1,
-   "pts": 31,
-   "gf": 84,
-   "ga": 87,
-   "diff": -3,
-   "l10": "4-6-0",
-   "strk": "0-4-0-0",
-   "lseq": 21,
-   "cseq": 11,
-   "dseq": 6
-  },
-  {
    "abbr": "HFD",
    "name": "Hartford Wolf Pack",
    "nick": "Wolf Pack",
@@ -8843,9 +8843,9 @@
    "diff": -3,
    "l10": "4-4-2",
    "strk": "0-2-2-0",
-   "lseq": 19,
-   "cseq": 9,
-   "dseq": 5
+   "lseq": 18,
+   "cseq": 8,
+   "dseq": 4
   },
   {
    "abbr": "SJ",
@@ -8953,19 +8953,19 @@
    "nick": "Thunderbirds",
    "div": "Atlantic",
    "conf": "Eastern",
-   "gp": 26,
+   "gp": 27,
    "w": 11,
-   "l": 9,
+   "l": 10,
    "otl": 6,
    "pts": 28,
    "gf": 72,
    "ga": 87,
    "diff": -15,
-   "l10": "7-2-0-1",
-   "strk": "1-0-0-0",
-   "lseq": 18,
-   "cseq": 8,
-   "dseq": 4
+   "l10": "6-3-0-1",
+   "strk": "0-1-0-0",
+   "lseq": 21,
+   "cseq": 11,
+   "dseq": 6
   },
   {
    "abbr": "HAM",
@@ -9185,5 +9185,5 @@
    "home": true
   }
  ],
- "updated": "2026-12-19T23:30:38Z"
+ "updated": "2026-12-19T23:45:35Z"
 }

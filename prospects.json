@@ -192,13 +192,13 @@
    "ep": 16,
    "team": "Abbotsford Canucks",
    "lg": "AHL",
-   "gp": 27,
+   "gp": 28,
    "g": 1,
    "a": 16,
    "tp": 17,
-   "ppg": 0.6296296296296297,
+   "ppg": 0.6071428571428571,
    "pim": 28,
-   "pm": -11
+   "pm": -12
   },
   "Kirill Kudryavtsev": {
    "ep": 17,
@@ -450,6 +450,19 @@
      "min": 59.8,
      "bgaa": 2.52,
      "btoi": 666.37
+    },
+    {
+     "k": "S",
+     "name": "Sawyer Mynio",
+     "lg": "AHL",
+     "dgp": 1,
+     "dg": 0,
+     "da": 0,
+     "dtp": 0,
+     "sgp": 28,
+     "sg": 1,
+     "sa": 16,
+     "stp": 17
     }
    ]
   },

@@ -312,13 +312,13 @@
    "ep": 27,
    "team": "Lausanne HC",
    "lg": "NL",
-   "gp": 29,
+   "gp": 30,
    "g": 2,
    "a": 1,
    "tp": 3,
-   "ppg": 0.10344827586206896,
+   "ppg": 0.1,
    "pim": 52,
-   "pm": -5
+   "pm": -6
   }
  },
  "goalies": {
@@ -408,6 +408,24 @@
   }
  },
  "watch": [
+  {
+   "date": "2026-12-19",
+   "items": [
+    {
+     "k": "S",
+     "name": "Basile Sansonnens",
+     "lg": "NL",
+     "dgp": 1,
+     "dg": 0,
+     "da": 0,
+     "dtp": 0,
+     "sgp": 30,
+     "sg": 2,
+     "sa": 1,
+     "stp": 3
+    }
+   ]
+  },
   {
    "date": "2026-12-18",
    "items": [
@@ -684,257 +702,6 @@
      "sg": 8,
      "sa": 20,
      "stp": 28
-    }
-   ]
-  },
-  {
-   "date": "2026-12-12",
-   "items": [
-    {
-     "k": "S",
-     "name": "Samuel Eriksson",
-     "lg": "U20",
-     "dgp": 2,
-     "dg": 0,
-     "da": 1,
-     "dtp": 1,
-     "sgp": 28,
-     "sg": 1,
-     "sa": 2,
-     "stp": 3
-    },
-    {
-     "k": "S",
-     "name": "Caleb Malhotra",
-     "lg": "NCAA",
-     "dgp": 1,
-     "dg": 0,
-     "da": 0,
-     "dtp": 0,
-     "sgp": 20,
-     "sg": 7,
-     "sa": 11,
-     "stp": 18
-    },
-    {
-     "k": "S",
-     "name": "Niklas Aaram-Olsen",
-     "lg": "NCAA",
-     "dgp": 1,
-     "dg": 0,
-     "da": 0,
-     "dtp": 0,
-     "sgp": 20,
-     "sg": 4,
-     "sa": 4,
-     "stp": 8
-    },
-    {
-     "k": "S",
-     "name": "Matthew Perkins",
-     "lg": "NCAA",
-     "dgp": 1,
-     "dg": 0,
-     "da": 0,
-     "dtp": 0,
-     "sgp": 11,
-     "sg": 3,
-     "sa": 1,
-     "stp": 4
-    },
-    {
-     "k": "S",
-     "name": "Aiden Celebrini",
-     "lg": "NCAA",
-     "dgp": 1,
-     "dg": 0,
-     "da": 0,
-     "dtp": 0,
-     "sgp": 18,
-     "sg": 0,
-     "sa": 2,
-     "stp": 2
-    },
-    {
-     "k": "S",
-     "name": "Riley Patterson",
-     "lg": "AHL",
-     "dgp": 1,
-     "dg": 0,
-     "da": 0,
-     "dtp": 0,
-     "sgp": 26,
-     "sg": 6,
-     "sa": 7,
-     "stp": 13
-    },
-    {
-     "k": "S",
-     "name": "Connor Davis",
-     "lg": "NCAA",
-     "dgp": 1,
-     "dg": 0,
-     "da": 0,
-     "dtp": 0,
-     "sgp": 16,
-     "sg": 1,
-     "sa": 5,
-     "stp": 6
-    },
-    {
-     "k": "S",
-     "name": "Anthony Romani",
-     "lg": "NCAA",
-     "dgp": 1,
-     "dg": 0,
-     "da": 1,
-     "dtp": 1,
-     "sgp": 16,
-     "sg": 11,
-     "sa": 8,
-     "stp": 19
-    },
-    {
-     "k": "S",
-     "name": "Sawyer Mynio",
-     "lg": "AHL",
-     "dgp": 1,
-     "dg": 0,
-     "da": 1,
-     "dtp": 1,
-     "sgp": 25,
-     "sg": 1,
-     "sa": 15,
-     "stp": 16
-    },
-    {
-     "k": "S",
-     "name": "Daimon Gardner",
-     "lg": "NCAA",
-     "dgp": 1,
-     "dg": 0,
-     "da": 0,
-     "dtp": 0,
-     "sgp": 17,
-     "sg": 0,
-     "sa": 0,
-     "stp": 0
-    },
-    {
-     "k": "G",
-     "name": "Ty Young",
-     "lg": "AHL",
-     "dgp": 1,
-     "res": "W",
-     "gaa": 2.86,
-     "svp": ".906",
-     "sgp": 10,
-     "ga": 2
-    },
-    {
-     "k": "S",
-     "name": "Parker Alcos",
-     "lg": "NCAA",
-     "dgp": 1,
-     "dg": 0,
-     "da": 0,
-     "dtp": 0,
-     "sgp": 9,
-     "sg": 3,
-     "sa": 4,
-     "stp": 7
-    },
-    {
-     "k": "S",
-     "name": "Matthew Lansing",
-     "lg": "NCAA",
-     "dgp": 1,
-     "dg": 0,
-     "da": 0,
-     "dtp": 0,
-     "sgp": 17,
-     "sg": 1,
-     "sa": 6,
-     "stp": 7
-    },
-    {
-     "k": "S",
-     "name": "Yaroslav Bryzgalov",
-     "lg": "WHL",
-     "dgp": 1,
-     "dg": 0,
-     "da": 1,
-     "dtp": 1,
-     "sgp": 28,
-     "sg": 7,
-     "sa": 17,
-     "stp": 24
-    },
-    {
-     "k": "S",
-     "name": "Wilson Björck",
-     "lg": "NCAA",
-     "dgp": 1,
-     "dg": 0,
-     "da": 1,
-     "dtp": 1,
-     "sgp": 20,
-     "sg": 3,
-     "sa": 11,
-     "stp": 14
-    },
-    {
-     "k": "S",
-     "name": "Ty Mueller",
-     "lg": "NHL",
-     "dgp": 1,
-     "dg": 0,
-     "da": 2,
-     "dtp": 2,
-     "sgp": 11,
-     "sg": 0,
-     "sa": 4,
-     "stp": 4
-    },
-    {
-     "k": "S",
-     "name": "Braeden Cootes",
-     "lg": "NHL",
-     "dgp": 1,
-     "dg": 0,
-     "da": 0,
-     "dtp": 0,
-     "sgp": 3,
-     "sg": 0,
-     "sa": 0,
-     "stp": 0
-    },
-    {
-     "k": "S",
-     "name": "Kirill Kudryavtsev",
-     "lg": "NHL",
-     "dgp": 1,
-     "dg": 0,
-     "da": 0,
-     "dtp": 0,
-     "sgp": 6,
-     "sg": 0,
-     "sa": 0,
-     "stp": 0
-    },
-    {
-     "k": "G",
-     "name": "Dmitri Ivchenko",
-     "lg": "MHL",
-     "dgp": 1,
-     "res": "L",
-     "gaa": 2.49,
-     "svp": ".907",
-     "sgp": 21,
-     "ga": 4,
-     "min": 58.3,
-     "bgaa": 2.42,
-     "btoi": 1192.22
     }
    ]
   }

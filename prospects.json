@@ -126,13 +126,13 @@
    "ep": 11,
    "team": "Kitchener Rangers",
    "lg": "OHL",
-   "gp": 15,
+   "gp": 16,
    "g": 4,
    "a": 4,
    "tp": 8,
-   "ppg": 0.5333333333333333,
+   "ppg": 0.5,
    "pim": 14,
-   "pm": 12,
+   "pm": 11,
    "splits": [
     {
      "team": "Abbotsford Canucks",
@@ -145,7 +145,7 @@
     {
      "team": "Kitchener Rangers",
      "lg": "OHL",
-     "gp": 13,
+     "gp": 14,
      "g": 4,
      "a": 3,
      "tp": 7
@@ -329,7 +329,7 @@
    "gaa": 2.44,
    "svp": ".911",
    "so": 1,
-   "rec": "10-6-4",
+   "rec": "11-6-4",
    "toi": 1302.33,
    "splits": [
     {
@@ -357,12 +357,12 @@
   "Aku Koskenvuo": {
    "team": "Kalamazoo Wings",
    "lg": "ECHL",
-   "gp": 11,
-   "gaa": 2.52,
-   "svp": ".930",
+   "gp": 12,
+   "gaa": 2.49,
+   "svp": ".931",
    "so": 1,
    "rec": "6-3-2",
-   "toi": 666.37
+   "toi": 699.35
   },
   "Alexei Medvedev": {
    "team": "Peterborough Petes",
@@ -423,6 +423,34 @@
      "sg": 2,
      "sa": 1,
      "stp": 3
+    },
+    {
+     "k": "S",
+     "name": "Gabriel Chiarot",
+     "lg": "OHL",
+     "dgp": 1,
+     "dg": 0,
+     "da": 0,
+     "dtp": 0,
+     "sgp": 16,
+     "sg": 4,
+     "sa": 4,
+     "stp": 8
+    },
+    {
+     "k": "G",
+     "name": "Aku Koskenvuo",
+     "lg": "ECHL",
+     "dgp": 1,
+     "res": "",
+     "gaa": 2.49,
+     "svp": ".931",
+     "sgp": 12,
+     "rec0": "6-3-2",
+     "ga": 1,
+     "min": 33.0,
+     "bgaa": 2.52,
+     "btoi": 666.37
     }
    ]
   },

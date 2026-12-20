@@ -329,7 +329,7 @@
    "gaa": 2.44,
    "svp": ".911",
    "so": 1,
-   "rec": "10-6-4",
+   "rec": "11-6-4",
    "toi": 1302.33,
    "splits": [
     {
@@ -450,6 +450,32 @@
      "btoi": 1139.5,
      "min": 65.0,
      "ga": 3
+    },
+    {
+     "k": "S",
+     "name": "Ty Mueller",
+     "lg": "NHL",
+     "dgp": 1,
+     "dg": 0,
+     "da": 0,
+     "dtp": 0,
+     "sgp": 14,
+     "sg": 0,
+     "sa": 5,
+     "stp": 5
+    },
+    {
+     "k": "S",
+     "name": "Kirill Kudryavtsev",
+     "lg": "NHL",
+     "dgp": 1,
+     "dg": 0,
+     "da": 0,
+     "dtp": 0,
+     "sgp": 9,
+     "sg": 0,
+     "sa": 1,
+     "stp": 1
     }
    ]
   },

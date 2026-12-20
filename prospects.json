@@ -6,13 +6,13 @@
    "ep": 1,
    "team": "Abbotsford Canucks",
    "lg": "AHL",
-   "gp": 26,
-   "g": 6,
-   "a": 7,
-   "tp": 13,
-   "ppg": 0.5,
-   "pim": 8,
-   "pm": 1
+   "gp": 27,
+   "g": 7,
+   "a": 8,
+   "tp": 15,
+   "ppg": 0.5555555555555556,
+   "pim": 10,
+   "pm": 3
   },
   "Caleb Malhotra": {
    "ep": 2,
@@ -192,13 +192,13 @@
    "ep": 16,
    "team": "Abbotsford Canucks",
    "lg": "AHL",
-   "gp": 28,
+   "gp": 29,
    "g": 1,
    "a": 16,
    "tp": 17,
-   "ppg": 0.6071428571428571,
+   "ppg": 0.5862068965517241,
    "pim": 28,
-   "pm": -12
+   "pm": -14
   },
   "Kirill Kudryavtsev": {
    "ep": 17,
@@ -408,6 +408,37 @@
   }
  },
  "watch": [
+  {
+   "date": "2026-12-20",
+   "items": [
+    {
+     "k": "S",
+     "name": "Riley Patterson",
+     "lg": "AHL",
+     "dgp": 1,
+     "dg": 1,
+     "da": 1,
+     "dtp": 2,
+     "sgp": 27,
+     "sg": 7,
+     "sa": 8,
+     "stp": 15
+    },
+    {
+     "k": "S",
+     "name": "Sawyer Mynio",
+     "lg": "AHL",
+     "dgp": 1,
+     "dg": 0,
+     "da": 0,
+     "dtp": 0,
+     "sgp": 29,
+     "sg": 1,
+     "sa": 16,
+     "stp": 17
+    }
+   ]
+  },
   {
    "date": "2026-12-19",
    "items": [
@@ -710,51 +741,6 @@
      "sg": 0,
      "sa": 0,
      "stp": 0
-    }
-   ]
-  },
-  {
-   "date": "2026-12-13",
-   "items": [
-    {
-     "k": "S",
-     "name": "Adam Novotný",
-     "lg": "OHL",
-     "dgp": 1,
-     "dg": 1,
-     "da": 0,
-     "dtp": 1,
-     "sgp": 30,
-     "sg": 19,
-     "sa": 19,
-     "stp": 38
-    },
-    {
-     "k": "G",
-     "name": "Aku Koskenvuo",
-     "lg": "ECHL",
-     "dgp": 1,
-     "res": "W",
-     "gaa": 2.52,
-     "svp": ".930",
-     "sgp": 11,
-     "bgaa": 2.77,
-     "btoi": 606.37,
-     "min": 60.0,
-     "ga": 0
-    },
-    {
-     "k": "S",
-     "name": "Brooks Rogowski",
-     "lg": "OHL",
-     "dgp": 1,
-     "dg": 0,
-     "da": 1,
-     "dtp": 1,
-     "sgp": 29,
-     "sg": 8,
-     "sa": 20,
-     "stp": 28
     }
    ]
   }

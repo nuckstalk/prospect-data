@@ -10,7 +10,7 @@
    "a": 17,
    "pts": 25,
    "pm": 6,
-   "pim": 8,
+   "pim": 16,
    "ppg": 2,
    "shg": 0,
    "gwg": null,
@@ -94,7 +94,7 @@
      2,
      3,
      4,
-     2,
+     10,
      3,
      0,
      0
@@ -434,8 +434,8 @@
    "shg": 0,
    "gwg": null,
    "otg": null,
-   "sog": 67,
-   "shp": 14.9,
+   "sog": 70,
+   "shp": 14.3,
    "toi": null,
    "fo": null,
    "img": "https://assets.leaguestat.com/ahl/240x240/9674.jpg",
@@ -1535,8 +1535,8 @@
    "shg": 0,
    "gwg": null,
    "otg": null,
-   "sog": 53,
-   "shp": 9.4,
+   "sog": 56,
+   "shp": 8.9,
    "toi": null,
    "fo": null,
    "img": "https://assets.leaguestat.com/ahl/240x240/7101.jpg",
@@ -2702,8 +2702,8 @@
    "shg": 0,
    "gwg": null,
    "otg": null,
-   "sog": 44,
-   "shp": 9.1,
+   "sog": 46,
+   "shp": 8.7,
    "toi": null,
    "fo": null,
    "img": "https://assets.leaguestat.com/ahl/240x240/7767.jpg",
@@ -3121,8 +3121,8 @@
    "shg": 0,
    "gwg": null,
    "otg": null,
-   "sog": 34,
-   "shp": 5.9,
+   "sog": 36,
+   "shp": 5.6,
    "toi": null,
    "fo": null,
    "img": "https://assets.leaguestat.com/ahl/240x240/10974.jpg",
@@ -3996,8 +3996,8 @@
    "shg": 0,
    "gwg": null,
    "otg": null,
-   "sog": 36,
-   "shp": 8.3,
+   "sog": 37,
+   "shp": 8.1,
    "toi": null,
    "fo": null,
    "img": "https://assets.leaguestat.com/ahl/240x240/9962.jpg",
@@ -8053,13 +8053,13 @@
    "g": 0,
    "a": 1,
    "pts": 1,
-   "pm": -1,
+   "pm": 0,
    "pim": 0,
    "ppg": 0,
    "shg": 0,
    "gwg": null,
    "otg": null,
-   "sog": 7,
+   "sog": 8,
    "shp": 0.0,
    "toi": null,
    "fo": null,
@@ -8089,7 +8089,7 @@
      0,
      0,
      0,
-     0,
+     1,
      0,
      1,
      0,
@@ -8293,14 +8293,14 @@
    "id": "9983",
    "gp": 20,
    "gs": null,
-   "w": 9,
+   "w": 10,
    "l": 6,
    "otl": 4,
-   "gaa": 2.78,
-   "svp": ".895",
+   "gaa": 2.77,
+   "svp": ".896",
    "so": 0,
-   "sa": 534,
-   "sv": 478,
+   "sa": 536,
+   "sv": 480,
    "ga": 56,
    "img": "https://assets.leaguestat.com/ahl/240x240/9983.jpg",
    "bd": "2000-04-06",
@@ -8309,14 +8309,14 @@
      "2026-27",
      "Abbotsford Canucks",
      20,
-     9,
+     10,
      6,
      7,
-     2.78,
-     ".895",
+     2.77,
+     ".896",
      56,
-     534,
-     1207.0
+     536,
+     1212.0
     ],
     [
      "2025-26",
@@ -8361,10 +8361,10 @@
    "log": [
     [
      "2026-12-20",
-     "",
+     "W",
      37,
      4,
-     3890,
+     3889,
      0,
      1
     ],
@@ -8714,6 +8714,26 @@
    "dseq": 1
   },
   {
+   "abbr": "CGY",
+   "name": "Calgary Wranglers",
+   "nick": "Wranglers",
+   "div": "Pacific",
+   "conf": "Western",
+   "gp": 32,
+   "w": 20,
+   "l": 10,
+   "otl": 2,
+   "pts": 42,
+   "gf": 104,
+   "ga": 86,
+   "diff": 18,
+   "l10": "8-1-1",
+   "strk": "7-0-1-0",
+   "lseq": 7,
+   "cseq": 5,
+   "dseq": 3
+  },
+  {
    "abbr": "MIL",
    "name": "Milwaukee Admirals",
    "nick": "Admirals",
@@ -8751,26 +8771,6 @@
    "strk": "0-2-0-0",
    "lseq": 10,
    "cseq": 6,
-   "dseq": 3
-  },
-  {
-   "abbr": "CGY",
-   "name": "Calgary Wranglers",
-   "nick": "Wranglers",
-   "div": "Pacific",
-   "conf": "Western",
-   "gp": 31,
-   "w": 20,
-   "l": 10,
-   "otl": 1,
-   "pts": 41,
-   "gf": 104,
-   "ga": 86,
-   "diff": 18,
-   "l10": "8-2-0",
-   "strk": "7-0-0-0",
-   "lseq": 7,
-   "cseq": 5,
    "dseq": 3
   },
   {
@@ -8894,6 +8894,26 @@
    "dseq": 1
   },
   {
+   "abbr": "ABB",
+   "name": "Abbotsford Canucks",
+   "nick": "Canucks",
+   "div": "Pacific",
+   "conf": "Western",
+   "gp": 30,
+   "w": 15,
+   "l": 10,
+   "otl": 5,
+   "pts": 35,
+   "gf": 90,
+   "ga": 91,
+   "diff": -1,
+   "l10": "6-2-1-1",
+   "strk": "1-0-0-0",
+   "lseq": 13,
+   "cseq": 7,
+   "dseq": 4
+  },
+  {
    "abbr": "WBS",
    "name": "Wilkes-Barre/Scranton Penguins",
    "nick": "Penguins",
@@ -8949,9 +8969,9 @@
    "diff": 10,
    "l10": "6-3-1",
    "strk": "2-0-0-0",
-   "lseq": 13,
-   "cseq": 7,
-   "dseq": 4
+   "lseq": 14,
+   "cseq": 8,
+   "dseq": 5
   },
   {
    "abbr": "PRO",
@@ -9032,26 +9052,6 @@
    "lseq": 17,
    "cseq": 8,
    "dseq": 4
-  },
-  {
-   "abbr": "ABB",
-   "name": "Abbotsford Canucks",
-   "nick": "Canucks",
-   "div": "Pacific",
-   "conf": "Western",
-   "gp": 29,
-   "w": 14,
-   "l": 10,
-   "otl": 5,
-   "pts": 33,
-   "gf": 90,
-   "ga": 91,
-   "diff": -1,
-   "l10": "5-3-1-1",
-   "strk": "0-1-0-0",
-   "lseq": 14,
-   "cseq": 8,
-   "dseq": 5
   },
   {
    "abbr": "CV",
@@ -9336,45 +9336,28 @@
  ],
  "team": {
   "gf": {
-   "v": 3.1,
-   "rank": 14
+   "v": 3.0,
+   "rank": 15
   },
   "ga": {
-   "v": 3.14,
-   "rank": 22
+   "v": 3.03,
+   "rank": 17
   },
   "pt": {
-   "v": 56.9,
-   "rank": 14
+   "v": 58.3,
+   "rank": 13
   }
  },
- "live": true,
+ "live": false,
  "next": {
-  "iso": "2026-12-20T12:00:00-07:00",
-  "date": "Sun Dec 20",
-  "time": "12:00 PM PT",
-  "opp": "Calgary Wranglers",
+  "iso": "2026-12-29T17:00:00-07:00",
+  "date": "Tue Dec 29",
+  "time": "5:00 PM PT",
+  "opp": "Manitoba Moose",
   "home": false,
-  "live": true
+  "live": false
  },
- "sched": [
-  {
-   "iso": "2026-12-20T12:00:00-07:00",
-   "date": "Sun Dec 20",
-   "time": "12:00 PM PT",
-   "opp": "Calgary Wranglers",
-   "home": false,
-   "live": true
-  }
- ],
  "upcoming": [
-  {
-   "iso": "2026-12-20T12:00:00-07:00",
-   "date": "Sun Dec 20",
-   "time": "12:00 PM PT",
-   "opp": "Calgary Wranglers",
-   "home": false
-  },
   {
    "iso": "2026-12-29T17:00:00-07:00",
    "date": "Tue Dec 29",
@@ -9409,7 +9392,14 @@
    "time": "7:00 PM PT",
    "opp": "San Jose Barracuda",
    "home": true
+  },
+  {
+   "iso": "2027-01-09T17:00:00-07:00",
+   "date": "Sat Jan 9",
+   "time": "5:00 PM PT",
+   "opp": "San Jose Barracuda",
+   "home": true
   }
  ],
- "updated": "2026-12-20T21:45:25Z"
+ "updated": "2026-12-20T22:00:38Z"
 }

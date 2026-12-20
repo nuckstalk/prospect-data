@@ -8894,6 +8894,26 @@
    "dseq": 1
   },
   {
+   "abbr": "HFD",
+   "name": "Hartford Wolf Pack",
+   "nick": "Wolf Pack",
+   "div": "Atlantic",
+   "conf": "Eastern",
+   "gp": 31,
+   "w": 16,
+   "l": 12,
+   "otl": 3,
+   "pts": 35,
+   "gf": 85,
+   "ga": 84,
+   "diff": 1,
+   "l10": "5-3-2",
+   "strk": "2-0-1-0",
+   "lseq": 16,
+   "cseq": 7,
+   "dseq": 3
+  },
+  {
    "abbr": "ABB",
    "name": "Abbotsford Canucks",
    "nick": "Canucks",
@@ -8909,7 +8929,7 @@
    "diff": -1,
    "l10": "6-2-1-1",
    "strk": "1-0-0-0",
-   "lseq": 13,
+   "lseq": 12,
    "cseq": 7,
    "dseq": 4
   },
@@ -8929,9 +8949,9 @@
    "diff": 4,
    "l10": "7-3-0",
    "strk": "4-0-0-0",
-   "lseq": 16,
-   "cseq": 7,
-   "dseq": 3
+   "lseq": 17,
+   "cseq": 8,
+   "dseq": 4
   },
   {
    "abbr": "TOR",
@@ -8969,7 +8989,7 @@
    "diff": 10,
    "l10": "6-3-1",
    "strk": "2-0-0-0",
-   "lseq": 14,
+   "lseq": 13,
    "cseq": 8,
    "dseq": 5
   },
@@ -8979,17 +8999,17 @@
    "nick": "Bruins",
    "div": "Atlantic",
    "conf": "Eastern",
-   "gp": 29,
+   "gp": 30,
    "w": 16,
-   "l": 11,
+   "l": 12,
    "otl": 2,
    "pts": 34,
    "gf": 98,
    "ga": 83,
    "diff": 15,
-   "l10": "5-3-1-1",
-   "strk": "0-1-0-1",
-   "lseq": 12,
+   "l10": "4-4-1-1",
+   "strk": "0-2-0-1",
+   "lseq": 15,
    "cseq": 6,
    "dseq": 2
   },
@@ -9009,7 +9029,7 @@
    "diff": 2,
    "l10": "5-4-1",
    "strk": "0-1-0-0",
-   "lseq": 15,
+   "lseq": 14,
    "cseq": 9,
    "dseq": 6
   },
@@ -9032,26 +9052,6 @@
    "lseq": 22,
    "cseq": 11,
    "dseq": 6
-  },
-  {
-   "abbr": "HFD",
-   "name": "Hartford Wolf Pack",
-   "nick": "Wolf Pack",
-   "div": "Atlantic",
-   "conf": "Eastern",
-   "gp": 30,
-   "w": 15,
-   "l": 12,
-   "otl": 3,
-   "pts": 33,
-   "gf": 85,
-   "ga": 84,
-   "diff": 1,
-   "l10": "4-4-2",
-   "strk": "1-0-1-0",
-   "lseq": 17,
-   "cseq": 8,
-   "dseq": 4
   },
   {
    "abbr": "CV",
@@ -9345,7 +9345,7 @@
   },
   "pt": {
    "v": 58.3,
-   "rank": 13
+   "rank": 12
   }
  },
  "live": false,
@@ -9401,5 +9401,5 @@
    "home": true
   }
  ],
- "updated": "2026-12-20T22:45:38Z"
+ "updated": "2026-12-20T23:00:26Z"
 }

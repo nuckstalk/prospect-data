@@ -8769,7 +8769,7 @@
    "diff": 15,
    "l10": "4-5-0-1",
    "strk": "0-2-0-0",
-   "lseq": 10,
+   "lseq": 9,
    "cseq": 6,
    "dseq": 3
   },
@@ -8839,18 +8839,18 @@
    "nick": "Rocket",
    "div": "North",
    "conf": "Eastern",
-   "gp": 30,
+   "gp": 31,
    "w": 17,
-   "l": 9,
+   "l": 10,
    "otl": 4,
    "pts": 38,
    "gf": 104,
    "ga": 77,
    "diff": 27,
-   "l10": "4-4-1-1",
-   "strk": "1-0-0-0",
-   "lseq": 8,
-   "cseq": 3,
+   "l10": "3-5-1-1",
+   "strk": "0-1-0-0",
+   "lseq": 10,
+   "cseq": 4,
    "dseq": 3
   },
   {
@@ -8869,8 +8869,8 @@
    "diff": 15,
    "l10": "6-4-0",
    "strk": "0-2-0-0",
-   "lseq": 9,
-   "cseq": 4,
+   "lseq": 8,
+   "cseq": 3,
    "dseq": 1
   },
   {
@@ -9194,6 +9194,26 @@
    "dseq": 5
   },
   {
+   "abbr": "HAM",
+   "name": "Hamilton Hammers",
+   "nick": "Hammers",
+   "div": "North",
+   "conf": "Eastern",
+   "gp": 32,
+   "w": 13,
+   "l": 17,
+   "otl": 2,
+   "pts": 28,
+   "gf": 82,
+   "ga": 106,
+   "diff": -24,
+   "l10": "6-4-0",
+   "strk": "1-0-0-0",
+   "lseq": 28,
+   "cseq": 14,
+   "dseq": 8
+  },
+  {
    "abbr": "IA",
    "name": "Iowa Wild",
    "nick": "Wild",
@@ -9212,26 +9232,6 @@
    "lseq": 26,
    "cseq": 14,
    "dseq": 5
-  },
-  {
-   "abbr": "HAM",
-   "name": "Hamilton Hammers",
-   "nick": "Hammers",
-   "div": "North",
-   "conf": "Eastern",
-   "gp": 31,
-   "w": 12,
-   "l": 17,
-   "otl": 2,
-   "pts": 26,
-   "gf": 82,
-   "ga": 106,
-   "diff": -24,
-   "l10": "6-4-0",
-   "strk": "0-2-0-0",
-   "lseq": 28,
-   "cseq": 14,
-   "dseq": 8
   },
   {
    "abbr": "CLE",
@@ -9401,5 +9401,5 @@
    "home": true
   }
  ],
- "updated": "2026-12-20T23:00:26Z"
+ "updated": "2026-12-20T23:15:23Z"
 }

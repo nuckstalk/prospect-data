@@ -69,14 +69,22 @@ def report(name):
     return {r.get("playerId"): r for r in rows if r.get("playerId")}
 
 summ = report("summary")
-if len(summ) < 300:
-    print("summary report looks wrong - leaving analytics.json alone"); sys.exit(0)
-perc = report("percentages")
-tois = report("timeonice")
-rate = report("scoringRates")
+NHL_OK = len(summ) >= 300
+if NHL_OK:
+    perc = report("percentages")
+    tois = report("timeonice")
+    rate = report("scoringRates")
+else:
+    # the NHL stats API has been refusing this season since Dec 17, 2026.
+    # MoneyPuck carries the same numbers, so they get built from MoneyPuck below.
+    print("NHL stats API down - building the base stats from MoneyPuck instead")
+    summ, perc, tois, rate = {}, {}, {}, {}
+MPT = {}    # MoneyPuck: pid -> [total seconds, position]
 
 
 def total_toi(pid):
+    if not NHL_OK:
+        return (MPT.get(pid) or [None])[0]
     t = num((tois.get(pid) or {}).get("timeOnIce"))
     if t is None:
         s = summ.get(pid) or {}
@@ -136,12 +144,18 @@ MP_KEYS = ("xgf", "xgf60", "xga60", "ixg", "gax")
 mp_ok = False
 mp_at = prev.get("mpAt")
 mp_reuse = False
+if not NHL_OK and not USE_MONEYPUCK:
+    print("NHL stats down and MoneyPuck off - leaving analytics.json alone"); sys.exit(0)
+if not NHL_OK and prev.get("src") != "mp":
+    mp_at = None    # the file still holds the broken NHL numbers: download MoneyPuck now
 if USE_MONEYPUCK and prev.get("mp") and mp_at:
     try:
         age = (NOW - datetime.datetime.strptime(mp_at, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=datetime.timezone.utc)).total_seconds()
         mp_reuse = age < MP_HOURS * 3600
     except Exception:
         mp_reuse = False
+if mp_reuse and not NHL_OK:
+    print("NHL stats down and MoneyPuck checked less than", MP_HOURS, "hours ago - leaving analytics.json alone"); sys.exit(0)
 if mp_reuse:
     print("MoneyPuck: using values from", mp_at, "(downloaded less than", MP_HOURS, "hours ago)")
     mp_ok = True
@@ -155,6 +169,42 @@ elif USE_MONEYPUCK:
                 by.setdefault(int(r.get("playerId")), {})[r.get("situation")] = r
             except Exception:
                 pass
+        if not NHL_OK:
+            for pid, sit in by.items():
+                al, ev, pp, pk = sit.get("all"), sit.get("5on5"), sit.get("5on4"), sit.get("4on5")
+                if not al:
+                    continue
+                t, gp = num(al.get("icetime")), num(al.get("games_played"))
+                if not t or not gp:
+                    continue
+                MPT[pid] = [t, al.get("position") or ""]
+                pts, gl, sog = num(al.get("I_F_points")), num(al.get("I_F_goals")), num(al.get("I_F_shotsOnGoal"))
+                if pts is not None:
+                    put("p60", pid, round(pts * 3600.0 / t, 2))
+                if gl is not None:
+                    put("g60", pid, round(gl * 3600.0 / t, 2))
+                if sog is not None:
+                    put("s60", pid, round(sog * 3600.0 / t, 2))
+                if gl is not None and sog:
+                    put("shp", pid, round(gl * 100.0 / sog, 1))
+                put("toi", pid, round(t / gp))
+                for key, sx in (("pptoi", pp), ("shtoi", pk)):
+                    put(key, pid, round((num((sx or {}).get("icetime")) or 0) / gp))
+                if ev:
+                    for key, on, off in (("cf", "onIce_corsiPercentage", "offIce_corsiPercentage"),
+                                         ("ff", "onIce_fenwickPercentage", "offIce_fenwickPercentage")):
+                        a, b = num(ev.get(on)), num(ev.get(off))
+                        if a is not None:
+                            put(key, pid, round(a * 100, 1))
+                            if b is not None:
+                                put(key + "r", pid, round((a - b) * 100, 1))
+                    oz, dz = num(ev.get("I_F_oZoneShiftStarts")), num(ev.get("I_F_dZoneShiftStarts"))
+                    if oz is not None and dz is not None and oz + dz > 0:
+                        put("ozs", pid, round(oz * 100.0 / (oz + dz), 1))
+                    et, ep = num(ev.get("icetime")), num(ev.get("I_F_points"))
+                    if et and ep is not None:
+                        put("p605", pid, round(ep * 3600.0 / et, 2))
+            print("MoneyPuck base stats for", len(MPT), "players")
         for pid, sit in by.items():
             ev, al = sit.get("5on5"), sit.get("all")
             if ev:
@@ -179,13 +229,17 @@ elif USE_MONEYPUCK:
         print("MoneyPuck players", len(by), "| Canucks matched", sum(1 for p in van if p in M.get("xgf", {})))
 
 
+if not NHL_OK and len(MPT) < 300:
+    print("no NHL stats and no MoneyPuck base stats - leaving analytics.json alone"); sys.exit(0)
+
 # ---- percentiles: vs NHL forwards or NHL defence with MIN_MINUTES+
 LOWER_BETTER = {"xga60"}
 pool = {}
-for pid, s in summ.items():
+for pid in (summ if NHL_OK else MPT):
     t = total_toi(pid)
+    pos = (summ.get(pid) or {}).get("positionCode") if NHL_OK else MPT[pid][1]
     if t and t >= MIN_MINUTES * 60:
-        pool.setdefault(grp(s.get("positionCode")), []).append(pid)
+        pool.setdefault(grp(pos), []).append(pid)
 print("percentile pool: F", len(pool.get("F", [])), "| D", len(pool.get("D", [])))
 
 
@@ -208,7 +262,7 @@ out = {}
 edge_ok = 0
 for pid, p in van.items():
     s = summ.get(pid) or {}
-    g = grp(s.get("positionCode") or p.get("pos"))
+    g = grp(s.get("positionCode") or (MPT.get(pid) or [0, ""])[1] or p.get("pos"))
     t = total_toi(pid)
     q = bool(t and t >= MIN_MINUTES * 60)
     v = {}
@@ -237,7 +291,7 @@ for pid, p in van.items():
     out[str(pid)] = {"g": g, "q": q, "min": int(t / 60) if t else 0, "v": v}
 print("EDGE fetched for", edge_ok, "of", len(van))
 
-data = {"season": season, "mp": mp_ok, "minMin": MIN_MINUTES, "p": out}
+data = {"season": season, "mp": mp_ok, "minMin": MIN_MINUTES, "p": out, "src": "nhl" if NHL_OK else "mp"}
 if mp_ok and mp_at:
     data["mpAt"] = mp_at
 if {k: v for k, v in prev.items() if k != "updated"} == data:

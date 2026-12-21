@@ -1,12 +1,22 @@
 [
  {
+  "week": "Dec 14 - 20",
+  "name": "Yaroslav Bryzgalov",
+  "lg": "WHL",
+  "gp": 2,
+  "g": 3,
+  "a": 2,
+  "pts": 5
+ },
+ {
   "week": "Dec 7 - 13",
   "name": "Ty Mueller",
   "lg": "NHL",
   "gp": 3,
   "g": 0,
   "a": 3,
-  "pts": 3
+  "pts": 3,
+  "url": "https://www.nuckstalk.com/post/system-check-ty-mueller-turns-playmaker-in-vancouver"
  },
  {
   "week": "Nov 30 - Dec 6",

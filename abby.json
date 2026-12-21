@@ -8734,6 +8734,26 @@
    "dseq": 3
   },
   {
+   "abbr": "TUC",
+   "name": "Tucson Roadrunners",
+   "nick": "Roadrunners",
+   "div": "Pacific",
+   "conf": "Western",
+   "gp": 30,
+   "w": 19,
+   "l": 7,
+   "otl": 4,
+   "pts": 42,
+   "gf": 97,
+   "ga": 71,
+   "diff": 26,
+   "l10": "5-4-1",
+   "strk": "1-0-0-0",
+   "lseq": 4,
+   "cseq": 4,
+   "dseq": 2
+  },
+  {
    "abbr": "MIL",
    "name": "Milwaukee Admirals",
    "nick": "Admirals",
@@ -8772,26 +8792,6 @@
    "lseq": 9,
    "cseq": 6,
    "dseq": 3
-  },
-  {
-   "abbr": "TUC",
-   "name": "Tucson Roadrunners",
-   "nick": "Roadrunners",
-   "div": "Pacific",
-   "conf": "Western",
-   "gp": 29,
-   "w": 18,
-   "l": 7,
-   "otl": 4,
-   "pts": 40,
-   "gf": 97,
-   "ga": 71,
-   "diff": 26,
-   "l10": "5-4-1",
-   "strk": "0-2-0-0",
-   "lseq": 4,
-   "cseq": 4,
-   "dseq": 2
   },
   {
    "abbr": "HSK",
@@ -9139,16 +9139,16 @@
    "nick": "Eagles",
    "div": "Pacific",
    "conf": "Western",
-   "gp": 30,
+   "gp": 31,
    "w": 12,
-   "l": 12,
+   "l": 13,
    "otl": 6,
    "pts": 30,
    "gf": 97,
    "ga": 102,
    "diff": -5,
-   "l10": "3-4-3",
-   "strk": "1-0-0-0",
+   "l10": "3-5-2",
+   "strk": "0-1-0-0",
    "lseq": 25,
    "cseq": 13,
    "dseq": 9
@@ -9401,5 +9401,5 @@
    "home": true
   }
  ],
- "updated": "2026-12-21T00:00:31Z"
+ "updated": "2026-12-21T00:15:26Z"
 }

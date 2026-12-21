@@ -277,7 +277,9 @@ def career_of(resp, goalie):
         gp = ival(r, "games_played", "gp")
         if not season or not gp: continue
         if goalie:
-            out.append([season, team, gp, ival(r, "wins"), ival(r, "losses"), ival(r, "ot_losses", "overtime_losses") + ival(r, "shootout_losses"),
+            w_, l_, o_ = ival(r, "wins"), ival(r, "losses"), ival(r, "ot_losses", "overtime_losses") + ival(r, "shootout_losses")
+            if w_ + l_ + o_ > gp: o_ = max(0, gp - w_ - l_)   # the feed can count shootout losses twice; a record can never pass games played
+            out.append([season, team, gp, w_, l_, o_,
                         round(num(g(r, "goals_against_average", "gaa")), 2), _sv_of(r),
                         ival(r, "goals_against", "ga"), ival(r, "shots_against", "shots", "sa"), round(num(g(r, "minutes_played", "minutes", "min")), 1)])
         else:

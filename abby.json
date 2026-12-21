@@ -8699,16 +8699,16 @@
    "nick": "Griffins",
    "div": "Central",
    "conf": "Western",
-   "gp": 31,
+   "gp": 32,
    "w": 22,
-   "l": 6,
+   "l": 7,
    "otl": 3,
    "pts": 47,
    "gf": 117,
    "ga": 84,
    "diff": 33,
-   "l10": "5-4-0-1",
-   "strk": "1-0-0-0",
+   "l10": "5-5-0",
+   "strk": "0-1-0-0",
    "lseq": 1,
    "cseq": 1,
    "dseq": 1
@@ -9234,6 +9234,26 @@
    "dseq": 5
   },
   {
+   "abbr": "RFD",
+   "name": "Rockford IceHogs",
+   "nick": "IceHogs",
+   "div": "Central",
+   "conf": "Western",
+   "gp": 30,
+   "w": 12,
+   "l": 17,
+   "otl": 1,
+   "pts": 25,
+   "gf": 78,
+   "ga": 99,
+   "diff": -21,
+   "l10": "5-5-0",
+   "strk": "5-0-0-0",
+   "lseq": 29,
+   "cseq": 15,
+   "dseq": 6
+  },
+  {
    "abbr": "CLE",
    "name": "Cleveland Monsters",
    "nick": "Monsters",
@@ -9252,26 +9272,6 @@
    "lseq": 27,
    "cseq": 13,
    "dseq": 7
-  },
-  {
-   "abbr": "RFD",
-   "name": "Rockford IceHogs",
-   "nick": "IceHogs",
-   "div": "Central",
-   "conf": "Western",
-   "gp": 29,
-   "w": 11,
-   "l": 17,
-   "otl": 1,
-   "pts": 23,
-   "gf": 78,
-   "ga": 99,
-   "diff": -21,
-   "l10": "4-6-0",
-   "strk": "4-0-0-0",
-   "lseq": 29,
-   "cseq": 15,
-   "dseq": 6
   },
   {
    "abbr": "LV",
@@ -9401,5 +9401,5 @@
    "home": true
   }
  ],
- "updated": "2026-12-21T00:15:26Z"
+ "updated": "2026-12-21T00:45:26Z"
 }

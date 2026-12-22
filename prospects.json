@@ -409,6 +409,37 @@
  },
  "watch": [
   {
+   "date": "2026-12-21",
+   "items": [
+    {
+     "k": "S",
+     "name": "Ty Mueller",
+     "lg": "NHL",
+     "dgp": 1,
+     "dg": 0,
+     "da": 0,
+     "dtp": 0,
+     "sgp": 15,
+     "sg": 0,
+     "sa": 5,
+     "stp": 5
+    },
+    {
+     "k": "S",
+     "name": "Kirill Kudryavtsev",
+     "lg": "NHL",
+     "dgp": 1,
+     "dg": 0,
+     "da": 0,
+     "dtp": 0,
+     "sgp": 10,
+     "sg": 0,
+     "sa": 1,
+     "stp": 1
+    }
+   ]
+  },
+  {
    "date": "2026-12-20",
    "items": [
     {
@@ -710,37 +741,6 @@
      "min": 51.8,
      "bgaa": 2.49,
      "btoi": 1250.53
-    }
-   ]
-  },
-  {
-   "date": "2026-12-14",
-   "items": [
-    {
-     "k": "S",
-     "name": "Ty Mueller",
-     "lg": "NHL",
-     "dgp": 1,
-     "dg": 0,
-     "da": 0,
-     "dtp": 0,
-     "sgp": 12,
-     "sg": 0,
-     "sa": 4,
-     "stp": 4
-    },
-    {
-     "k": "S",
-     "name": "Kirill Kudryavtsev",
-     "lg": "NHL",
-     "dgp": 1,
-     "dg": 0,
-     "da": 0,
-     "dtp": 0,
-     "sgp": 7,
-     "sg": 0,
-     "sa": 0,
-     "stp": 0
     }
    ]
   }

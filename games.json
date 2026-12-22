@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-22T02:15:27Z",
+ "updated": "2026-12-22T04:45:56Z",
  "results": [
+  {
+   "opp": "Utah Mammoth",
+   "abbr": "UTA",
+   "home": true,
+   "date": "Dec 21",
+   "us": 5,
+   "them": 1,
+   "res": "W"
+  },
   {
    "opp": "San Jose Sharks",
    "abbr": "SJS",
@@ -17,15 +26,6 @@
    "date": "Dec 16",
    "us": 2,
    "them": 4,
-   "res": "L"
-  },
-  {
-   "opp": "San Jose Sharks",
-   "abbr": "SJS",
-   "home": false,
-   "date": "Dec 14",
-   "us": 2,
-   "them": 5,
    "res": "L"
   }
  ],

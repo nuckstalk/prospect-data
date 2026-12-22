@@ -784,11 +784,18 @@ game_date = (NOW.astimezone(PT) - datetime.timedelta(hours=8)).strftime("%Y-%m-%
 watch = data.get("watch", [])
 day = next((d for d in watch if d["date"] == game_date), None)
 new_items = []
+
+def game_lg(r, o):
+    # a player in two leagues: the game's league is the one whose games went up (not just his newest team's league)
+    old_gp = {(x.get("team"), x.get("lg")): x.get("gp", 0) for x in (o.get("splits") or [])}
+    grown = {x.get("lg") for x in (r.get("splits") or []) if x.get("lg") and x.get("gp", 0) > old_gp.get((x.get("team"), x.get("lg")), 0)}
+    return grown.pop() if old_gp and len(grown) == 1 else r["lg"]
+
 for n, r in data["skaters"].items():
     o = old["skaters"][n]
     dgp = r["gp"] - o["gp"]
     if dgp > 0:
-        new_items.append({"k": "S", "name": n, "lg": r["lg"], "dgp": dgp, "dg": r["g"] - o["g"], "da": r["a"] - o["a"],
+        new_items.append({"k": "S", "name": n, "lg": game_lg(r, o), "dgp": dgp, "dg": r["g"] - o["g"], "da": r["a"] - o["a"],
                           "dtp": r["tp"] - o["tp"], "sgp": r["gp"], "sg": r["g"], "sa": r["a"], "stp": r["tp"]})
 for n, r in data["goalies"].items():
     o = old["goalies"][n]
@@ -796,7 +803,7 @@ for n, r in data["goalies"].items():
     if dgp > 0:
         a, b = parse_rec(o["rec"]), parse_rec(r["rec"])
         res = "W" if b[0] > a[0] else "L" if b[1] > a[1] else "OTL" if b[2] > a[2] else ""
-        item = {"k": "G", "name": n, "lg": r["lg"], "dgp": dgp, "res": res, "gaa": r["gaa"],
+        item = {"k": "G", "name": n, "lg": game_lg(r, o), "dgp": dgp, "res": res, "gaa": r["gaa"],
                 "svp": r["svp"], "sgp": r["gp"], "rec0": o["rec"]}
         try:   # goals against this game = season GA now minus season GA before (GAA x minutes / 60)
             # only trust it once EliteProspects has also added this game's minutes (otherwise the old minutes are reused and GA comes out as 0)
@@ -1043,6 +1050,8 @@ for d in watch:
         if not gm or it.get("dgp") != 1: continue
         _dt = datetime.date.fromisoformat(d["date"])
         x = gm.get(d["date"]) or gm.get((_dt + datetime.timedelta(days=1)).isoformat())
+        if x and it.get("lg") != "MHL":   # it's on the MHL game list, so it was an MHL game (not his KHL club's)
+            it["lg"] = "MHL"; print("league corrected to MHL:", it["name"], d["date"])
         if x and (it.get("res") != x["res"] or it.get("ga") != x["ga"]):
             it["res"], it["ga"] = x["res"], x["ga"]; it.pop("rec0", None); it.pop("gaa0", None); it.pop("toi0", None)
             print("MHL game list applied:", it["name"], d["date"], x["res"], x["ga"], "GA")

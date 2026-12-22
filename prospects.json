@@ -325,22 +325,22 @@
   "Dmitri Ivchenko": {
    "team": "Avangard Omsk",
    "lg": "KHL",
-   "gp": 22,
-   "gaa": 2.44,
-   "svp": ".911",
+   "gp": 23,
+   "gaa": 2.42,
+   "svp": ".912",
    "so": 1,
-   "rec": "10-6-4",
-   "toi": 1302.33,
+   "rec": "12-6-4",
+   "toi": 1361.7,
    "splits": [
     {
      "team": "Omskie Yastreby",
      "lg": "MHL",
-     "gp": 21,
-     "gaa": 2.49,
-     "svp": ".907",
+     "gp": 22,
+     "gaa": 2.47,
+     "svp": ".909",
      "so": 1,
-     "rec": "10-6-4",
-     "toi": 1250.53
+     "rec": "11-6-4",
+     "toi": 1309.9
     },
     {
      "team": "Avangard Omsk",
@@ -408,6 +408,26 @@
   }
  },
  "watch": [
+  {
+   "date": "2026-12-22",
+   "items": [
+    {
+     "k": "G",
+     "name": "Dmitri Ivchenko",
+     "lg": "KHL",
+     "dgp": 1,
+     "res": "W",
+     "gaa": 2.42,
+     "svp": ".912",
+     "sgp": 23,
+     "rec0": "10-6-4",
+     "ga": 2,
+     "min": 59.4,
+     "bgaa": 2.44,
+     "btoi": 1302.33
+    }
+   ]
+  },
   {
    "date": "2026-12-21",
    "items": [
@@ -687,66 +707,6 @@
      "stp": 1
     }
    ]
-  },
-  {
-   "date": "2026-12-15",
-   "items": [
-    {
-     "k": "S",
-     "name": "Yaroslav Bryzgalov",
-     "lg": "WHL",
-     "dgp": 1,
-     "dg": 1,
-     "da": 1,
-     "dtp": 2,
-     "sgp": 29,
-     "sg": 8,
-     "sa": 18,
-     "stp": 26
-    },
-    {
-     "k": "S",
-     "name": "Sawyer Mynio",
-     "lg": "AHL",
-     "dgp": 1,
-     "dg": 0,
-     "da": 0,
-     "dtp": 0,
-     "sgp": 26,
-     "sg": 1,
-     "sa": 15,
-     "stp": 16
-    },
-    {
-     "k": "G",
-     "name": "Ty Young",
-     "lg": "AHL",
-     "dgp": 1,
-     "res": "",
-     "gaa": 2.86,
-     "svp": ".906",
-     "sgp": 11,
-     "ga": 0
-    },
-    {
-     "k": "G",
-     "name": "Dmitri Ivchenko",
-     "lg": "KHL",
-     "dgp": 1,
-     "res": "W",
-     "gaa": 2.44,
-     "svp": ".911",
-     "sgp": 22,
-     "ga": 1,
-     "min": 51.8,
-     "bgaa": 2.49,
-     "btoi": 1250.53
-    }
-   ]
   }
- ],
- "status": {
-  "msg": "FETCH FAILED: urllib: HTTP Error 403: Forbidden; chrome: HTTP 403; safari: HTTP 403; edge: HTTP 403",
-  "at": "2026-12-22T15:30Z"
- }
+ ]
 }

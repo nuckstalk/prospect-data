@@ -1,46 +1,19 @@
-"""World Juniors: fills in wjc.json by itself during the tournament (scores, standings, playoff games, player stats, final results).
-Source: EliteProspects (the same site update.py reads). It never touches a player's "status" - that stays hand-edited.
-If a page can't be read or looks wrong, the old numbers stay. "_auto" in wjc.json says when it last worked and what it saw."""
-import datetime, json, re, unicodedata, urllib.request
+"""World Juniors: fills in wjc.json by itself from Wikipedia's tournament page, read through Wikipedia's official API.
+Scores (also during games), standings, playoff games, scorers, last game and final results. A player's "status" is never touched.
+Optional: a file named wjc_results.txt with typed-in lines beats Wikipedia for those games (also the place to mark a player DNP).
+If the page can't be read or a game looks wrong, the last good numbers stay. "_auto" in wjc.json says how the last run went."""
+import datetime, html, json, os, re, unicodedata, urllib.request
 from zoneinfo import ZoneInfo
-from bs4 import BeautifulSoup
 
-BASE, SEASON, LAST = "https://www.eliteprospects.com", "2026-2027", "2025-2026"
 UTC, PT = datetime.timezone.utc, ZoneInfo("America/Vancouver")
+LOCAL = datetime.timezone(datetime.timedelta(hours=-6))   # Alberta time, as used on the Wikipedia page
 NOW = datetime.datetime.now(UTC)
-TEAMS = {"CAN": (1618, "canada"), "CZE": (1601, "czechia"), "FIN": (1608, "finland"), "GER": (1668, "germany"), "LAT": (1645, "latvia"),
-         "NOR": (1614, "norway"), "SVK": (1634, "slovakia"), "SWE": (756, "sweden"), "SUI": (1672, "switzerland"), "USA": (1624, "usa")}
-CODE = {v[1]: k for k, v in TEAMS.items()}
+CODES = {"CAN", "CZE", "FIN", "GER", "LAT", "NOR", "SVK", "SWE", "SUI", "USA"}
 # playoff start times (UTC) -> round, city
 SLOTS = {"2027-01-02T16:00:00Z": ("Relegation", "Edmonton"), "2027-01-02T18:00:00Z": ("Quarterfinal", "Red Deer"),
          "2027-01-02T20:30:00Z": ("Quarterfinal", "Edmonton"), "2027-01-02T23:00:00Z": ("Quarterfinal", "Red Deer"),
          "2027-01-03T01:30:00Z": ("Quarterfinal", "Edmonton"), "2027-01-04T21:30:00Z": ("Semifinal", "Edmonton"),
          "2027-01-05T01:30:00Z": ("Semifinal", "Edmonton"), "2027-01-05T21:30:00Z": ("Bronze", "Edmonton"), "2027-01-06T01:30:00Z": ("Gold", "Edmonton")}
-GLINK = re.compile(r"/league/wjc-20/game/(\d+)/(\d{4}-\d\d-\d\d)-([a-z-]+)-u20-vs-([a-z-]+)-u20")
-
-
-def fetch(url):
-    """Plain request first; if the site refuses GitHub's servers, retry the way update.py does."""
-    hd = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
-          "Accept": "text/html,application/xhtml+xml,*/*;q=0.8", "Accept-Language": "en-US,en;q=0.9", "Cache-Control": "no-cache"}
-    errs = []
-    try:
-        return urllib.request.urlopen(urllib.request.Request(url, headers=hd), timeout=30).read().decode("utf-8", "replace")
-    except Exception as e:
-        errs.append(str(e)[:50])
-    from curl_cffi import requests as cr
-    for imp in ("chrome", "safari", "edge"):
-        try:
-            r = cr.get(url, impersonate=imp, timeout=30, headers={"Accept-Language": "en-US,en;q=0.9"})
-            if r.status_code == 200 and r.text: return r.text
-            errs.append("HTTP " + str(r.status_code))
-        except Exception as e:
-            errs.append(str(e)[:50])
-    raise Exception("; ".join(errs))
-
-
-def page(path):
-    return BeautifulSoup(fetch(BASE + path + ("&" if "?" in path else "?") + "cb=" + NOW.strftime("%m%d%H%M")), "html.parser")
 
 
 def norm(s):
@@ -54,112 +27,7 @@ def utc(s): return datetime.datetime.fromisoformat(s.replace("Z", "+00:00"))
 def iso(d): return d.astimezone(UTC).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
-def read_scores(soup):
-    """Results page -> [{id, date, a, b (page names), sa, sb, ot, href}]"""
-    out = {}
-    for a in soup.find_all("a", href=GLINK):
-        m = GLINK.search(a["href"]); row = a.find_parent("tr")
-        s = re.search(r"(\d+)\s*[-\u2013]\s*(\d+)", a.get_text(" ", strip=True))
-        if not s or row is None: continue
-        cell = a.find_parent(["td", "th"]).get_text(" ", strip=True).upper()
-        out[m[1]] = {"id": m[1], "date": m[2], "a": m[3], "b": m[4], "sa": int(s[1]), "sb": int(s[2]),
-                     "ot": "SO" if re.search(r"\bSO\b", cell) else "OT" if re.search(r"\bOT\b", cell) else "", "href": m[0]}
-    return list(out.values())
-
-
-def read_team(soup, season):
-    """Team stats page -> {name: (gp, g, a)}, World Juniors rows of this season only."""
-    out = {}
-    for t in soup.find_all("table"):
-        cap = t.find("caption"); cap = cap.get_text(" ", strip=True) if cap else ""
-        if "Skater" not in cap or season not in cap: continue
-        on = False
-        for tr in t.find_all("tr"):
-            pl = tr.find("a", href=re.compile(r"/player/\d+"))
-            if not pl:
-                lg = tr.find("a", href=re.compile(r"/league/"))
-                if lg: on = bool(re.search(r"/league/wjc-20(?:[/?#]|$)", lg["href"]))
-                continue
-            if not on: continue
-            v = [c.get_text(" ", strip=True) for c in pl.find_parent(["td", "th"]).find_next_siblings(["td", "th"])]
-            while v and v[0] == "": v = v[1:]
-            if len(v) < 4: continue
-            try: gp, g, a, tp = (0 if x in ("-", "", "\u2013") else int(x) for x in v[:4])
-            except ValueError: continue
-            if tp != g + a: print("skipped (points don't add up):", pl.get_text(strip=True), v[:4]); continue
-            out[re.sub(r"\s*\([^)]*\)\s*$", "", pl.get_text(" ", strip=True))] = (gp, g, a)
-    return out
-
-
-ZONES = {"UTC": 0, "GMT": 0, "MST": -7, "MDT": -6, "CST": -6, "CDT": -5, "EST": -5, "EDT": -4, "PST": -8, "PDT": -7}
-
-
-def read_game(soup, date):
-    """Game page heading -> (is it final?, start time in UTC or None)"""
-    h = soup.find("h1"); txt = h.get_text(" ", strip=True) if h else ""
-    m = re.search(r"([A-Z][a-z]{2}) (\d{1,2})(?:, ?(\d{4}))?\s*(\d{1,2}):(\d\d)\s*([AP])M\s*([A-Z]{3})(?:([+-])(\d{1,2})(?::?(\d\d))?)?", txt)
-    when = None
-    if m and m[7] in ZONES:
-        off = ZONES[m[7]] * 60
-        if m[8]: off = (int(m[9]) * 60 + int(m[10] or 0)) * (1 if m[8] == "+" else -1)
-        mon = "JanFebMarAprMayJunJulAugSepOctNovDec".index(m[1]) // 3 + 1
-        when = datetime.datetime(int(date[:4]), mon, int(m[2]), int(m[4]) % 12 + (12 if m[6] == "P" else 0), int(m[5]), tzinfo=UTC) - datetime.timedelta(minutes=off)
-        if abs((when - utc(date + "T20:00:00Z")).total_seconds()) > 36 * 3600: when = None
-    return "Final" in txt, when
-
-
-def day_gap(x, y): return abs((datetime.date.fromisoformat(x) - datetime.date.fromisoformat(y)).days)
-
-
-def find_game(games, date, a, b):
-    return next((g for g in games if {g["a"], g["b"]} == {a, b} and day_gap(g["date"], date) <= 1), None)
-
-
 def is_final(g): return str(g.get("status", "")).upper() == "FINAL"
-
-
-def add_playoff(w, r, when):
-    lt = when.astimezone(PT)
-    near = min(SLOTS, key=lambda s: abs((utc(s) - when).total_seconds()))
-    rnd, city = SLOTS[near] if abs((utc(near) - when).total_seconds()) <= 3600 else ("Playoffs", "Edmonton" if when > utc("2027-01-04T00:00:00Z") else "")
-    g = {"date": lt.strftime("%Y-%m-%d"), "time": lt.strftime("%I:%M %p").lstrip("0"), "utc": iso(when), "a": CODE[r["a"]], "b": CODE[r["b"]],
-         "group": "", "round": rnd, "city": city, "sa": None, "sb": None, "status": ""}
-    w["games"].append(g); w["games"].sort(key=lambda x: x["utc"])
-    print("playoff game added:", g["date"], g["time"], g["a"], g["b"], rnd, city)
-    return g
-
-
-def do_scores(w, res):
-    for r in res:
-        a, b = CODE.get(r["a"]), CODE.get(r["b"])
-        if not a or not b or r["date"] < "2026-12-26": continue
-        g = find_game(w["games"], r["date"], a, b)
-        fin, when = None, None
-        if g is None or not is_final(g):
-            try: fin, when = read_game(page(r["href"]), r["date"])
-            except Exception as e: print("game page not read:", r["href"], str(e)[:80])
-        if g is None:
-            if not when: print("playoff game without a start time yet:", r["href"]); continue
-            g = add_playoff(w, r, when)
-        sa, sb = (r["sa"], r["sb"]) if g["a"] == a else (r["sb"], r["sa"])
-        age = (NOW - utc(g["utc"])).total_seconds() / 3600
-        if age < 0: continue
-        done = is_final(g) or (age >= 1.75 and (fin or (fin is None and age >= 4)))
-        if done and sa == sb: print("tied final ignored:", r["href"]); continue
-        g["sa"], g["sb"] = sa, sb
-        if done:
-            g["status"] = "FINAL"
-            if r["ot"]: g["ot"] = r["ot"]
-            else: g.pop("ot", None)
-
-
-def find_playoffs(w, soup):
-    for a in soup.find_all("a", href=GLINK):
-        m = GLINK.search(a["href"]); r = {"date": m[2], "a": m[3], "b": m[4]}
-        if m[2] < "2027-01-01" or r["a"] not in CODE or r["b"] not in CODE or find_game(w["games"], m[2], CODE[r["a"]], CODE[r["b"]]): continue
-        try: _, when = read_game(page(m[0]), m[2])
-        except Exception as e: print("game page not read:", m[0], str(e)[:80]); continue
-        if when: add_playoff(w, r, when)
 
 
 def do_standings(w):
@@ -174,35 +42,6 @@ def do_standings(w):
                 k = ("otw" if f > a else "otl") if g.get("ot") else ("w" if f > a else "l")
                 t[k] += 1; t["pts"] += {"w": 3, "otw": 2, "otl": 1, "l": 0}[k]
     w["standings"] = st
-
-
-def line(p, base, opp):
-    g, a = p["g"] - base[1], p["a"] - base[2]
-    if g < 0 or a < 0: return ""
-    return (" ".join(x for x in ("%dG" % g if g else "", "%dA" % a if a else "") if x) or "No points") + " vs " + opp
-
-
-def do_players(w, code, sk):
-    """Season totals come straight from the page. The last-game line is what changed since the game before."""
-    mine = [p for p in w["players"] if p["c"] == code]
-    played = sorted((g for g in w["games"] if code in (g["a"], g["b"]) and utc(g["utc"]) <= NOW), key=lambda g: g["utc"])
-    tgp = max([v[0] for v in sk.values()] or [0])          # how many of the team's games the page includes
-    if tgp == 0: return
-    if tgp > len(played): print(code, "page shows", tgp, "games but only", len(played), "have started - ignored"); return
-    for p in mine:
-        hit = [v for n, v in sk.items() if norm(n) == norm(p["name"])] or [v for n, v in sk.items() if norm(n).endswith(norm(p["name"].split()[-1]))]
-        if len(hit) != 1: print("not found on the", code, "page:", p["name"]); continue
-        gp, g, a = hit[0]; old = (p.get("gp") or 0, p.get("g") or 0, p.get("a") or 0)
-        s = p.get("_last") or {"team": 0, "base": None, "opp": ""}
-        if gp < old[0] or tgp < s["team"]: print(p["name"], "games went down - kept the old numbers"); continue
-        p["gp"], p["g"], p["a"] = gp, g, a
-        gm = played[tgp - 1]; opp = gm["b"] if gm["a"] == code else gm["a"]
-        if gp > old[0]:
-            one = gp - old[0] == 1 and tgp - s["team"] <= 1
-            s = {"team": tgp, "base": list(old) if one else None, "opp": opp if one else ""}
-        else: s["team"] = tgp                               # didn't dress, or a stat correction
-        p["lastGame"] = line(p, s["base"], s["opp"]) if s["base"] else ""
-        p["_last"] = s
 
 
 def do_finals(w):
@@ -226,50 +65,208 @@ def do_finals(w):
     w["finals"] = sorted(({"c": c, "place": pl[c]} for c in mine if c in pl), key=lambda f: order.index(f["place"]))
 
 
-def path(code, season=None): return "/team/%d/%s-u20%s?tab=stats" % (TEAMS[code][0], TEAMS[code][1], "/" + season if season else "")
+def clock(d): d = d.astimezone(PT); return d.strftime("%b ") + str(d.day), d.strftime("%I:%M %p").lstrip("0")
+
+
+def read_line(w, raw):
+    """One line of the text file -> (game, {player: (g, a)})  or None if it isn't filled in yet"""
+    parts = [x.strip() for x in raw.split("|")]
+    if len(parts) < 2: raise ValueError("needs a | after the date")
+    m = re.fullmatch(r"([A-Z?]{3})\s*(\d+|\?)\s*[-,]?\s*([A-Z?]{3})\s*(\d+|\?)\s*(OT|SO)?", parts[1].upper())
+    if not m: raise ValueError("score should look like CAN 4 SUI 2")
+    a, b = m[1], m[3]
+    if "?" in a + b: return None
+    if a not in CODES or b not in CODES or a == b: raise ValueError("team code not recognized")
+    d = re.match(r"([A-Za-z]{3})\w*\s+(\d{1,2})(?:\s+(\d{1,2}:\d\d)\s*([AP]M))?", parts[0], re.I)
+    if not d: raise ValueError("date not recognized")
+    day = d[1].title() + " " + str(int(d[2]))
+    if d[3]:
+        at = d[3].lstrip("0") + " " + d[4].upper()
+        s = next((s for s in SLOTS if clock(utc(s)) == (day, at)), None)
+        if not s: raise ValueError("playoff time not recognized")
+        g = {"date": utc(s).astimezone(PT).strftime("%Y-%m-%d"), "time": at, "utc": s, "a": a, "b": b, "group": "", "round": SLOTS[s][0],
+             "city": SLOTS[s][1], "sa": None, "sb": None, "status": ""}
+        w["games"].append(g)
+    else:
+        g = next((g for g in w["games"] if g.get("group") and {g["a"], g["b"]} == {a, b} and clock(utc(g["utc"]))[0] == day), None)
+        if not g: raise ValueError("no such game that day")
+    if "?" in (m[2], m[4]): return None
+    sa, sb = int(m[2]), int(m[4])
+    if sa == sb: raise ValueError("a final can't be tied")
+    if m[5] and abs(sa - sb) != 1: raise ValueError("an OT or SO game is decided by one goal")
+    if utc(g["utc"]) > NOW: raise ValueError("this game hasn't started yet")
+    lines, bad = {}, []
+    for x in parts[2:]:
+        if not x or "?" in x: continue
+        q = re.fullmatch(r"(.+?)\s+(?:(DNP)|(\d+)\s*G?[\s,-]+(\d+)\s*A?)", x, re.I)
+        p = q and next((p for p in w["players"] if p["c"] in (a, b) and norm(p["name"]).endswith(norm(q[1]))), None)
+        if not p: bad.append(x); continue
+        if q[2]: continue
+        gl, asst, tm = int(q[3]), int(q[4]), sa if p["c"] == a else sb
+        if gl + asst > tm: bad.append(x + " (more points than team goals)"); continue
+        lines[p["name"]] = (gl, asst, b if p["c"] == a else a)
+    g["sa"], g["sb"] = (sa, sb) if g["a"] == a else (sb, sa)
+    g["status"] = "FINAL"
+    if m[5]: g["ot"] = m[5].upper()
+    return g, lines, bad
+
+
+# ---------------------------------------------------------------- Wikipedia
+def wiki(year):
+    url = ("https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2"
+           "&titles=%d_World_Junior_Ice_Hockey_Championships" % year)
+    rq = urllib.request.Request(url, headers={"User-Agent": "NucksTalk-WorldJuniors/1.0 (https://www.nuckstalk.com)"})
+    with urllib.request.urlopen(rq, timeout=40) as r:
+        return json.load(r)["query"]["pages"][0]["revisions"][0]["slots"]["main"]["content"]
+
+
+def plain(s):
+    s = re.sub(r"<!--.*?-->", "", s, flags=re.S); s = re.sub(r"<ref[^>]*/>|<ref.*?</ref>", "", s, flags=re.S)
+    s = re.sub(r"\[\[[^\[\]|]*\|([^\[\]]*)\]\]", r"\1", s); s = re.sub(r"\[\[([^\[\]]*)\]\]", r"\1", s)
+    s = re.sub(r"\{\{(?:small|nowrap|abbr)\|([^{}|]*)[^{}]*\}\}", r"\1", s, flags=re.I)
+    s = re.sub(r"<br\s*/?>", " / ", s, flags=re.I); s = re.sub(r"<[^>]+>|\{\{[^{}]*\}\}", "", s)
+    return re.sub("[\u2010-\u2015\u2212]", "-", html.unescape(s)).replace("'''", "").strip()
+
+
+TAG = re.compile(r"(?:PP|SH|EA|EN|ENG|PS|GWG|GWS|OT|SO|ES|EQ|PPG|SHG|unassisted)\d?", re.I)
+
+
+def goals(s):
+    """'Hage (McKenna, Parekh) (PP) - 60:44 / ...' -> [(scorer, [assists])]"""
+    out = []
+    for x in re.split(r"\s/\s|\s/|/\s", plain(s)):
+        x = re.sub(r"^\s*\d{1,3}:\d\d\s*-?\s*|\s*-?\s*\d{1,3}:\d\d\s*$", "", x).strip()
+        who = x.split("(")[0].strip(" -")
+        if not re.search(r"[^\W\d_]", who): continue
+        out.append((who, [t.strip() for p in re.findall(r"\(([^()]*)\)", x) for t in p.split(",") if t.strip() and not TAG.fullmatch(t.strip())]))
+    return out
+
+
+def boxes(text):
+    """Every filled-in game box on the page"""
+    out = []
+    for b in re.findall(r"\{\{\s*Ice hockey box\b(.*?)\n\}\}", text, flags=re.S | re.I):
+        f = {k.lower(): v.strip() for k, v in re.findall(r"\n\s*\|\s*(\w+)[ \t]*=(.*?)(?=\n\s*\||\Z)", b, flags=re.S)}
+        t = [re.search(r"\{\{[^{}|]*\|\s*([A-Z]{3})\b", f.get(k, "")) for k in ("team1", "team2")]
+        d = re.search(r"([A-Z][a-z]+) (\d{1,2}), (\d{4})", plain(f.get("date", "")))
+        c = re.search(r"(\d{1,2}):(\d\d)\s*([ap])", plain(f.get("time", "")), re.I)
+        if not all(t) or not d or not c: continue
+        when = datetime.datetime.strptime(" ".join(d.groups()), "%B %d %Y").replace(
+            hour=int(c[1]) % 12 + (12 if c[3].lower() == "p" else 0), minute=int(c[2]), tzinfo=LOCAL)
+        sc = plain(f.get("score", "")); s = re.match(r"(\d{1,2})\s*-\s*(\d{1,2})", sc)
+        x = {"when": when, "a": t[0][1], "b": t[1][1], "sa": None, "sb": None, "ot": "", "bold": "", "goals": [[], []], "full": False}
+        if s:
+            x["sa"], x["sb"] = int(s[1]), int(s[2])
+            x["ot"] = "SO" if re.search(r"GWS|\bSO\b|shootout", sc, re.I) else "OT" if re.search(r"\bOT\b|overtime", sc, re.I) else ""
+            x["bold"] = "".join(x[k] for k, n in (("a", "team1"), ("b", "team2")) if "'''" in f[n])
+            x["goals"] = [goals(f.get("goals1", "")), goals(f.get("goals2", ""))]
+            n = (len(x["goals"][0]), len(x["goals"][1])); e = (x["sa"], x["sb"])
+            x["full"] = n == e
+            if x["ot"] == "SO" and not x["full"]:             # the shootout winner isn't a scored goal
+                x["full"] = n == ((e[0] - 1, e[1]) if e[0] > e[1] else (e[0], e[1] - 1))
+        out.append(x)
+    return out
+
+
+def same(token, name):
+    """Is 'Cootes' or 'B. Cootes' this player?"""
+    first, last, t = norm(name.split()[0]), norm(name.split()[-1]), norm(token)
+    return t.endswith(last) and first.startswith(t[:-len(last)])
+
+
+def points(x, name, side):
+    gs = x["goals"][side]
+    return [sum(same(who, name) for who, _ in gs), sum(any(same(t, name) for t in a) for _, a in gs)]
+
+
+def from_wiki(w, notes):
+    for x in boxes(wiki(2027)):
+        if x["a"] not in CODES or x["b"] not in CODES: continue
+        day = x["when"].strftime("%Y-%m-%d")
+        g = next((g for g in w["games"] if {g["a"], g["b"]} == {x["a"], x["b"]} and abs((utc(g["utc"]) - x["when"]).total_seconds()) < 20 * 3600), None)
+        if g is None:
+            if day < "2027-01-01": notes.append("unknown game on the page: " + x["a"] + "-" + x["b"] + " " + day); continue
+            s = min(SLOTS, key=lambda s: abs((utc(s) - x["when"]).total_seconds())); rnd, city = SLOTS[s]
+            if abs((utc(s) - x["when"]).total_seconds()) > 5400: notes.append("odd playoff time: " + x["a"] + "-" + x["b"]); continue
+            # one game per time slot: if the page corrected a matchup, the old one goes
+            w["games"] = [g for g in w["games"] if g.get("group") or g["utc"] != s]
+            g = {"date": utc(s).astimezone(PT).strftime("%Y-%m-%d"), "time": clock(utc(s))[1], "utc": s, "a": x["a"], "b": x["b"], "group": "",
+                 "round": rnd, "city": city, "sa": None, "sb": None, "status": ""}
+            w["games"].append(g)
+        age = (NOW - utc(g["utc"])).total_seconds() / 3600
+        if x["sa"] is None or age < 0: continue
+        sa, sb = (x["sa"], x["sb"]) if g["a"] == x["a"] else (x["sb"], x["sa"])
+        lead = g["a"] if sa > sb else g["b"]
+        done = sa != sb and ((age >= 1.9 and x["bold"] == lead) or age >= 4)     # the winner is put in bold once a game ends
+        if is_final(g) and not done: continue
+        g["sa"], g["sb"] = sa, sb
+        if not done: continue
+        g["status"] = "FINAL"; g.pop("ot", None)
+        if x["ot"]: g["ot"] = x["ot"]
+        # points count once every goal on the scoreboard has a scorer listed (after half a day, take what is there)
+        if x["full"] or (age >= 12 and any(x["goals"])):
+            if not x["full"]: notes.append("scorers don't match the score: " + g["a"] + "-" + g["b"] + " " + g["date"])
+            g["pts"] = {p["name"]: points(x, p["name"], 0 if x["a"] == p["c"] else 1) for p in w["players"] if p["c"] in (x["a"], x["b"])}
+
+
+def from_file(w, notes):
+    """Typed-in lines win over Wikipedia"""
+    if not os.path.exists("wjc_results.txt"): return
+    for raw in open("wjc_results.txt", encoding="utf-8-sig"):
+        raw = raw.strip()
+        if not raw or raw.startswith("#"): continue
+        t = {"games": [json.loads(json.dumps(g)) for g in w["games"] if g.get("group")], "players": w["players"]}
+        try: r = read_line(t, raw)
+        except Exception as e: notes.append("SKIPPED [" + raw[:45] + "]: " + str(e)[:80]); continue
+        if not r: continue
+        g, lines, bad = r; notes += ["SKIPPED PLAYER [" + x + "] on " + raw[:22] for x in bad]
+        old = next((x for x in w["games"] if x["utc"] == g["utc"]), {})
+        typed = {p["name"] for p in w["players"] for x in raw.split("|")[2:] if "?" not in x and x.strip() not in bad and norm(p["name"].split()[-1]) in norm(x)}
+        g["pts"] = {k: v for k, v in (old.get("pts") or {}).items() if k not in typed}
+        for n in typed: g["pts"][n] = list(lines[n][:2]) if n in lines else None      # None = did not play
+        w["games"] = [x for x in w["games"] if x["utc"] != g["utc"]] + [g]
+
+
+def totals(w):
+    for p in w["players"]:
+        mine = [(g["pts"][p["name"]], g["b"] if g["a"] == p["c"] else g["a"]) for g in w["games"] if is_final(g) and (g.get("pts") or {}).get(p["name"])]
+        p["gp"], p["g"], p["a"] = (len(mine), sum(x[0][0] for x in mine), sum(x[0][1] for x in mine)) if mine else (None, None, None)
+        p["lastGame"] = ""
+        if mine:
+            (g, a), opp = mine[-1]
+            p["lastGame"] = (" ".join(x for x in ("%dG" % g if g else "", "%dA" % a if a else "") if x) or "No points") + " vs " + opp
 
 
 def self_test(w):
-    """Before the first game: prove the pages can be read from GitHub, using last year's finished tournament."""
-    last = read_scores(page("/league/wjc-20/scores/" + LAST))
-    c = next((v for n, v in read_team(page(path("CAN", LAST)), LAST).items() if norm(n) == "braedencootes"), None)
-    found = []
-    for code in sorted({p["c"] for p in w["players"]}):
-        names = [norm(n) for n in read_team(page(path(code)), SEASON)]
-        found += [p["name"] for p in w["players"] if p["c"] == code and norm(p["name"]) in names]
-    ok = len(last) == 29 and c == (7, 2, 0) and len(found) == len(w["players"])
-    return "%s: last year %d of 29 games, Cootes %s (should be 7 GP 2 G 0 A), %d of %d players found" % (
-        "READY" if ok else "PROBLEM", len(last), "%d GP %d G %d A" % c if c else "not found", len(found), len(w["players"]))
+    """Before the first game: read last year's finished tournament and find this year's schedule"""
+    last = boxes(wiki(2026)); full = sum(x["full"] for x in last); c = [0, 0]
+    for x in last:
+        if "CAN" in (x["a"], x["b"]): c = [i + j for i, j in zip(c, points(x, "Braeden Cootes", 0 if x["a"] == "CAN" else 1))]
+    now = [x for x in boxes(wiki(2027)) if any({g["a"], g["b"]} == {x["a"], x["b"]} and utc(g["utc"]) == x["when"] for g in w["games"])]
+    ok = len(last) == 29 and full >= 26 and c == [2, 0] and len(now) == 20
+    return "%s: last year %d of 29 games, %d with every scorer, Cootes %dG %dA (should be 2G 0A); this year %d of 20 games found" % (
+        "READY" if ok else "PROBLEM", len(last), full, c[0], c[1], len(now))
 
 
 def main():
-    w = json.load(open("wjc.json", encoding="utf-8")); before = json.dumps(w, ensure_ascii=False)
-    first, auto = min(utc(g["utc"]) for g in w["games"]), w.get("_auto") or {}
-    if NOW > utc(w["end"]) + datetime.timedelta(days=2): print("tournament is over"); return
+    w = json.load(open("wjc.json", encoding="utf-8")); old = w.pop("_auto", None) or {}; before = json.dumps(w, ensure_ascii=False)
+    if NOW > utc(w["end"]) + datetime.timedelta(days=5): print("tournament is over"); return
     notes = []
-
-    def step(name, fn):
-        try: fn()
-        except Exception as e: notes.append(name + " failed: " + str(e)[:120]); print(notes[-1])
-
-    if NOW < first:
-        if auto.get("msg", "").startswith("READY"): print("ready, waiting for the first game"); return
+    if NOW < min(utc(g["utc"]) for g in w["games"]):
+        if old.get("msg", "").startswith("READY"): print("ready, waiting for the first game"); return
         try: msg = self_test(w)
         except Exception as e: msg = "PROBLEM: " + str(e)[:200]
     else:
-        step("scores", lambda: do_scores(w, read_scores(page("/league/wjc-20/scores/" + SEASON))))
-        if NOW > utc("2027-01-01T02:00:00Z") and not w.get("finals"): step("playoff games", lambda: find_playoffs(w, page("/league/wjc-20")))
-        step("standings", lambda: do_standings(w))
-        for code in sorted({p["c"] for p in w["players"]}):
-            if any(code in (g["a"], g["b"]) and 0 <= (NOW - utc(g["utc"])).total_seconds() <= 40 * 3600 for g in w["games"]):
-                step(code + " stats", lambda: do_players(w, code, read_team(page(path(code)), SEASON)))
-        step("final results", lambda: do_finals(w))
+        good = json.dumps(w)
+        try: from_wiki(w, notes)
+        except Exception as e: w = json.loads(good); notes = ["Wikipedia not read: " + str(e)[:120]]
+        from_file(w, notes)
+        w["games"].sort(key=lambda g: g["utc"]); totals(w); w["standings"] = w["finals"] = None; do_standings(w); do_finals(w)
         msg = "; ".join(notes) or "OK: %d games final" % sum(is_final(g) for g in w["games"])
     print(msg)
-    if auto.get("msg") != msg or json.dumps(w, ensure_ascii=False) != before:
+    if json.dumps(w, ensure_ascii=False) != before or old.get("msg") != msg:
         w["_auto"] = {"msg": msg, "at": iso(NOW)}
-        json.dump(w, open("wjc.json", "w", encoding="utf-8"), indent=1, ensure_ascii=False)
-        print("wjc.json updated")
+        json.dump(w, open("wjc.json", "w", encoding="utf-8"), indent=1, ensure_ascii=False); print("wjc.json updated")
 
 
 if __name__ == "__main__":

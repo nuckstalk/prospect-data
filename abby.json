@@ -9365,6 +9365,14 @@
    "opp": "Manitoba Moose",
    "home": false,
    "live": false
+  },
+  {
+   "iso": "2026-12-31T14:00:00-07:00",
+   "date": "Thu Dec 31",
+   "time": "2:00 PM PT",
+   "opp": "Manitoba Moose",
+   "home": false,
+   "live": false
   }
  ],
  "upcoming": [
@@ -9411,5 +9419,5 @@
    "home": true
   }
  ],
- "updated": "2026-12-23T00:00:31Z"
+ "updated": "2026-12-24T21:00:41Z"
 }

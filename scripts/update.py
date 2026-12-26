@@ -782,6 +782,10 @@ def parse_rec(r):
 PT = ZoneInfo("America/Vancouver")
 game_date = (NOW.astimezone(PT) - datetime.timedelta(hours=8)).strftime("%Y-%m-%d")  # before 8am PT counts as last night
 watch = data.get("watch", [])
+# World Juniors lines are set aside here and put back at the end, so a club game never gets added on top of one
+_wj_old = [(d["date"], it) for d in watch for it in d["items"] if it.get("lg") == "WJC"]
+for d in watch: d["items"] = [it for it in d["items"] if it.get("lg") != "WJC"]
+watch = [d for d in watch if d["items"]]
 day = next((d for d in watch if d["date"] == game_date), None)
 new_items = []
 
@@ -1055,6 +1059,26 @@ for d in watch:
         if x and (it.get("res") != x["res"] or it.get("ga") != x["ga"]):
             it["res"], it["ga"] = x["res"], x["ga"]; it.pop("rec0", None); it.pop("gaa0", None); it.pop("toi0", None)
             print("MHL game list applied:", it["name"], d["date"], x["res"], x["ga"], "GA")
+# World Juniors games: straight from wjc.json (final games where the player's goals and assists are known; a player who sat out is not listed)
+try:
+    _wj_new = []
+    _wjd = json.load(open("wjc.json", encoding="utf-8"))
+    for p in _wjd["players"]:
+        gp = g_ = a_ = 0
+        for g in sorted(_wjd["games"], key=lambda x: x["utc"]):
+            pt = (g.get("pts") or {}).get(p["name"])
+            if str(g.get("status", "")).upper() != "FINAL" or not pt: continue
+            gp += 1; g_ += pt[0]; a_ += pt[1]
+            _wj_new.append((g["date"], {"k": "S", "name": p["name"], "lg": "WJC", "dgp": 1, "dg": pt[0], "da": pt[1], "dtp": pt[0] + pt[1],
+                                        "sgp": gp, "sg": g_, "sa": a_, "stp": g_ + a_}))
+except Exception as e:
+    _wj_new = _wj_old; print("watch: World Juniors step skipped, keeping the last lines:", str(e)[:120])
+for _d, it in _wj_new:
+    d = next((x for x in watch if x["date"] == _d), None)
+    if d is None:
+        d = {"date": _d, "items": []}; watch.append(d)
+    d["items"].append(it)
+if _wj_new: print("watch: World Juniors lines:", len(_wj_new))
 watch.sort(key=lambda d: d["date"], reverse=True)
 data["watch"] = watch[:7]
 # ---------------------------------------------------------------------------------------------

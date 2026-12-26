@@ -90,7 +90,112 @@
    ]
   }
  ],
- "standings": null,
+ "standings": {
+  "Group A": {
+   "USA": {
+    "gp": 0,
+    "w": 0,
+    "otw": 0,
+    "otl": 0,
+    "l": 0,
+    "gf": 0,
+    "ga": 0,
+    "pts": 0
+   },
+   "SVK": {
+    "gp": 0,
+    "w": 0,
+    "otw": 0,
+    "otl": 0,
+    "l": 0,
+    "gf": 0,
+    "ga": 0,
+    "pts": 0
+   },
+   "SWE": {
+    "gp": 0,
+    "w": 0,
+    "otw": 0,
+    "otl": 0,
+    "l": 0,
+    "gf": 0,
+    "ga": 0,
+    "pts": 0
+   },
+   "FIN": {
+    "gp": 0,
+    "w": 0,
+    "otw": 0,
+    "otl": 0,
+    "l": 0,
+    "gf": 0,
+    "ga": 0,
+    "pts": 0
+   },
+   "GER": {
+    "gp": 0,
+    "w": 0,
+    "otw": 0,
+    "otl": 0,
+    "l": 0,
+    "gf": 0,
+    "ga": 0,
+    "pts": 0
+   }
+  },
+  "Group B": {
+   "CAN": {
+    "gp": 0,
+    "w": 0,
+    "otw": 0,
+    "otl": 0,
+    "l": 0,
+    "gf": 0,
+    "ga": 0,
+    "pts": 0
+   },
+   "CZE": {
+    "gp": 1,
+    "w": 1,
+    "otw": 0,
+    "otl": 0,
+    "l": 0,
+    "gf": 8,
+    "ga": 3,
+    "pts": 3
+   },
+   "NOR": {
+    "gp": 1,
+    "w": 0,
+    "otw": 0,
+    "otl": 0,
+    "l": 1,
+    "gf": 3,
+    "ga": 8,
+    "pts": 0
+   },
+   "SUI": {
+    "gp": 0,
+    "w": 0,
+    "otw": 0,
+    "otl": 0,
+    "l": 0,
+    "gf": 0,
+    "ga": 0,
+    "pts": 0
+   },
+   "LAT": {
+    "gp": 0,
+    "w": 0,
+    "otw": 0,
+    "otl": 0,
+    "l": 0,
+    "gf": 0,
+    "ga": 0,
+    "pts": 0
+   }
+  }
+ },
  "games": [
   {
    "date": "2026-12-26",
@@ -100,9 +205,9 @@
    "b": "NOR",
    "group": "B",
    "city": "Edmonton",
-   "sa": null,
-   "sb": null,
-   "status": ""
+   "sa": 8,
+   "sb": 3,
+   "status": "FINAL"
   },
   {
    "date": "2026-12-26",
@@ -335,7 +440,7 @@
  ],
  "finals": null,
  "_auto": {
-  "msg": "OK: 0 games final",
-  "at": "2026-12-26T18:00:38Z"
+  "msg": "OK: 1 games final",
+  "at": "2026-12-26T21:09:01Z"
  }
 }

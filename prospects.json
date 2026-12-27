@@ -427,6 +427,32 @@
     },
     {
      "k": "S",
+     "name": "Ty Mueller",
+     "lg": "NHL",
+     "dgp": 1,
+     "dg": 0,
+     "da": 0,
+     "dtp": 0,
+     "sgp": 16,
+     "sg": 0,
+     "sa": 5,
+     "stp": 5
+    },
+    {
+     "k": "S",
+     "name": "Kirill Kudryavtsev",
+     "lg": "NHL",
+     "dgp": 1,
+     "dg": 0,
+     "da": 0,
+     "dtp": 0,
+     "sgp": 11,
+     "sg": 0,
+     "sa": 1,
+     "stp": 1
+    },
+    {
+     "k": "S",
      "name": "Caleb Malhotra",
      "lg": "WJC",
      "dgp": 1,

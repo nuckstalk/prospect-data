@@ -244,13 +244,13 @@
    "sb": 3,
    "status": "FINAL",
    "pts": {
-    "Braeden Cootes": [
-     3,
-     0
-    ],
     "Caleb Malhotra": [
      1,
      1
+    ],
+    "Braeden Cootes": [
+     3,
+     0
     ]
    }
   },
@@ -474,6 +474,6 @@
  "finals": null,
  "_auto": {
   "msg": "OK: 6 games final",
-  "at": "2026-12-27T23:30:32Z"
+  "at": "2026-12-27T23:45:28Z"
  }
 }

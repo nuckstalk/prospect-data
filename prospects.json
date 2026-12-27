@@ -357,12 +357,12 @@
   "Aku Koskenvuo": {
    "team": "Kalamazoo Wings",
    "lg": "ECHL",
-   "gp": 12,
-   "gaa": 2.56,
+   "gp": 13,
+   "gaa": 2.49,
    "svp": ".929",
    "so": 1,
    "rec": "7-3-2",
-   "toi": 726.17
+   "toi": 746.17
   },
   "Alexei Medvedev": {
    "team": "Peterborough Petes",
@@ -411,6 +411,21 @@
   {
    "date": "2026-12-26",
    "items": [
+    {
+     "k": "G",
+     "name": "Aku Koskenvuo",
+     "lg": "ECHL",
+     "dgp": 1,
+     "res": "",
+     "gaa": 2.49,
+     "svp": ".929",
+     "sgp": 13,
+     "rec0": "7-3-2",
+     "ga": 0,
+     "min": 20.0,
+     "bgaa": 2.56,
+     "btoi": 726.17
+    },
     {
      "k": "S",
      "name": "Caleb Malhotra",

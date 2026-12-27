@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-27T03:15:31Z",
+ "updated": "2026-12-27T05:45:29Z",
  "results": [
+  {
+   "opp": "Calgary Flames",
+   "abbr": "CGY",
+   "home": false,
+   "date": "Dec 26",
+   "us": 1,
+   "them": 2,
+   "res": "L"
+  },
   {
    "opp": "Utah Mammoth",
    "abbr": "UTA",
@@ -17,15 +26,6 @@
    "date": "Dec 19",
    "us": 1,
    "them": 2,
-   "res": "L"
-  },
-  {
-   "opp": "Anaheim Ducks",
-   "abbr": "ANA",
-   "home": false,
-   "date": "Dec 16",
-   "us": 2,
-   "them": 4,
    "res": "L"
   }
  ],

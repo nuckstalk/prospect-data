@@ -358,11 +358,11 @@
    "team": "Kalamazoo Wings",
    "lg": "ECHL",
    "gp": 13,
-   "gaa": 2.45,
-   "svp": ".930",
+   "gaa": 2.44,
+   "svp": ".931",
    "so": 1,
-   "rec": "7-3-2",
-   "toi": 784.57
+   "rec": "8-3-2",
+   "toi": 786.17
   },
   "Alexei Medvedev": {
    "team": "Peterborough Petes",
@@ -416,13 +416,12 @@
      "name": "Aku Koskenvuo",
      "lg": "ECHL",
      "dgp": 1,
-     "res": "",
-     "gaa": 2.45,
-     "svp": ".930",
+     "res": "W",
+     "gaa": 2.44,
+     "svp": ".931",
      "sgp": 13,
-     "rec0": "7-3-2",
      "ga": 1,
-     "min": 58.4,
+     "min": 60.0,
      "bgaa": 2.56,
      "btoi": 726.17
     },

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T04:45:56Z",
+ "updated": "2026-12-27T03:15:31Z",
  "results": [
   {
    "opp": "Utah Mammoth",
@@ -31,14 +31,6 @@
  ],
  "upcoming": [
   {
-   "opp": "Calgary Flames",
-   "abbr": "CGY",
-   "home": false,
-   "date": "Sat Dec 26",
-   "time": "8:00 PM PT",
-   "utc": "2026-12-27T03:00:00Z"
-  },
-  {
    "opp": "Los Angeles Kings",
    "abbr": "LAK",
    "home": true,
@@ -61,6 +53,14 @@
    "date": "Sat Jan 2",
    "time": "8:00 PM PT",
    "utc": "2027-01-03T03:00:00Z"
+  },
+  {
+   "opp": "Seattle Kraken",
+   "abbr": "SEA",
+   "home": false,
+   "date": "Sun Jan 3",
+   "time": "6:00 PM PT",
+   "utc": "2027-01-04T01:00:00Z"
   }
  ]
 }

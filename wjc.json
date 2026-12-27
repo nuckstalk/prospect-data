@@ -145,14 +145,14 @@
   },
   "Group B": {
    "CAN": {
-    "gp": 0,
-    "w": 0,
+    "gp": 1,
+    "w": 1,
     "otw": 0,
     "otl": 0,
     "l": 0,
-    "gf": 0,
-    "ga": 0,
-    "pts": 0
+    "gf": 7,
+    "ga": 3,
+    "pts": 3
    },
    "CZE": {
     "gp": 1,
@@ -175,13 +175,13 @@
     "pts": 0
    },
    "SUI": {
-    "gp": 0,
+    "gp": 1,
     "w": 0,
     "otw": 0,
     "otl": 0,
-    "l": 0,
-    "gf": 0,
-    "ga": 0,
+    "l": 1,
+    "gf": 3,
+    "ga": 7,
     "pts": 0
    },
    "LAT": {
@@ -209,13 +209,13 @@
    "sb": 3,
    "status": "FINAL",
    "pts": {
-    "Adam Novotný": [
-     1,
-     0
-    ],
     "Niklas Aaram-Olsen": [
      0,
      1
+    ],
+    "Adam Novotný": [
+     1,
+     0
     ]
    }
   },
@@ -239,9 +239,9 @@
    "b": "SUI",
    "group": "B",
    "city": "Edmonton",
-   "sa": null,
-   "sb": null,
-   "status": ""
+   "sa": 7,
+   "sb": 3,
+   "status": "FINAL"
   },
   {
    "date": "2026-12-26",
@@ -450,7 +450,7 @@
  ],
  "finals": null,
  "_auto": {
-  "msg": "OK: 2 games final",
-  "at": "2026-12-27T00:45:42Z"
+  "msg": "OK: 3 games final",
+  "at": "2026-12-27T02:00:50Z"
  }
 }

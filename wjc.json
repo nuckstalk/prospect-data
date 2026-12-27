@@ -209,13 +209,13 @@
    "sb": 3,
    "status": "FINAL",
    "pts": {
-    "Niklas Aaram-Olsen": [
-     0,
-     1
-    ],
     "Adam Novotný": [
      1,
      0
+    ],
+    "Niklas Aaram-Olsen": [
+     0,
+     1
     ]
    }
   },
@@ -461,6 +461,6 @@
  "finals": null,
  "_auto": {
   "msg": "OK: 3 games final",
-  "at": "2026-12-27T03:15:50Z"
+  "at": "2026-12-27T03:30:30Z"
  }
 }

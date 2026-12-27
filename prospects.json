@@ -476,6 +476,19 @@
      "sg": 0,
      "sa": 1,
      "stp": 1
+    },
+    {
+     "k": "S",
+     "name": "Brooks Rogowski",
+     "lg": "WJC",
+     "dgp": 1,
+     "dg": 0,
+     "da": 0,
+     "dtp": 0,
+     "sgp": 1,
+     "sg": 0,
+     "sa": 0,
+     "stp": 0
     }
    ]
   },

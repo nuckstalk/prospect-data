@@ -50,10 +50,10 @@
    "c": "USA",
    "club": "Oshawa (OHL)",
    "status": "CONFIRMED",
-   "gp": null,
-   "g": null,
-   "a": null,
-   "lastGame": ""
+   "gp": 1,
+   "g": 0,
+   "a": 0,
+   "lastGame": "No points vs GER"
   },
   {
    "name": "Lucian Bernat",
@@ -209,13 +209,13 @@
    "sb": 3,
    "status": "FINAL",
    "pts": {
-    "Adam Novotný": [
-     1,
-     0
-    ],
     "Niklas Aaram-Olsen": [
      0,
      1
+    ],
+    "Adam Novotný": [
+     1,
+     0
     ]
    }
   },
@@ -229,7 +229,8 @@
    "city": "Red Deer",
    "sa": 2,
    "sb": 5,
-   "status": "FINAL"
+   "status": "FINAL",
+   "pts": {}
   },
   {
    "date": "2026-12-26",
@@ -263,7 +264,13 @@
    "city": "Red Deer",
    "sa": 6,
    "sb": 3,
-   "status": "FINAL"
+   "status": "FINAL",
+   "pts": {
+    "Brooks Rogowski": [
+     0,
+     0
+    ]
+   }
   },
   {
    "date": "2026-12-27",
@@ -461,6 +468,6 @@
  "finals": null,
  "_auto": {
   "msg": "OK: 4 games final",
-  "at": "2026-12-27T04:30:41Z"
+  "at": "2026-12-27T04:45:28Z"
  }
 }

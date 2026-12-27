@@ -409,6 +409,24 @@
  },
  "watch": [
   {
+   "date": "2026-12-27",
+   "items": [
+    {
+     "k": "S",
+     "name": "Adam Novotný",
+     "lg": "WJC",
+     "dgp": 1,
+     "dg": 0,
+     "da": 1,
+     "dtp": 1,
+     "sgp": 2,
+     "sg": 1,
+     "sa": 1,
+     "stp": 2
+    }
+   ]
+  },
+  {
    "date": "2026-12-26",
    "items": [
     {
@@ -688,68 +706,6 @@
      "stp": 1
     }
    ]
-  },
-  {
-   "date": "2026-12-18",
-   "items": [
-    {
-     "k": "S",
-     "name": "Basile Sansonnens",
-     "lg": "NL",
-     "dgp": 1,
-     "dg": 0,
-     "da": 0,
-     "dtp": 0,
-     "sgp": 29,
-     "sg": 2,
-     "sa": 1,
-     "stp": 3
-    },
-    {
-     "k": "S",
-     "name": "Gabriel Chiarot",
-     "lg": "OHL",
-     "dgp": 1,
-     "dg": 0,
-     "da": 0,
-     "dtp": 0,
-     "sgp": 16,
-     "sg": 4,
-     "sa": 4,
-     "stp": 8
-    },
-    {
-     "k": "G",
-     "name": "Aku Koskenvuo",
-     "lg": "ECHL",
-     "dgp": 1,
-     "res": "W",
-     "gaa": 2.56,
-     "svp": ".929",
-     "sgp": 12,
-     "ga": 3,
-     "min": 59.8,
-     "bgaa": 2.52,
-     "btoi": 666.37
-    },
-    {
-     "k": "S",
-     "name": "Sawyer Mynio",
-     "lg": "AHL",
-     "dgp": 1,
-     "dg": 0,
-     "da": 0,
-     "dtp": 0,
-     "sgp": 28,
-     "sg": 1,
-     "sa": 16,
-     "stp": 17
-    }
-   ]
   }
- ],
- "status": {
-  "msg": "FETCH FAILED: urllib: HTTP Error 403: Forbidden; chrome: HTTP 403; safari: HTTP 403; edge: HTTP 403",
-  "at": "2026-12-27T21:19Z"
- }
+ ]
 }

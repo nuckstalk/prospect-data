@@ -30,10 +30,10 @@
    "c": "CZE",
    "club": "Peterborough (OHL)",
    "status": "CONFIRMED",
-   "gp": 1,
+   "gp": 2,
    "g": 1,
-   "a": 0,
-   "lastGame": "1G vs NOR"
+   "a": 1,
+   "lastGame": "1A vs LAT"
   },
   {
    "name": "Niklas Aaram-Olsen",
@@ -155,14 +155,14 @@
     "pts": 3
    },
    "CZE": {
-    "gp": 1,
-    "w": 1,
+    "gp": 2,
+    "w": 2,
     "otw": 0,
     "otl": 0,
     "l": 0,
-    "gf": 8,
-    "ga": 3,
-    "pts": 3
+    "gf": 12,
+    "ga": 4,
+    "pts": 6
    },
    "NOR": {
     "gp": 1,
@@ -185,13 +185,13 @@
     "pts": 0
    },
    "LAT": {
-    "gp": 0,
+    "gp": 1,
     "w": 0,
     "otw": 0,
     "otl": 0,
-    "l": 0,
-    "gf": 0,
-    "ga": 0,
+    "l": 1,
+    "gf": 1,
+    "ga": 4,
     "pts": 0
    }
   }
@@ -209,13 +209,13 @@
    "sb": 3,
    "status": "FINAL",
    "pts": {
-    "Adam Novotný": [
-     1,
-     0
-    ],
     "Niklas Aaram-Olsen": [
      0,
      1
+    ],
+    "Adam Novotný": [
+     1,
+     0
     ]
    }
   },
@@ -280,9 +280,15 @@
    "b": "CZE",
    "group": "B",
    "city": "Edmonton",
-   "sa": null,
-   "sb": null,
-   "status": ""
+   "sa": 1,
+   "sb": 4,
+   "status": "FINAL",
+   "pts": {
+    "Adam Novotný": [
+     0,
+     1
+    ]
+   }
   },
   {
    "date": "2026-12-27",
@@ -467,7 +473,7 @@
  ],
  "finals": null,
  "_auto": {
-  "msg": "OK: 4 games final",
-  "at": "2026-12-27T21:00:33Z"
+  "msg": "OK: 5 games final",
+  "at": "2026-12-27T21:30:31Z"
  }
 }

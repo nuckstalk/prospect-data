@@ -413,6 +413,32 @@
    "items": [
     {
      "k": "S",
+     "name": "Caleb Malhotra",
+     "lg": "WJC",
+     "dgp": 1,
+     "dg": 1,
+     "da": 1,
+     "dtp": 2,
+     "sgp": 1,
+     "sg": 1,
+     "sa": 1,
+     "stp": 2
+    },
+    {
+     "k": "S",
+     "name": "Braeden Cootes",
+     "lg": "WJC",
+     "dgp": 1,
+     "dg": 3,
+     "da": 0,
+     "dtp": 3,
+     "sgp": 1,
+     "sg": 3,
+     "sa": 0,
+     "stp": 3
+    },
+    {
+     "k": "S",
      "name": "Adam Novotný",
      "lg": "WJC",
      "dgp": 1,

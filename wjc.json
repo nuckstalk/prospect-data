@@ -113,24 +113,24 @@
     "pts": 0
    },
    "SWE": {
-    "gp": 0,
+    "gp": 1,
     "w": 0,
     "otw": 0,
     "otl": 0,
-    "l": 0,
-    "gf": 0,
-    "ga": 0,
+    "l": 1,
+    "gf": 2,
+    "ga": 5,
     "pts": 0
    },
    "FIN": {
-    "gp": 0,
-    "w": 0,
+    "gp": 1,
+    "w": 1,
     "otw": 0,
     "otl": 0,
     "l": 0,
-    "gf": 0,
-    "ga": 0,
-    "pts": 0
+    "gf": 5,
+    "ga": 2,
+    "pts": 3
    },
    "GER": {
     "gp": 0,
@@ -227,9 +227,9 @@
    "b": "FIN",
    "group": "A",
    "city": "Red Deer",
-   "sa": null,
-   "sb": null,
-   "status": ""
+   "sa": 2,
+   "sb": 5,
+   "status": "FINAL"
   },
   {
    "date": "2026-12-26",
@@ -450,7 +450,7 @@
  ],
  "finals": null,
  "_auto": {
-  "msg": "OK: 1 games final",
-  "at": "2026-12-26T23:45:29Z"
+  "msg": "OK: 2 games final",
+  "at": "2026-12-27T00:00:33Z"
  }
 }

@@ -9205,6 +9205,26 @@
    "dseq": 6
   },
   {
+   "abbr": "IA",
+   "name": "Iowa Wild",
+   "nick": "Wild",
+   "div": "Central",
+   "conf": "Western",
+   "gp": 31,
+   "w": 11,
+   "l": 13,
+   "otl": 7,
+   "pts": 29,
+   "gf": 82,
+   "ga": 98,
+   "diff": -16,
+   "l10": "3-3-2-2",
+   "strk": "2-0-2-2",
+   "lseq": 26,
+   "cseq": 14,
+   "dseq": 5
+  },
+  {
    "abbr": "HAM",
    "name": "Hamilton Hammers",
    "nick": "Hammers",
@@ -9225,41 +9245,21 @@
    "dseq": 8
   },
   {
-   "abbr": "IA",
-   "name": "Iowa Wild",
-   "nick": "Wild",
-   "div": "Central",
-   "conf": "Western",
-   "gp": 30,
-   "w": 11,
-   "l": 13,
-   "otl": 6,
-   "pts": 28,
-   "gf": 82,
-   "ga": 97,
-   "diff": -15,
-   "l10": "4-3-2-1",
-   "strk": "2-0-2-1",
-   "lseq": 26,
-   "cseq": 14,
-   "dseq": 5
-  },
-  {
    "abbr": "RFD",
    "name": "Rockford IceHogs",
    "nick": "IceHogs",
    "div": "Central",
    "conf": "Western",
-   "gp": 30,
-   "w": 12,
+   "gp": 31,
+   "w": 13,
    "l": 17,
    "otl": 1,
-   "pts": 25,
-   "gf": 82,
+   "pts": 27,
+   "gf": 83,
    "ga": 103,
-   "diff": -21,
-   "l10": "5-5-0",
-   "strk": "5-0-0-0",
+   "diff": -20,
+   "l10": "6-4-0",
+   "strk": "6-0-0-0",
    "lseq": 29,
    "cseq": 15,
    "dseq": 6
@@ -9446,5 +9446,5 @@
    "home": true
   }
  ],
- "updated": "2026-12-28T00:45:26Z"
+ "updated": "2026-12-28T01:00:28Z"
 }

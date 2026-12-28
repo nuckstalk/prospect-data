@@ -3,3 +3,4 @@ Dec 26 | CAN 7 SUI 3 | Cootes 3G 0A | Malhotra 1G 1A
 Dec 26 | USA 6 GER 3 | Rogowski 0G 0A
 Dec 27 | LAT 1 CZE 4 | Novotny 0G 1A
 Dec 27 | SVK 2 SWE 5 | Bernat 0G 0A
+Dec 27 | SUI 3 NOR 2 OT | Aaram-Olsen 0G 1A

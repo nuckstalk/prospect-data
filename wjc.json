@@ -40,10 +40,10 @@
    "c": "NOR",
    "club": "Boston Univ. (NCAA)",
    "status": "CONFIRMED",
-   "gp": 1,
+   "gp": 2,
    "g": 0,
-   "a": 1,
-   "lastGame": "1A vs CZE"
+   "a": 2,
+   "lastGame": "1A vs SUI"
   },
   {
    "name": "Brooks Rogowski",
@@ -209,13 +209,13 @@
    "sb": 3,
    "status": "FINAL",
    "pts": {
-    "Niklas Aaram-Olsen": [
-     0,
-     1
-    ],
     "Adam Novotný": [
      1,
      0
+    ],
+    "Niklas Aaram-Olsen": [
+     0,
+     1
     ]
    }
   },
@@ -244,13 +244,13 @@
    "sb": 3,
    "status": "FINAL",
    "pts": {
-    "Braeden Cootes": [
-     3,
-     0
-    ],
     "Caleb Malhotra": [
      1,
      1
+    ],
+    "Braeden Cootes": [
+     3,
+     0
     ]
    }
   },
@@ -319,7 +319,13 @@
    "sa": 3,
    "sb": 2,
    "status": "FINAL",
-   "ot": "OT"
+   "ot": "OT",
+   "pts": {
+    "Niklas Aaram-Olsen": [
+     0,
+     1
+    ]
+   }
   },
   {
    "date": "2026-12-27",
@@ -481,6 +487,6 @@
  "finals": null,
  "_auto": {
   "msg": "OK: 7 games final",
-  "at": "2026-12-28T02:00:30Z"
+  "at": "2026-12-28T02:30:29Z"
  }
 }

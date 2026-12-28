@@ -337,7 +337,8 @@
    "city": "Red Deer",
    "sa": 2,
    "sb": 5,
-   "status": "FINAL"
+   "status": "FINAL",
+   "pts": {}
   },
   {
    "date": "2026-12-28",
@@ -487,6 +488,6 @@
  "finals": null,
  "_auto": {
   "msg": "OK: 8 games final",
-  "at": "2026-12-28T13:45:32Z"
+  "at": "2026-12-28T14:00:37Z"
  }
 }

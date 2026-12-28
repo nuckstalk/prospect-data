@@ -8775,8 +8775,8 @@
    "l": 7,
    "otl": 4,
    "pts": 42,
-   "gf": 97,
-   "ga": 71,
+   "gf": 98,
+   "ga": 72,
    "diff": 26,
    "l10": "5-4-1",
    "strk": "1-0-0-0",
@@ -8880,9 +8880,29 @@
    "diff": 5,
    "l10": "7-3-0",
    "strk": "5-0-0-0",
-   "lseq": 14,
+   "lseq": 13,
    "cseq": 6,
    "dseq": 2
+  },
+  {
+   "abbr": "CV",
+   "name": "Coachella Valley Firebirds",
+   "nick": "Firebirds",
+   "div": "Pacific",
+   "conf": "Western",
+   "gp": 33,
+   "w": 16,
+   "l": 12,
+   "otl": 5,
+   "pts": 37,
+   "gf": 105,
+   "ga": 105,
+   "diff": 0,
+   "l10": "3-6-1",
+   "strk": "2-0-0-0",
+   "lseq": 17,
+   "cseq": 10,
+   "dseq": 7
   },
   {
    "abbr": "HER",
@@ -8930,19 +8950,19 @@
    "nick": "Reign",
    "div": "Pacific",
    "conf": "Western",
-   "gp": 31,
+   "gp": 32,
    "w": 17,
-   "l": 12,
+   "l": 13,
    "otl": 2,
    "pts": 36,
    "gf": 93,
    "ga": 97,
    "diff": -4,
    "l10": "5-4-1",
-   "strk": "1-0-0-0",
-   "lseq": 13,
-   "cseq": 8,
-   "dseq": 5
+   "strk": "0-1-0-0",
+   "lseq": 15,
+   "cseq": 9,
+   "dseq": 6
   },
   {
    "abbr": "TOR",
@@ -9005,26 +9025,6 @@
    "dseq": 4
   },
   {
-   "abbr": "CV",
-   "name": "Coachella Valley Firebirds",
-   "nick": "Firebirds",
-   "div": "Pacific",
-   "conf": "Western",
-   "gp": 32,
-   "w": 15,
-   "l": 12,
-   "otl": 5,
-   "pts": 35,
-   "gf": 105,
-   "ga": 105,
-   "diff": 0,
-   "l10": "3-6-1",
-   "strk": "1-0-0-0",
-   "lseq": 19,
-   "cseq": 10,
-   "dseq": 7
-  },
-  {
    "abbr": "SD",
    "name": "San Diego Gulls",
    "nick": "Gulls",
@@ -9035,14 +9035,14 @@
    "l": 11,
    "otl": 5,
    "pts": 35,
-   "gf": 99,
-   "ga": 92,
+   "gf": 100,
+   "ga": 93,
    "diff": 7,
    "l10": "5-4-1",
    "strk": "0-1-0-0",
-   "lseq": 15,
-   "cseq": 9,
-   "dseq": 6
+   "lseq": 14,
+   "cseq": 8,
+   "dseq": 5
   },
   {
    "abbr": "PRO",
@@ -9060,7 +9060,7 @@
    "diff": 10,
    "l10": "3-5-1-1",
    "strk": "0-3-0-1",
-   "lseq": 18,
+   "lseq": 19,
    "cseq": 9,
    "dseq": 5
   },
@@ -9120,7 +9120,7 @@
    "diff": -6,
    "l10": "7-3-0",
    "strk": "2-0-0-0",
-   "lseq": 17,
+   "lseq": 18,
    "cseq": 8,
    "dseq": 4
   },
@@ -9352,7 +9352,7 @@
   },
   "ga": {
    "v": 3.03,
-   "rank": 17
+   "rank": 18
   },
   "pt": {
    "v": 58.3,
@@ -9446,5 +9446,5 @@
    "home": true
   }
  ],
- "updated": "2026-12-28T01:15:24Z"
+ "updated": "2026-12-28T02:15:26Z"
 }

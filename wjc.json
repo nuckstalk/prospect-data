@@ -93,23 +93,23 @@
  "standings": {
   "Group A": {
    "USA": {
-    "gp": 1,
-    "w": 1,
+    "gp": 2,
+    "w": 2,
     "otw": 0,
     "otl": 0,
     "l": 0,
-    "gf": 6,
-    "ga": 3,
-    "pts": 3
+    "gf": 10,
+    "ga": 6,
+    "pts": 6
    },
    "SVK": {
-    "gp": 1,
+    "gp": 2,
     "w": 0,
     "otw": 0,
     "otl": 0,
-    "l": 1,
-    "gf": 2,
-    "ga": 5,
+    "l": 2,
+    "gf": 5,
+    "ga": 9,
     "pts": 0
    },
    "SWE": {
@@ -244,13 +244,13 @@
    "sb": 3,
    "status": "FINAL",
    "pts": {
-    "Caleb Malhotra": [
-     1,
-     1
-    ],
     "Braeden Cootes": [
      3,
      0
+    ],
+    "Caleb Malhotra": [
+     1,
+     1
     ]
    }
   },
@@ -348,9 +348,9 @@
    "b": "USA",
    "group": "A",
    "city": "Red Deer",
-   "sa": null,
-   "sb": null,
-   "status": ""
+   "sa": 3,
+   "sb": 4,
+   "status": "FINAL"
   },
   {
    "date": "2026-12-28",
@@ -487,7 +487,7 @@
  ],
  "finals": null,
  "_auto": {
-  "msg": "OK: 8 games final",
-  "at": "2026-12-28T22:45:31Z"
+  "msg": "OK: 9 games final",
+  "at": "2026-12-28T23:15:33Z"
  }
 }

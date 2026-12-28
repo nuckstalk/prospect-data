@@ -325,22 +325,22 @@
   "Dmitri Ivchenko": {
    "team": "Avangard Omsk",
    "lg": "KHL",
-   "gp": 23,
-   "gaa": 2.42,
-   "svp": ".912",
+   "gp": 24,
+   "gaa": 2.37,
+   "svp": ".914",
    "so": 1,
-   "rec": "11-6-4",
-   "toi": 1361.7,
+   "rec": "12-7-4",
+   "toi": 1420.37,
    "splits": [
     {
      "team": "Omskie Yastreby",
      "lg": "MHL",
-     "gp": 22,
-     "gaa": 2.47,
-     "svp": ".909",
+     "gp": 23,
+     "gaa": 2.41,
+     "svp": ".911",
      "so": 1,
-     "rec": "11-6-4",
-     "toi": 1309.9
+     "rec": "11-7-4",
+     "toi": 1368.57
     },
     {
      "team": "Avangard Omsk",
@@ -408,6 +408,26 @@
   }
  },
  "watch": [
+  {
+   "date": "2026-12-28",
+   "items": [
+    {
+     "k": "G",
+     "name": "Dmitri Ivchenko",
+     "lg": "MHL",
+     "dgp": 1,
+     "res": "W",
+     "gaa": 2.37,
+     "svp": ".914",
+     "sgp": 24,
+     "rec0": "11-6-4",
+     "ga": 1,
+     "min": 58.7,
+     "bgaa": 2.42,
+     "btoi": 1361.7
+    }
+   ]
+  },
   {
    "date": "2026-12-27",
    "items": [
@@ -674,81 +694,6 @@
      "stp": 17
     }
    ]
-  },
-  {
-   "date": "2026-12-19",
-   "items": [
-    {
-     "k": "S",
-     "name": "Basile Sansonnens",
-     "lg": "NL",
-     "dgp": 1,
-     "dg": 0,
-     "da": 0,
-     "dtp": 0,
-     "sgp": 30,
-     "sg": 2,
-     "sa": 1,
-     "stp": 3
-    },
-    {
-     "k": "S",
-     "name": "Gabriel Chiarot",
-     "lg": "OHL",
-     "dgp": 1,
-     "dg": 0,
-     "da": 0,
-     "dtp": 0,
-     "sgp": 17,
-     "sg": 4,
-     "sa": 4,
-     "stp": 8
-    },
-    {
-     "k": "G",
-     "name": "Alexei Medvedev",
-     "lg": "OHL",
-     "dgp": 1,
-     "res": "W",
-     "gaa": 2.89,
-     "svp": ".905",
-     "sgp": 20,
-     "bgaa": 2.9,
-     "btoi": 1139.5,
-     "min": 65.0,
-     "ga": 3
-    },
-    {
-     "k": "S",
-     "name": "Ty Mueller",
-     "lg": "NHL",
-     "dgp": 1,
-     "dg": 0,
-     "da": 0,
-     "dtp": 0,
-     "sgp": 14,
-     "sg": 0,
-     "sa": 5,
-     "stp": 5
-    },
-    {
-     "k": "S",
-     "name": "Kirill Kudryavtsev",
-     "lg": "NHL",
-     "dgp": 1,
-     "dg": 0,
-     "da": 0,
-     "dtp": 0,
-     "sgp": 9,
-     "sg": 0,
-     "sa": 1,
-     "stp": 1
-    }
-   ]
   }
- ],
- "status": {
-  "msg": "FETCH FAILED: urllib: HTTP Error 403: Forbidden; chrome: HTTP 403; safari: HTTP 403; edge: HTTP 403",
-  "at": "2026-12-28T15:45Z"
- }
+ ]
 }

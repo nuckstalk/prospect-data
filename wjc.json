@@ -60,10 +60,10 @@
    "c": "SVK",
    "club": "Owen Sound (OHL)",
    "status": "CONFIRMED",
-   "gp": null,
-   "g": null,
-   "a": null,
-   "lastGame": ""
+   "gp": 1,
+   "g": 0,
+   "a": 0,
+   "lastGame": "No points vs SWE"
   }
  ],
  "groups": [
@@ -300,7 +300,13 @@
    "city": "Red Deer",
    "sa": 2,
    "sb": 5,
-   "status": "FINAL"
+   "status": "FINAL",
+   "pts": {
+    "Lucian Bernat": [
+     0,
+     0
+    ]
+   }
   },
   {
    "date": "2026-12-27",
@@ -474,6 +480,6 @@
  "finals": null,
  "_auto": {
   "msg": "OK: 6 games final",
-  "at": "2026-12-28T00:15:38Z"
+  "at": "2026-12-28T00:30:49Z"
  }
 }

@@ -66,11 +66,11 @@
    "ep": 6,
    "team": "Medicine Hat Tigers",
    "lg": "WHL",
-   "gp": 30,
+   "gp": 31,
    "g": 10,
-   "a": 19,
-   "tp": 29,
-   "ppg": 0.9666666666666667,
+   "a": 21,
+   "tp": 31,
+   "ppg": 1.0,
    "pim": 24,
    "pm": 15
   },
@@ -413,6 +413,19 @@
    "items": [
     {
      "k": "S",
+     "name": "Yaroslav Bryzgalov",
+     "lg": "WHL",
+     "dgp": 1,
+     "dg": 0,
+     "da": 2,
+     "dtp": 2,
+     "sgp": 31,
+     "sg": 10,
+     "sa": 21,
+     "stp": 31
+    },
+    {
+     "k": "S",
      "name": "Adam Novotný",
      "lg": "WJC",
      "dgp": 1,
@@ -423,6 +436,19 @@
      "sg": 1,
      "sa": 1,
      "stp": 2
+    },
+    {
+     "k": "S",
+     "name": "Lucian Bernat",
+     "lg": "WJC",
+     "dgp": 1,
+     "dg": 0,
+     "da": 0,
+     "dtp": 0,
+     "sgp": 1,
+     "sg": 0,
+     "sa": 0,
+     "stp": 0
     }
    ]
   },

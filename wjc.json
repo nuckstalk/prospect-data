@@ -145,14 +145,14 @@
   },
   "Group B": {
    "CAN": {
-    "gp": 1,
-    "w": 1,
+    "gp": 2,
+    "w": 2,
     "otw": 0,
     "otl": 0,
     "l": 0,
-    "gf": 7,
-    "ga": 3,
-    "pts": 3
+    "gf": 15,
+    "ga": 4,
+    "pts": 6
    },
    "CZE": {
     "gp": 2,
@@ -185,13 +185,13 @@
     "pts": 2
    },
    "LAT": {
-    "gp": 1,
+    "gp": 2,
     "w": 0,
     "otw": 0,
     "otl": 0,
-    "l": 1,
-    "gf": 1,
-    "ga": 4,
+    "l": 2,
+    "gf": 2,
+    "ga": 12,
     "pts": 0
    }
   }
@@ -244,13 +244,13 @@
    "sb": 3,
    "status": "FINAL",
    "pts": {
-    "Caleb Malhotra": [
-     1,
-     1
-    ],
     "Braeden Cootes": [
      3,
      0
+    ],
+    "Caleb Malhotra": [
+     1,
+     1
     ]
    }
   },
@@ -352,11 +352,11 @@
    "sb": 4,
    "status": "FINAL",
    "pts": {
-    "Brooks Rogowski": [
+    "Lucian Bernat": [
      0,
      0
     ],
-    "Lucian Bernat": [
+    "Brooks Rogowski": [
      0,
      0
     ]
@@ -370,9 +370,9 @@
    "b": "LAT",
    "group": "B",
    "city": "Edmonton",
-   "sa": null,
-   "sb": null,
-   "status": ""
+   "sa": 8,
+   "sb": 1,
+   "status": "FINAL"
   },
   {
    "date": "2026-12-29",
@@ -497,7 +497,7 @@
  ],
  "finals": null,
  "_auto": {
-  "msg": "OK: 9 games final",
-  "at": "2026-12-29T01:45:28Z"
+  "msg": "OK: 10 games final",
+  "at": "2026-12-29T02:00:33Z"
  }
 }

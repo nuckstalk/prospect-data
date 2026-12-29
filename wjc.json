@@ -155,14 +155,14 @@
     "pts": 6
    },
    "CZE": {
-    "gp": 2,
-    "w": 2,
+    "gp": 3,
+    "w": 3,
     "otw": 0,
     "otl": 0,
     "l": 0,
-    "gf": 12,
-    "ga": 4,
-    "pts": 6
+    "gf": 16,
+    "ga": 5,
+    "pts": 9
    },
    "NOR": {
     "gp": 2,
@@ -175,13 +175,13 @@
     "pts": 1
    },
    "SUI": {
-    "gp": 2,
+    "gp": 3,
     "w": 0,
     "otw": 1,
     "otl": 0,
-    "l": 1,
-    "gf": 6,
-    "ga": 9,
+    "l": 2,
+    "gf": 7,
+    "ga": 13,
     "pts": 2
    },
    "LAT": {
@@ -209,13 +209,13 @@
    "sb": 3,
    "status": "FINAL",
    "pts": {
-    "Niklas Aaram-Olsen": [
-     0,
-     1
-    ],
     "Adam Novotný": [
      1,
      0
+    ],
+    "Niklas Aaram-Olsen": [
+     0,
+     1
     ]
    }
   },
@@ -244,13 +244,13 @@
    "sb": 3,
    "status": "FINAL",
    "pts": {
-    "Caleb Malhotra": [
-     1,
-     1
-    ],
     "Braeden Cootes": [
      3,
      0
+    ],
+    "Caleb Malhotra": [
+     1,
+     1
     ]
    }
   },
@@ -352,11 +352,11 @@
    "sb": 4,
    "status": "FINAL",
    "pts": {
-    "Brooks Rogowski": [
+    "Lucian Bernat": [
      0,
      0
     ],
-    "Lucian Bernat": [
+    "Brooks Rogowski": [
      0,
      0
     ]
@@ -374,13 +374,13 @@
    "sb": 1,
    "status": "FINAL",
    "pts": {
-    "Caleb Malhotra": [
-     0,
-     1
-    ],
     "Braeden Cootes": [
      0,
      0
+    ],
+    "Caleb Malhotra": [
+     0,
+     1
     ]
    }
   },
@@ -392,9 +392,9 @@
    "b": "CZE",
    "group": "B",
    "city": "Edmonton",
-   "sa": null,
-   "sb": null,
-   "status": ""
+   "sa": 1,
+   "sb": 4,
+   "status": "FINAL"
   },
   {
    "date": "2026-12-29",
@@ -507,7 +507,7 @@
  ],
  "finals": null,
  "_auto": {
-  "msg": "OK: 10 games final",
-  "at": "2026-12-29T20:15:45Z"
+  "msg": "OK: 11 games final",
+  "at": "2026-12-29T20:45:31Z"
  }
 }

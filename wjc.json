@@ -50,10 +50,10 @@
    "c": "USA",
    "club": "Oshawa (OHL)",
    "status": "CONFIRMED",
-   "gp": 2,
+   "gp": 3,
    "g": 0,
    "a": 0,
-   "lastGame": "No points vs SVK"
+   "lastGame": "No points vs FIN"
   },
   {
    "name": "Lucian Bernat",
@@ -93,14 +93,14 @@
  "standings": {
   "Group A": {
    "USA": {
-    "gp": 2,
+    "gp": 3,
     "w": 2,
-    "otw": 0,
+    "otw": 1,
     "otl": 0,
     "l": 0,
-    "gf": 10,
-    "ga": 6,
-    "pts": 6
+    "gf": 12,
+    "ga": 7,
+    "pts": 8
    },
    "SVK": {
     "gp": 2,
@@ -123,14 +123,14 @@
     "pts": 3
    },
    "FIN": {
-    "gp": 2,
+    "gp": 3,
     "w": 2,
     "otw": 0,
-    "otl": 0,
+    "otl": 1,
     "l": 0,
-    "gf": 10,
-    "ga": 4,
-    "pts": 6
+    "gf": 11,
+    "ga": 6,
+    "pts": 7
    },
    "GER": {
     "gp": 2,
@@ -209,13 +209,13 @@
    "sb": 3,
    "status": "FINAL",
    "pts": {
-    "Niklas Aaram-Olsen": [
-     0,
-     1
-    ],
     "Adam Novotný": [
      1,
      0
+    ],
+    "Niklas Aaram-Olsen": [
+     0,
+     1
     ]
    }
   },
@@ -352,11 +352,11 @@
    "sb": 4,
    "status": "FINAL",
    "pts": {
-    "Brooks Rogowski": [
+    "Lucian Bernat": [
      0,
      0
     ],
-    "Lucian Bernat": [
+    "Brooks Rogowski": [
      0,
      0
     ]
@@ -410,9 +410,16 @@
    "b": "USA",
    "group": "A",
    "city": "Red Deer",
-   "sa": null,
-   "sb": null,
-   "status": ""
+   "sa": 1,
+   "sb": 2,
+   "status": "FINAL",
+   "ot": "OT",
+   "pts": {
+    "Brooks Rogowski": [
+     0,
+     0
+    ]
+   }
   },
   {
    "date": "2026-12-29",
@@ -513,7 +520,7 @@
  ],
  "finals": null,
  "_auto": {
-  "msg": "OK: 11 games final",
-  "at": "2026-12-29T23:30:48Z"
+  "msg": "OK: 12 games final",
+  "at": "2026-12-29T23:45:47Z"
  }
 }

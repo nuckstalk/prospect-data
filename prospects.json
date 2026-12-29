@@ -427,6 +427,32 @@
     },
     {
      "k": "S",
+     "name": "Caleb Malhotra",
+     "lg": "WJC",
+     "dgp": 1,
+     "dg": 0,
+     "da": 1,
+     "dtp": 1,
+     "sgp": 2,
+     "sg": 1,
+     "sa": 2,
+     "stp": 3
+    },
+    {
+     "k": "S",
+     "name": "Braeden Cootes",
+     "lg": "WJC",
+     "dgp": 1,
+     "dg": 0,
+     "da": 0,
+     "dtp": 0,
+     "sgp": 2,
+     "sg": 3,
+     "sa": 0,
+     "stp": 3
+    },
+    {
+     "k": "S",
      "name": "Brooks Rogowski",
      "lg": "WJC",
      "dgp": 1,

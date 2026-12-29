@@ -10,20 +10,20 @@
    "c": "CAN",
    "club": "Boston Univ. (NCAA)",
    "status": "CONFIRMED",
-   "gp": 1,
+   "gp": 2,
    "g": 1,
-   "a": 1,
-   "lastGame": "1G 1A vs SUI"
+   "a": 2,
+   "lastGame": "1A vs LAT"
   },
   {
    "name": "Braeden Cootes",
    "c": "CAN",
    "club": "Abbotsford / Vancouver",
    "status": "CONFIRMED",
-   "gp": 1,
+   "gp": 2,
    "g": 3,
    "a": 0,
-   "lastGame": "3G vs SUI"
+   "lastGame": "No points vs LAT"
   },
   {
    "name": "Adam Novotný",
@@ -209,13 +209,13 @@
    "sb": 3,
    "status": "FINAL",
    "pts": {
-    "Niklas Aaram-Olsen": [
-     0,
-     1
-    ],
     "Adam Novotný": [
      1,
      0
+    ],
+    "Niklas Aaram-Olsen": [
+     0,
+     1
     ]
    }
   },
@@ -244,13 +244,13 @@
    "sb": 3,
    "status": "FINAL",
    "pts": {
-    "Braeden Cootes": [
-     3,
-     0
-    ],
     "Caleb Malhotra": [
      1,
      1
+    ],
+    "Braeden Cootes": [
+     3,
+     0
     ]
    }
   },
@@ -372,7 +372,17 @@
    "city": "Edmonton",
    "sa": 8,
    "sb": 1,
-   "status": "FINAL"
+   "status": "FINAL",
+   "pts": {
+    "Caleb Malhotra": [
+     0,
+     1
+    ],
+    "Braeden Cootes": [
+     0,
+     0
+    ]
+   }
   },
   {
    "date": "2026-12-29",
@@ -498,6 +508,6 @@
  "finals": null,
  "_auto": {
   "msg": "OK: 10 games final",
-  "at": "2026-12-29T02:30:48Z"
+  "at": "2026-12-29T02:45:38Z"
  }
 }

@@ -480,6 +480,11 @@ def run_next():
         except Exception as e: print("next games: call-up / World Juniors step skipped:", str(e)[:150])
         for _l in nx_all.values(): _l.sort(key=lambda x: x["iso"])
         print("next games: schedule for", len(nx_all), "players,", sum(len(v) for v in nx_all.values()), "games in 7 days")
+        # graduates have no "next game" as a prospect
+        try:
+            import grads
+            for n in grads.status(data): nx_res.pop(n, None); nx_all.pop(n, None)
+        except Exception as e: print("next games: graduates step skipped:", str(e)[:150])
         if nx_res:
             out = {"asof": NOW.strftime("%Y-%m-%dT%H:%M:%SZ"), "games": nx_res, "sched": nx_all}
             try:
@@ -1081,6 +1086,11 @@ for _d, it in _wj_new:
 if _wj_new: print("watch: World Juniors lines:", len(_wj_new))
 watch.sort(key=lambda d: d["date"], reverse=True)
 data["watch"] = watch[:7]
+# graduates (24 or 25 NHL games): freeze their stats in graduates.json, no Prospect Watch after that day (scripts/grads.py)
+try:
+    import grads
+    grads.freeze(data)
+except Exception as e: print("graduates step skipped:", str(e)[:200])
 # ---------------------------------------------------------------------------------------------
 
 data.pop("status", None)

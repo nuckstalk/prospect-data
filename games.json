@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-29T02:45:41Z",
+ "updated": "2026-12-29T05:15:24Z",
  "results": [
+  {
+   "opp": "Los Angeles Kings",
+   "abbr": "LAK",
+   "home": true,
+   "date": "Dec 28",
+   "us": 2,
+   "them": 3,
+   "res": "L"
+  },
   {
    "opp": "Calgary Flames",
    "abbr": "CGY",
@@ -18,15 +27,6 @@
    "us": 5,
    "them": 1,
    "res": "W"
-  },
-  {
-   "opp": "San Jose Sharks",
-   "abbr": "SJS",
-   "home": true,
-   "date": "Dec 19",
-   "us": 1,
-   "them": 2,
-   "res": "L"
   }
  ],
  "upcoming": [

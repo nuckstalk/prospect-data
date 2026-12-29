@@ -409,6 +409,24 @@
  },
  "watch": [
   {
+   "date": "2026-12-29",
+   "items": [
+    {
+     "k": "S",
+     "name": "Adam Novotný",
+     "lg": "WJC",
+     "dgp": 1,
+     "dg": 0,
+     "da": 0,
+     "dtp": 0,
+     "sgp": 3,
+     "sg": 1,
+     "sa": 1,
+     "stp": 2
+    }
+   ]
+  },
+  {
    "date": "2026-12-28",
    "items": [
     {
@@ -738,37 +756,6 @@
      "sg": 0,
      "sa": 1,
      "stp": 1
-    }
-   ]
-  },
-  {
-   "date": "2026-12-20",
-   "items": [
-    {
-     "k": "S",
-     "name": "Riley Patterson",
-     "lg": "AHL",
-     "dgp": 1,
-     "dg": 1,
-     "da": 1,
-     "dtp": 2,
-     "sgp": 27,
-     "sg": 7,
-     "sa": 8,
-     "stp": 15
-    },
-    {
-     "k": "S",
-     "name": "Sawyer Mynio",
-     "lg": "AHL",
-     "dgp": 1,
-     "dg": 0,
-     "da": 0,
-     "dtp": 0,
-     "sgp": 29,
-     "sg": 1,
-     "sa": 16,
-     "stp": 17
     }
    ]
   }

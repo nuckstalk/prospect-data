@@ -30,10 +30,10 @@
    "c": "CZE",
    "club": "Peterborough (OHL)",
    "status": "CONFIRMED",
-   "gp": 2,
+   "gp": 3,
    "g": 1,
    "a": 1,
-   "lastGame": "1A vs LAT"
+   "lastGame": "No points vs SUI"
   },
   {
    "name": "Niklas Aaram-Olsen",
@@ -244,13 +244,13 @@
    "sb": 3,
    "status": "FINAL",
    "pts": {
-    "Braeden Cootes": [
-     3,
-     0
-    ],
     "Caleb Malhotra": [
      1,
      1
+    ],
+    "Braeden Cootes": [
+     3,
+     0
     ]
    }
   },
@@ -352,11 +352,11 @@
    "sb": 4,
    "status": "FINAL",
    "pts": {
-    "Lucian Bernat": [
+    "Brooks Rogowski": [
      0,
      0
     ],
-    "Brooks Rogowski": [
+    "Lucian Bernat": [
      0,
      0
     ]
@@ -374,13 +374,13 @@
    "sb": 1,
    "status": "FINAL",
    "pts": {
-    "Braeden Cootes": [
-     0,
-     0
-    ],
     "Caleb Malhotra": [
      0,
      1
+    ],
+    "Braeden Cootes": [
+     0,
+     0
     ]
    }
   },
@@ -394,7 +394,13 @@
    "city": "Edmonton",
    "sa": 1,
    "sb": 4,
-   "status": "FINAL"
+   "status": "FINAL",
+   "pts": {
+    "Adam Novotný": [
+     0,
+     0
+    ]
+   }
   },
   {
    "date": "2026-12-29",
@@ -508,6 +514,6 @@
  "finals": null,
  "_auto": {
   "msg": "OK: 11 games final",
-  "at": "2026-12-29T20:45:31Z"
+  "at": "2026-12-29T21:01:00Z"
  }
 }

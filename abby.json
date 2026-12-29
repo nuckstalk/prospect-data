@@ -8745,6 +8745,26 @@
    "dseq": 2
   },
   {
+   "abbr": "MIL",
+   "name": "Milwaukee Admirals",
+   "nick": "Admirals",
+   "div": "Central",
+   "conf": "Western",
+   "gp": 31,
+   "w": 21,
+   "l": 8,
+   "otl": 2,
+   "pts": 44,
+   "gf": 92,
+   "ga": 71,
+   "diff": 21,
+   "l10": "8-1-0-1",
+   "strk": "4-0-0-1",
+   "lseq": 2,
+   "cseq": 2,
+   "dseq": 2
+  },
+  {
    "abbr": "TUC",
    "name": "Tucson Roadrunners",
    "nick": "Roadrunners",
@@ -8760,8 +8780,8 @@
    "diff": 27,
    "l10": "5-4-1",
    "strk": "2-0-0-0",
-   "lseq": 2,
-   "cseq": 2,
+   "lseq": 3,
+   "cseq": 3,
    "dseq": 1
   },
   {
@@ -8783,26 +8803,6 @@
    "lseq": 4,
    "cseq": 1,
    "dseq": 1
-  },
-  {
-   "abbr": "MIL",
-   "name": "Milwaukee Admirals",
-   "nick": "Admirals",
-   "div": "Central",
-   "conf": "Western",
-   "gp": 30,
-   "w": 20,
-   "l": 8,
-   "otl": 2,
-   "pts": 42,
-   "gf": 92,
-   "ga": 71,
-   "diff": 21,
-   "l10": "8-1-0-1",
-   "strk": "3-0-0-1",
-   "lseq": 3,
-   "cseq": 3,
-   "dseq": 2
   },
   {
    "abbr": "MB",
@@ -9250,16 +9250,16 @@
    "nick": "IceHogs",
    "div": "Central",
    "conf": "Western",
-   "gp": 31,
+   "gp": 32,
    "w": 13,
-   "l": 17,
+   "l": 18,
    "otl": 1,
    "pts": 27,
    "gf": 84,
    "ga": 110,
    "diff": -26,
    "l10": "6-4-0",
-   "strk": "6-0-0-0",
+   "strk": "0-1-0-0",
    "lseq": 29,
    "cseq": 15,
    "dseq": 6
@@ -9348,7 +9348,7 @@
  "team": {
   "gf": {
    "v": 3.0,
-   "rank": 16
+   "rank": 15
   },
   "ga": {
    "v": 3.03,
@@ -9446,5 +9446,5 @@
    "home": true
   }
  ],
- "updated": "2026-12-29T03:00:37Z"
+ "updated": "2026-12-29T03:30:30Z"
 }

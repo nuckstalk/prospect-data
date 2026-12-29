@@ -424,6 +424,32 @@
      "min": 58.7,
      "bgaa": 2.42,
      "btoi": 1361.7
+    },
+    {
+     "k": "S",
+     "name": "Brooks Rogowski",
+     "lg": "WJC",
+     "dgp": 1,
+     "dg": 0,
+     "da": 0,
+     "dtp": 0,
+     "sgp": 2,
+     "sg": 0,
+     "sa": 0,
+     "stp": 0
+    },
+    {
+     "k": "S",
+     "name": "Lucian Bernat",
+     "lg": "WJC",
+     "dgp": 1,
+     "dg": 0,
+     "da": 0,
+     "dtp": 0,
+     "sgp": 2,
+     "sg": 0,
+     "sa": 0,
+     "stp": 0
     }
    ]
   },

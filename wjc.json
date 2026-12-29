@@ -50,20 +50,20 @@
    "c": "USA",
    "club": "Oshawa (OHL)",
    "status": "CONFIRMED",
-   "gp": 1,
+   "gp": 2,
    "g": 0,
    "a": 0,
-   "lastGame": "No points vs GER"
+   "lastGame": "No points vs SVK"
   },
   {
    "name": "Lucian Bernat",
    "c": "SVK",
    "club": "Owen Sound (OHL)",
    "status": "CONFIRMED",
-   "gp": 1,
+   "gp": 2,
    "g": 0,
    "a": 0,
-   "lastGame": "No points vs SWE"
+   "lastGame": "No points vs USA"
   }
  ],
  "groups": [
@@ -244,13 +244,13 @@
    "sb": 3,
    "status": "FINAL",
    "pts": {
-    "Caleb Malhotra": [
-     1,
-     1
-    ],
     "Braeden Cootes": [
      3,
      0
+    ],
+    "Caleb Malhotra": [
+     1,
+     1
     ]
    }
   },
@@ -350,7 +350,17 @@
    "city": "Red Deer",
    "sa": 3,
    "sb": 4,
-   "status": "FINAL"
+   "status": "FINAL",
+   "pts": {
+    "Brooks Rogowski": [
+     0,
+     0
+    ],
+    "Lucian Bernat": [
+     0,
+     0
+    ]
+   }
   },
   {
    "date": "2026-12-28",
@@ -488,6 +498,6 @@
  "finals": null,
  "_auto": {
   "msg": "OK: 9 games final",
-  "at": "2026-12-29T00:00:37Z"
+  "at": "2026-12-29T00:30:35Z"
  }
 }

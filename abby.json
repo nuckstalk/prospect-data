@@ -9005,6 +9005,26 @@
    "dseq": 1
   },
   {
+   "abbr": "TUC",
+   "name": "Tucson Roadrunners",
+   "nick": "Roadrunners",
+   "div": "Pacific",
+   "conf": "Western",
+   "gp": 32,
+   "w": 21,
+   "l": 7,
+   "otl": 4,
+   "pts": 46,
+   "gf": 102,
+   "ga": 73,
+   "diff": 29,
+   "l10": "5-4-1",
+   "strk": "3-0-0-0",
+   "lseq": 2,
+   "cseq": 2,
+   "dseq": 1
+  },
+  {
    "abbr": "ROC",
    "name": "Rochester Americans",
    "nick": "Americans",
@@ -9060,29 +9080,9 @@
    "diff": 21,
    "l10": "8-1-0-1",
    "strk": "4-0-0-1",
-   "lseq": 2,
-   "cseq": 2,
-   "dseq": 2
-  },
-  {
-   "abbr": "TUC",
-   "name": "Tucson Roadrunners",
-   "nick": "Roadrunners",
-   "div": "Pacific",
-   "conf": "Western",
-   "gp": 31,
-   "w": 20,
-   "l": 7,
-   "otl": 4,
-   "pts": 44,
-   "gf": 102,
-   "ga": 73,
-   "diff": 29,
-   "l10": "5-4-1",
-   "strk": "2-0-0-0",
    "lseq": 3,
    "cseq": 3,
-   "dseq": 1
+   "dseq": 2
   },
   {
    "abbr": "MB",
@@ -9490,17 +9490,17 @@
    "nick": "Eagles",
    "div": "Pacific",
    "conf": "Western",
-   "gp": 31,
+   "gp": 32,
    "w": 12,
-   "l": 13,
+   "l": 14,
    "otl": 6,
    "pts": 30,
    "gf": 97,
    "ga": 104,
    "diff": -7,
    "l10": "3-5-2",
-   "strk": "0-1-0-0",
-   "lseq": 25,
+   "strk": "0-2-0-0",
+   "lseq": 26,
    "cseq": 14,
    "dseq": 9
   },
@@ -9520,7 +9520,7 @@
    "diff": -8,
    "l10": "3-5-2",
    "strk": "0-2-1-0",
-   "lseq": 26,
+   "lseq": 25,
    "cseq": 12,
    "dseq": 6
   },
@@ -9718,5 +9718,5 @@
    "home": true
   }
  ],
- "updated": "2026-12-30T03:15:24Z"
+ "updated": "2026-12-30T04:15:40Z"
 }

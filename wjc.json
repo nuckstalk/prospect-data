@@ -145,14 +145,14 @@
   },
   "Group B": {
    "CAN": {
-    "gp": 2,
-    "w": 2,
+    "gp": 3,
+    "w": 3,
     "otw": 0,
     "otl": 0,
     "l": 0,
-    "gf": 15,
-    "ga": 4,
-    "pts": 6
+    "gf": 22,
+    "ga": 5,
+    "pts": 9
    },
    "CZE": {
     "gp": 3,
@@ -165,13 +165,13 @@
     "pts": 9
    },
    "NOR": {
-    "gp": 2,
+    "gp": 3,
     "w": 0,
     "otw": 0,
     "otl": 1,
-    "l": 1,
-    "gf": 5,
-    "ga": 11,
+    "l": 2,
+    "gf": 6,
+    "ga": 18,
     "pts": 1
    },
    "SUI": {
@@ -209,13 +209,13 @@
    "sb": 3,
    "status": "FINAL",
    "pts": {
-    "Adam Novotný": [
-     1,
-     0
-    ],
     "Niklas Aaram-Olsen": [
      0,
      1
+    ],
+    "Adam Novotný": [
+     1,
+     0
     ]
    }
   },
@@ -352,11 +352,11 @@
    "sb": 4,
    "status": "FINAL",
    "pts": {
-    "Brooks Rogowski": [
+    "Lucian Bernat": [
      0,
      0
     ],
-    "Lucian Bernat": [
+    "Brooks Rogowski": [
      0,
      0
     ]
@@ -429,9 +429,9 @@
    "b": "CAN",
    "group": "B",
    "city": "Edmonton",
-   "sa": null,
-   "sb": null,
-   "status": ""
+   "sa": 1,
+   "sb": 7,
+   "status": "FINAL"
   },
   {
    "date": "2026-12-29",
@@ -520,7 +520,7 @@
  ],
  "finals": null,
  "_auto": {
-  "msg": "OK: 12 games final",
-  "at": "2026-12-30T01:30:43Z"
+  "msg": "OK: 13 games final",
+  "at": "2026-12-30T01:45:30Z"
  }
 }

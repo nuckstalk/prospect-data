@@ -10,20 +10,20 @@
    "c": "CAN",
    "club": "Boston Univ. (NCAA)",
    "status": "CONFIRMED",
-   "gp": 2,
-   "g": 1,
-   "a": 2,
-   "lastGame": "1A vs LAT"
+   "gp": 3,
+   "g": 2,
+   "a": 3,
+   "lastGame": "1G 1A vs NOR"
   },
   {
    "name": "Braeden Cootes",
    "c": "CAN",
    "club": "Abbotsford / Vancouver",
    "status": "CONFIRMED",
-   "gp": 2,
-   "g": 3,
-   "a": 0,
-   "lastGame": "No points vs LAT"
+   "gp": 3,
+   "g": 4,
+   "a": 2,
+   "lastGame": "1G 2A vs NOR"
   },
   {
    "name": "Adam Novotný",
@@ -40,10 +40,10 @@
    "c": "NOR",
    "club": "Boston Univ. (NCAA)",
    "status": "CONFIRMED",
-   "gp": 2,
+   "gp": 3,
    "g": 0,
-   "a": 2,
-   "lastGame": "1A vs SUI"
+   "a": 3,
+   "lastGame": "1A vs CAN"
   },
   {
    "name": "Brooks Rogowski",
@@ -352,11 +352,11 @@
    "sb": 4,
    "status": "FINAL",
    "pts": {
-    "Lucian Bernat": [
+    "Brooks Rogowski": [
      0,
      0
     ],
-    "Brooks Rogowski": [
+    "Lucian Bernat": [
      0,
      0
     ]
@@ -431,7 +431,21 @@
    "city": "Edmonton",
    "sa": 1,
    "sb": 7,
-   "status": "FINAL"
+   "status": "FINAL",
+   "pts": {
+    "Niklas Aaram-Olsen": [
+     0,
+     1
+    ],
+    "Braeden Cootes": [
+     1,
+     2
+    ],
+    "Caleb Malhotra": [
+     1,
+     1
+    ]
+   }
   },
   {
    "date": "2026-12-29",
@@ -521,6 +535,6 @@
  "finals": null,
  "_auto": {
   "msg": "OK: 13 games final",
-  "at": "2026-12-30T01:45:30Z"
+  "at": "2026-12-30T02:01:02Z"
  }
 }

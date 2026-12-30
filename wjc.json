@@ -209,13 +209,13 @@
    "sb": 3,
    "status": "FINAL",
    "pts": {
-    "Adam Novotný": [
-     1,
-     0
-    ],
     "Niklas Aaram-Olsen": [
      0,
      1
+    ],
+    "Adam Novotný": [
+     1,
+     0
     ]
    }
   },
@@ -433,6 +433,10 @@
    "sb": 7,
    "status": "FINAL",
    "pts": {
+    "Niklas Aaram-Olsen": [
+     0,
+     1
+    ],
     "Caleb Malhotra": [
      1,
      1
@@ -440,10 +444,6 @@
     "Braeden Cootes": [
      1,
      2
-    ],
-    "Niklas Aaram-Olsen": [
-     0,
-     1
     ]
    }
   },
@@ -536,6 +536,6 @@
  "finals": null,
  "_auto": {
   "msg": "OK: 14 games final",
-  "at": "2026-12-30T06:30:45Z"
+  "at": "2026-12-30T06:45:48Z"
  }
 }

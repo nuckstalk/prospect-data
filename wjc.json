@@ -244,13 +244,13 @@
    "sb": 3,
    "status": "FINAL",
    "pts": {
-    "Caleb Malhotra": [
-     1,
-     1
-    ],
     "Braeden Cootes": [
      3,
      0
+    ],
+    "Caleb Malhotra": [
+     1,
+     1
     ]
    }
   },
@@ -374,13 +374,13 @@
    "sb": 1,
    "status": "FINAL",
    "pts": {
-    "Caleb Malhotra": [
-     0,
-     1
-    ],
     "Braeden Cootes": [
      0,
      0
+    ],
+    "Caleb Malhotra": [
+     0,
+     1
     ]
    }
   },
@@ -433,17 +433,17 @@
    "sb": 7,
    "status": "FINAL",
    "pts": {
-    "Caleb Malhotra": [
+    "Braeden Cootes": [
      1,
-     1
+     2
     ],
     "Niklas Aaram-Olsen": [
      0,
      1
     ],
-    "Braeden Cootes": [
+    "Caleb Malhotra": [
      1,
-     2
+     1
     ]
    }
   },
@@ -536,6 +536,6 @@
  "finals": null,
  "_auto": {
   "msg": "OK: 14 games final",
-  "at": "2026-12-30T11:45:28Z"
+  "at": "2026-12-30T12:00:34Z"
  }
 }

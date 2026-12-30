@@ -9160,9 +9160,9 @@
    "diff": 15,
    "l10": "5-4-1",
    "strk": "1-0-1-0",
-   "lseq": 10,
-   "cseq": 4,
-   "dseq": 4
+   "lseq": 9,
+   "cseq": 3,
+   "dseq": 3
   },
   {
    "abbr": "CLT",
@@ -9310,19 +9310,19 @@
    "nick": "Comets",
    "div": "North",
    "conf": "Eastern",
-   "gp": 28,
+   "gp": 29,
    "w": 17,
-   "l": 10,
+   "l": 11,
    "otl": 1,
    "pts": 35,
    "gf": 79,
    "ga": 74,
    "diff": 5,
-   "l10": "5-4-1",
-   "strk": "0-3-0-0",
-   "lseq": 9,
-   "cseq": 3,
-   "dseq": 3
+   "l10": "4-5-1",
+   "strk": "0-4-0-0",
+   "lseq": 10,
+   "cseq": 4,
+   "dseq": 4
   },
   {
    "abbr": "ABB",
@@ -9465,6 +9465,26 @@
    "dseq": 4
   },
   {
+   "abbr": "HAM",
+   "name": "Hamilton Hammers",
+   "nick": "Hammers",
+   "div": "North",
+   "conf": "Eastern",
+   "gp": 33,
+   "w": 14,
+   "l": 17,
+   "otl": 2,
+   "pts": 30,
+   "gf": 87,
+   "ga": 107,
+   "diff": -20,
+   "l10": "6-4-0",
+   "strk": "2-0-0-0",
+   "lseq": 27,
+   "cseq": 13,
+   "dseq": 7
+  },
+  {
    "abbr": "COL",
    "name": "Colorado Eagles",
    "nick": "Eagles",
@@ -9503,26 +9523,6 @@
    "lseq": 26,
    "cseq": 12,
    "dseq": 6
-  },
-  {
-   "abbr": "HAM",
-   "name": "Hamilton Hammers",
-   "nick": "Hammers",
-   "div": "North",
-   "conf": "Eastern",
-   "gp": 32,
-   "w": 13,
-   "l": 17,
-   "otl": 2,
-   "pts": 28,
-   "gf": 87,
-   "ga": 107,
-   "diff": -20,
-   "l10": "6-4-0",
-   "strk": "1-0-0-0",
-   "lseq": 27,
-   "cseq": 13,
-   "dseq": 7
   },
   {
    "abbr": "RFD",
@@ -9718,5 +9718,5 @@
    "home": true
   }
  ],
- "updated": "2026-12-30T03:00:25Z"
+ "updated": "2026-12-30T03:15:24Z"
 }

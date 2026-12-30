@@ -664,6 +664,25 @@ if len(dropped) > 2:
 for n in dropped:
     print("GP decreased for", n, "- treating it as a correction from EliteProspects and writing it")
 
+# ---- EliteProspects sometimes serves an OLDER copy of its page for a while after a game. If Prospect Watch already logged a game
+# from the last 3 days that the page doesn't show, keep the newer season totals (after 3 days, EliteProspects is taken as right) ----
+_since = (NOW - datetime.timedelta(days=3, hours=8)).strftime("%Y-%m-%d")
+for grp in ("skaters", "goalies"):
+    for n, r in data[grp].items():
+        if r.get("lg") == "AHL": continue   # AHL numbers come from abby.json below
+        its = [it for d in old.get("watch", []) if d["date"] >= _since for it in d["items"]
+               if it.get("name") == n and it.get("lg") not in ("AHL", "NHL", "WJC") and (it.get("sgp") or 0) > r["gp"]]
+        if not its: continue
+        it = max(its, key=lambda x: x["sgp"])
+        if old[grp][n]["gp"] >= it["sgp"]:
+            data[grp][n] = json.loads(json.dumps(old[grp][n]))
+        elif grp == "skaters":
+            r["gp"], r["g"], r["a"], r["tp"] = it["sgp"], it["sg"], it["sa"], it["stp"]
+            r["ppg"] = r["tp"] / r["gp"]
+            old[grp][n] = json.loads(json.dumps(r))   # already on Prospect Watch: never count the game a second time
+        else: continue
+        print("older EliteProspects page: kept the newer totals for", n, data[grp][n]["gp"], "GP")
+
 
 # ---- AHL players: the AHL's own stats (abby.json, from theahl.com's feed) replace the EliteProspects numbers ----
 AHLS, AHLG = {}, {}

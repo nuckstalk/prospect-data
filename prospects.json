@@ -180,13 +180,13 @@
    "ep": 14,
    "team": "Michigan State",
    "lg": "NCAA",
-   "gp": 16,
+   "gp": 17,
    "g": 11,
-   "a": 8,
-   "tp": 19,
-   "ppg": 1.1875,
+   "a": 10,
+   "tp": 21,
+   "ppg": 1.2352941176470589,
    "pim": 12,
-   "pm": 5
+   "pm": 6
   },
   "Sawyer Mynio": {
    "ep": 16,
@@ -361,8 +361,8 @@
    "gaa": 2.34,
    "svp": ".934",
    "so": 1,
-   "rec": "8-3-2",
-   "toi": 845.93
+   "rec": "9-3-2",
+   "toi": 846.17
   },
   "Alexei Medvedev": {
    "team": "Peterborough Petes",
@@ -429,14 +429,13 @@
      "name": "Aku Koskenvuo",
      "lg": "ECHL",
      "dgp": 1,
-     "res": "",
+     "res": "W",
      "gaa": 2.34,
      "svp": ".934",
      "sgp": 14,
-     "rec0": "8-3-2",
      "bgaa": 2.44,
      "btoi": 786.17,
-     "min": 59.8,
+     "min": 60.0,
      "ga": 1
     },
     {
@@ -464,6 +463,19 @@
      "sg": 1,
      "sa": 16,
      "stp": 17
+    },
+    {
+     "k": "S",
+     "name": "Anthony Romani",
+     "lg": "NCAA",
+     "dgp": 1,
+     "dg": 0,
+     "da": 2,
+     "dtp": 2,
+     "sgp": 17,
+     "sg": 11,
+     "sa": 10,
+     "stp": 21
     },
     {
      "k": "S",

@@ -209,13 +209,13 @@
    "sb": 3,
    "status": "FINAL",
    "pts": {
-    "Niklas Aaram-Olsen": [
-     0,
-     1
-    ],
     "Adam Novotný": [
      1,
      0
+    ],
+    "Niklas Aaram-Olsen": [
+     0,
+     1
     ]
    }
   },
@@ -437,13 +437,13 @@
      1,
      1
     ],
-    "Braeden Cootes": [
-     1,
-     2
-    ],
     "Niklas Aaram-Olsen": [
      0,
      1
+    ],
+    "Braeden Cootes": [
+     1,
+     2
     ]
    }
   },
@@ -536,6 +536,6 @@
  "finals": null,
  "_auto": {
   "msg": "OK: 14 games final",
-  "at": "2026-12-30T09:15:41Z"
+  "at": "2026-12-30T09:30:29Z"
  }
 }

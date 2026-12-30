@@ -433,13 +433,13 @@
    "sb": 7,
    "status": "FINAL",
    "pts": {
-    "Braeden Cootes": [
-     1,
-     2
-    ],
     "Niklas Aaram-Olsen": [
      0,
      1
+    ],
+    "Braeden Cootes": [
+     1,
+     2
     ],
     "Caleb Malhotra": [
      1,
@@ -536,6 +536,6 @@
  "finals": null,
  "_auto": {
   "msg": "OK: 15 games final",
-  "at": "2026-12-30T22:45:48Z"
+  "at": "2026-12-30T23:00:34Z"
  }
 }

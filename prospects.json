@@ -238,15 +238,33 @@
   },
   "Samuel Eriksson": {
    "ep": 20,
-   "team": "Färjestad BK U20",
-   "lg": "U20",
-   "gp": 28,
+   "team": "Färjestad BK",
+   "lg": "SHL",
+   "gp": 29,
    "g": 1,
    "a": 2,
    "tp": 3,
-   "ppg": 0.10714285714285714,
+   "ppg": 0.10344827586206896,
    "pim": 33,
-   "pm": 5
+   "pm": 5,
+   "splits": [
+    {
+     "team": "Färjestad BK U20",
+     "lg": "U20 Nationell",
+     "gp": 28,
+     "g": 1,
+     "a": 2,
+     "tp": 3
+    },
+    {
+     "team": "Färjestad BK",
+     "lg": "SHL",
+     "gp": 1,
+     "g": 0,
+     "a": 0,
+     "tp": 0
+    }
+   ]
   },
   "Vilmer Alriksson": {
    "ep": 21,
@@ -408,6 +426,24 @@
   }
  },
  "watch": [
+  {
+   "date": "2026-12-30",
+   "items": [
+    {
+     "k": "S",
+     "name": "Samuel Eriksson",
+     "lg": "SHL",
+     "dgp": 1,
+     "dg": 0,
+     "da": 0,
+     "dtp": 0,
+     "sgp": 29,
+     "sg": 1,
+     "sa": 2,
+     "stp": 3
+    }
+   ]
+  },
   {
    "date": "2026-12-29",
    "items": [
@@ -845,41 +881,6 @@
      "btoi": 1302.33
     }
    ]
-  },
-  {
-   "date": "2026-12-21",
-   "items": [
-    {
-     "k": "S",
-     "name": "Ty Mueller",
-     "lg": "NHL",
-     "dgp": 1,
-     "dg": 0,
-     "da": 0,
-     "dtp": 0,
-     "sgp": 15,
-     "sg": 0,
-     "sa": 5,
-     "stp": 5
-    },
-    {
-     "k": "S",
-     "name": "Kirill Kudryavtsev",
-     "lg": "NHL",
-     "dgp": 1,
-     "dg": 0,
-     "da": 0,
-     "dtp": 0,
-     "sgp": 10,
-     "sg": 0,
-     "sa": 1,
-     "stp": 1
-    }
-   ]
   }
- ],
- "status": {
-  "msg": "FETCH FAILED: urllib: HTTP Error 403: Forbidden; chrome: HTTP 403; safari: HTTP 403; edge: HTTP 403",
-  "at": "2026-12-30T20:45Z"
- }
+ ]
 }

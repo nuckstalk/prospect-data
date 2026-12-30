@@ -358,11 +358,11 @@
    "team": "Kalamazoo Wings",
    "lg": "ECHL",
    "gp": 14,
-   "gaa": 2.44,
-   "svp": ".931",
+   "gaa": 2.34,
+   "svp": ".934",
    "so": 1,
    "rec": "8-3-2",
-   "toi": 786.17
+   "toi": 845.93
   },
   "Alexei Medvedev": {
    "team": "Peterborough Petes",
@@ -430,14 +430,14 @@
      "lg": "ECHL",
      "dgp": 1,
      "res": "",
-     "gaa": 2.44,
-     "svp": ".931",
+     "gaa": 2.34,
+     "svp": ".934",
      "sgp": 14,
      "rec0": "8-3-2",
-     "gaa0": 2.44,
-     "toi0": 786.17,
      "bgaa": 2.44,
-     "btoi": 786.17
+     "btoi": 786.17,
+     "min": 59.8,
+     "ga": 1
     },
     {
      "k": "S",

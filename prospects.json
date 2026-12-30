@@ -441,6 +441,19 @@
      "sg": 1,
      "sa": 2,
      "stp": 3
+    },
+    {
+     "k": "S",
+     "name": "Niklas Aaram-Olsen",
+     "lg": "WJC",
+     "dgp": 1,
+     "dg": 2,
+     "da": 0,
+     "dtp": 2,
+     "sgp": 4,
+     "sg": 2,
+     "sa": 3,
+     "stp": 5
     }
    ]
   },

@@ -6,13 +6,13 @@
    "ep": 1,
    "team": "Abbotsford Canucks",
    "lg": "AHL",
-   "gp": 27,
-   "g": 7,
+   "gp": 28,
+   "g": 8,
    "a": 8,
-   "tp": 15,
-   "ppg": 0.5555555555555556,
+   "tp": 16,
+   "ppg": 0.5714285714285714,
    "pim": 10,
-   "pm": 3
+   "pm": 4
   },
   "Caleb Malhotra": {
    "ep": 2,
@@ -192,13 +192,13 @@
    "ep": 16,
    "team": "Abbotsford Canucks",
    "lg": "AHL",
-   "gp": 29,
+   "gp": 30,
    "g": 1,
    "a": 16,
    "tp": 17,
-   "ppg": 0.5862068965517241,
+   "ppg": 0.5666666666666667,
    "pim": 28,
-   "pm": -14
+   "pm": -13
   },
   "Kirill Kudryavtsev": {
    "ep": 17,
@@ -438,6 +438,32 @@
      "toi0": 786.17,
      "bgaa": 2.44,
      "btoi": 786.17
+    },
+    {
+     "k": "S",
+     "name": "Riley Patterson",
+     "lg": "AHL",
+     "dgp": 1,
+     "dg": 1,
+     "da": 0,
+     "dtp": 1,
+     "sgp": 28,
+     "sg": 8,
+     "sa": 8,
+     "stp": 16
+    },
+    {
+     "k": "S",
+     "name": "Sawyer Mynio",
+     "lg": "AHL",
+     "dgp": 1,
+     "dg": 0,
+     "da": 0,
+     "dtp": 0,
+     "sgp": 30,
+     "sg": 1,
+     "sa": 16,
+     "stp": 17
     },
     {
      "k": "S",

@@ -126,13 +126,13 @@
    "ep": 11,
    "team": "Kitchener Rangers",
    "lg": "OHL",
-   "gp": 17,
+   "gp": 18,
    "g": 4,
    "a": 4,
    "tp": 8,
-   "ppg": 0.47058823529411764,
+   "ppg": 0.4444444444444444,
    "pim": 14,
-   "pm": 9,
+   "pm": 8,
    "splits": [
     {
      "team": "Abbotsford Canucks",
@@ -145,7 +145,7 @@
     {
      "team": "Kitchener Rangers",
      "lg": "OHL",
-     "gp": 15,
+     "gp": 16,
      "g": 4,
      "a": 3,
      "tp": 7
@@ -357,7 +357,7 @@
   "Aku Koskenvuo": {
    "team": "Kalamazoo Wings",
    "lg": "ECHL",
-   "gp": 13,
+   "gp": 14,
    "gaa": 2.44,
    "svp": ".931",
    "so": 1,
@@ -411,6 +411,34 @@
   {
    "date": "2026-12-29",
    "items": [
+    {
+     "k": "S",
+     "name": "Gabriel Chiarot",
+     "lg": "OHL",
+     "dgp": 1,
+     "dg": 0,
+     "da": 0,
+     "dtp": 0,
+     "sgp": 18,
+     "sg": 4,
+     "sa": 4,
+     "stp": 8
+    },
+    {
+     "k": "G",
+     "name": "Aku Koskenvuo",
+     "lg": "ECHL",
+     "dgp": 1,
+     "res": "",
+     "gaa": 2.44,
+     "svp": ".931",
+     "sgp": 14,
+     "rec0": "8-3-2",
+     "gaa0": 2.44,
+     "toi0": 786.17,
+     "bgaa": 2.44,
+     "btoi": 786.17
+    },
     {
      "k": "S",
      "name": "Caleb Malhotra",

@@ -113,14 +113,14 @@
     "pts": 0
    },
    "SWE": {
-    "gp": 2,
-    "w": 1,
+    "gp": 3,
+    "w": 2,
     "otw": 0,
     "otl": 0,
     "l": 1,
-    "gf": 7,
-    "ga": 7,
-    "pts": 3
+    "gf": 9,
+    "ga": 8,
+    "pts": 6
    },
    "FIN": {
     "gp": 3,
@@ -133,13 +133,13 @@
     "pts": 7
    },
    "GER": {
-    "gp": 2,
+    "gp": 3,
     "w": 0,
     "otw": 0,
     "otl": 0,
-    "l": 2,
-    "gf": 5,
-    "ga": 11,
+    "l": 3,
+    "gf": 6,
+    "ga": 13,
     "pts": 0
    }
   },
@@ -209,13 +209,13 @@
    "sb": 3,
    "status": "FINAL",
    "pts": {
-    "Adam Novotný": [
-     1,
-     0
-    ],
     "Niklas Aaram-Olsen": [
      0,
      1
+    ],
+    "Adam Novotný": [
+     1,
+     0
     ]
    }
   },
@@ -244,13 +244,13 @@
    "sb": 3,
    "status": "FINAL",
    "pts": {
-    "Braeden Cootes": [
-     3,
-     0
-    ],
     "Caleb Malhotra": [
      1,
      1
+    ],
+    "Braeden Cootes": [
+     3,
+     0
     ]
    }
   },
@@ -374,13 +374,13 @@
    "sb": 1,
    "status": "FINAL",
    "pts": {
-    "Braeden Cootes": [
-     0,
-     0
-    ],
     "Caleb Malhotra": [
      0,
      1
+    ],
+    "Braeden Cootes": [
+     0,
+     0
     ]
    }
   },
@@ -437,13 +437,13 @@
      0,
      1
     ],
-    "Braeden Cootes": [
-     1,
-     2
-    ],
     "Caleb Malhotra": [
      1,
      1
+    ],
+    "Braeden Cootes": [
+     1,
+     2
     ]
    }
   },
@@ -455,9 +455,9 @@
    "b": "GER",
    "group": "A",
    "city": "Red Deer",
-   "sa": null,
-   "sb": null,
-   "status": ""
+   "sa": 2,
+   "sb": 1,
+   "status": "FINAL"
   },
   {
    "date": "2026-12-30",
@@ -534,7 +534,7 @@
  ],
  "finals": null,
  "_auto": {
-  "msg": "OK: 13 games final",
-  "at": "2026-12-30T04:00:58Z"
+  "msg": "OK: 14 games final",
+  "at": "2026-12-30T04:15:48Z"
  }
 }

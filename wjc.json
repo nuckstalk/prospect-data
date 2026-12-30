@@ -352,11 +352,11 @@
    "sb": 4,
    "status": "FINAL",
    "pts": {
-    "Lucian Bernat": [
+    "Brooks Rogowski": [
      0,
      0
     ],
-    "Brooks Rogowski": [
+    "Lucian Bernat": [
      0,
      0
     ]
@@ -535,6 +535,6 @@
  "finals": null,
  "_auto": {
   "msg": "OK: 14 games final",
-  "at": "2026-12-30T05:15:41Z"
+  "at": "2026-12-30T05:16:30Z"
  }
 }

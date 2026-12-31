@@ -352,11 +352,11 @@
    "sb": 4,
    "status": "FINAL",
    "pts": {
-    "Lucian Bernat": [
+    "Brooks Rogowski": [
      0,
      0
     ],
-    "Brooks Rogowski": [
+    "Lucian Bernat": [
      0,
      0
     ]
@@ -437,13 +437,13 @@
      1,
      1
     ],
-    "Braeden Cootes": [
-     1,
-     2
-    ],
     "Niklas Aaram-Olsen": [
      0,
      1
+    ],
+    "Braeden Cootes": [
+     1,
+     2
     ]
    }
   },
@@ -562,6 +562,6 @@
  "finals": null,
  "_auto": {
   "msg": "OK: 17 games final",
-  "at": "2026-12-31T22:15:22Z"
+  "at": "2026-12-31T22:30:26Z"
  }
 }

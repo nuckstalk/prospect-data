@@ -175,23 +175,23 @@
     "pts": 1
    },
    "SUI": {
-    "gp": 3,
-    "w": 0,
+    "gp": 4,
+    "w": 1,
     "otw": 1,
     "otl": 0,
     "l": 2,
-    "gf": 7,
-    "ga": 13,
-    "pts": 2
+    "gf": 14,
+    "ga": 16,
+    "pts": 5
    },
    "LAT": {
-    "gp": 3,
+    "gp": 4,
     "w": 1,
     "otw": 0,
     "otl": 0,
-    "l": 2,
-    "gf": 5,
-    "ga": 14,
+    "l": 3,
+    "gf": 8,
+    "ga": 21,
     "pts": 3
    }
   }
@@ -437,12 +437,12 @@
      1,
      2
     ],
-    "Caleb Malhotra": [
-     1,
-     1
-    ],
     "Niklas Aaram-Olsen": [
      0,
+     1
+    ],
+    "Caleb Malhotra": [
+     1,
      1
     ]
    }
@@ -505,9 +505,9 @@
    "b": "SUI",
    "group": "B",
    "city": "Edmonton",
-   "sa": null,
-   "sb": null,
-   "status": ""
+   "sa": 3,
+   "sb": 7,
+   "status": "FINAL"
   },
   {
    "date": "2026-12-31",
@@ -561,7 +561,7 @@
  ],
  "finals": null,
  "_auto": {
-  "msg": "OK: 16 games final",
-  "at": "2026-12-31T20:30:34Z"
+  "msg": "OK: 17 games final",
+  "at": "2026-12-31T20:45:41Z"
  }
 }

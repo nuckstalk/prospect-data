@@ -103,13 +103,13 @@
     "pts": 8
    },
    "SVK": {
-    "gp": 3,
+    "gp": 4,
     "w": 0,
     "otw": 1,
     "otl": 0,
-    "l": 2,
-    "gf": 8,
-    "ga": 11,
+    "l": 3,
+    "gf": 10,
+    "ga": 17,
     "pts": 2
    },
    "SWE": {
@@ -123,14 +123,14 @@
     "pts": 6
    },
    "FIN": {
-    "gp": 3,
-    "w": 2,
+    "gp": 4,
+    "w": 3,
     "otw": 0,
     "otl": 1,
     "l": 0,
-    "gf": 11,
-    "ga": 6,
-    "pts": 7
+    "gf": 17,
+    "ga": 8,
+    "pts": 10
    },
    "GER": {
     "gp": 4,
@@ -209,13 +209,13 @@
    "sb": 3,
    "status": "FINAL",
    "pts": {
-    "Adam Novotný": [
-     1,
-     0
-    ],
     "Niklas Aaram-Olsen": [
      0,
      1
+    ],
+    "Adam Novotný": [
+     1,
+     0
     ]
    }
   },
@@ -517,9 +517,9 @@
    "b": "SVK",
    "group": "A",
    "city": "Red Deer",
-   "sa": null,
-   "sb": null,
-   "status": ""
+   "sa": 6,
+   "sb": 2,
+   "status": "FINAL"
   },
   {
    "date": "2026-12-31",
@@ -561,7 +561,7 @@
  ],
  "finals": null,
  "_auto": {
-  "msg": "OK: 17 games final",
-  "at": "2026-12-31T23:00:25Z"
+  "msg": "OK: 18 games final",
+  "at": "2026-12-31T23:16:00Z"
  }
 }

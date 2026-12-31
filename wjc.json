@@ -103,14 +103,14 @@
     "pts": 8
    },
    "SVK": {
-    "gp": 2,
+    "gp": 3,
     "w": 0,
-    "otw": 0,
+    "otw": 1,
     "otl": 0,
     "l": 2,
-    "gf": 5,
-    "ga": 9,
-    "pts": 0
+    "gf": 8,
+    "ga": 11,
+    "pts": 2
    },
    "SWE": {
     "gp": 3,
@@ -133,14 +133,14 @@
     "pts": 7
    },
    "GER": {
-    "gp": 3,
+    "gp": 4,
     "w": 0,
     "otw": 0,
-    "otl": 0,
+    "otl": 1,
     "l": 3,
-    "gf": 6,
-    "ga": 13,
-    "pts": 0
+    "gf": 8,
+    "ga": 16,
+    "pts": 1
    }
   },
   "Group B": {
@@ -433,16 +433,16 @@
    "sb": 7,
    "status": "FINAL",
    "pts": {
+    "Niklas Aaram-Olsen": [
+     0,
+     1
+    ],
     "Braeden Cootes": [
      1,
      2
     ],
     "Caleb Malhotra": [
      1,
-     1
-    ],
-    "Niklas Aaram-Olsen": [
-     0,
      1
     ]
    }
@@ -486,9 +486,10 @@
    "b": "SVK",
    "group": "A",
    "city": "Red Deer",
-   "sa": null,
-   "sb": null,
-   "status": ""
+   "sa": 2,
+   "sb": 3,
+   "status": "FINAL",
+   "ot": "OT"
   },
   {
    "date": "2026-12-31",
@@ -537,11 +538,24 @@
    "sa": null,
    "sb": null,
    "status": ""
+  },
+  {
+   "date": "2027-01-02",
+   "time": "9:00 AM",
+   "utc": "2027-01-02T16:00:00Z",
+   "a": "GER",
+   "b": "NOR",
+   "group": "",
+   "round": "Relegation",
+   "city": "Edmonton",
+   "sa": null,
+   "sb": null,
+   "status": ""
   }
  ],
  "finals": null,
  "_auto": {
-  "msg": "OK: 15 games final",
-  "at": "2026-12-31T01:15:33Z"
+  "msg": "OK: 16 games final",
+  "at": "2026-12-31T01:30:43Z"
  }
 }

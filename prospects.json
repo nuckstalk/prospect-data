@@ -385,7 +385,7 @@
   "Alexei Medvedev": {
    "team": "Peterborough Petes",
    "lg": "OHL",
-   "gp": 20,
+   "gp": 21,
    "gaa": 2.89,
    "svp": ".905",
    "so": 1,
@@ -405,7 +405,7 @@
     {
      "team": "Peterborough Petes",
      "lg": "OHL",
-     "gp": 12,
+     "gp": 13,
      "gaa": 2.54,
      "svp": ".914",
      "so": 1,
@@ -426,6 +426,26 @@
   }
  },
  "watch": [
+  {
+   "date": "2026-12-31",
+   "items": [
+    {
+     "k": "G",
+     "name": "Alexei Medvedev",
+     "lg": "OHL",
+     "dgp": 1,
+     "res": "",
+     "gaa": 2.89,
+     "svp": ".905",
+     "sgp": 21,
+     "rec0": "12-5-3",
+     "gaa0": 2.89,
+     "toi0": 1204.5,
+     "bgaa": 2.89,
+     "btoi": 1204.5
+    }
+   ]
+  },
   {
    "date": "2026-12-30",
    "items": [
@@ -913,30 +933,6 @@
      "stp": 3
     }
    ]
-  },
-  {
-   "date": "2026-12-22",
-   "items": [
-    {
-     "k": "G",
-     "name": "Dmitri Ivchenko",
-     "lg": "MHL",
-     "dgp": 1,
-     "res": "W",
-     "gaa": 2.42,
-     "svp": ".912",
-     "sgp": 23,
-     "rec0": "10-6-4",
-     "ga": 2,
-     "min": 59.4,
-     "bgaa": 2.44,
-     "btoi": 1302.33
-    }
-   ]
   }
- ],
- "status": {
-  "msg": "FETCH FAILED: urllib: HTTP Error 403: Forbidden; chrome: HTTP 403; safari: HTTP 403; edge: HTTP 403",
-  "at": "2026-12-31T21:30Z"
- }
+ ]
 }

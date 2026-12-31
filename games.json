@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-31T02:45:26Z",
+ "updated": "2026-12-31T05:15:27Z",
  "results": [
+  {
+   "opp": "Seattle Kraken",
+   "abbr": "SEA",
+   "home": true,
+   "date": "Dec 30",
+   "us": 3,
+   "them": 1,
+   "res": "W"
+  },
   {
    "opp": "Los Angeles Kings",
    "abbr": "LAK",
@@ -18,15 +27,6 @@
    "us": 1,
    "them": 2,
    "res": "L"
-  },
-  {
-   "opp": "Utah Mammoth",
-   "abbr": "UTA",
-   "home": true,
-   "date": "Dec 21",
-   "us": 5,
-   "them": 1,
-   "res": "W"
   }
  ],
  "upcoming": [

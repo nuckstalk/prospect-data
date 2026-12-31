@@ -244,13 +244,13 @@
    "sb": 3,
    "status": "FINAL",
    "pts": {
-    "Braeden Cootes": [
-     3,
-     0
-    ],
     "Caleb Malhotra": [
      1,
      1
+    ],
+    "Braeden Cootes": [
+     3,
+     0
     ]
    }
   },
@@ -352,11 +352,11 @@
    "sb": 4,
    "status": "FINAL",
    "pts": {
-    "Brooks Rogowski": [
+    "Lucian Bernat": [
      0,
      0
     ],
-    "Lucian Bernat": [
+    "Brooks Rogowski": [
      0,
      0
     ]
@@ -374,13 +374,13 @@
    "sb": 1,
    "status": "FINAL",
    "pts": {
-    "Braeden Cootes": [
-     0,
-     0
-    ],
     "Caleb Malhotra": [
      0,
      1
+    ],
+    "Braeden Cootes": [
+     0,
+     0
     ]
    }
   },
@@ -437,13 +437,13 @@
      0,
      1
     ],
-    "Braeden Cootes": [
-     1,
-     2
-    ],
     "Caleb Malhotra": [
      1,
      1
+    ],
+    "Braeden Cootes": [
+     1,
+     2
     ]
    }
   },
@@ -562,6 +562,6 @@
  "finals": null,
  "_auto": {
   "msg": "OK: 16 games final",
-  "at": "2026-12-31T16:30:24Z"
+  "at": "2026-12-31T16:45:29Z"
  }
 }

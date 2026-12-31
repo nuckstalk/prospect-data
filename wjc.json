@@ -352,11 +352,11 @@
    "sb": 4,
    "status": "FINAL",
    "pts": {
-    "Brooks Rogowski": [
+    "Lucian Bernat": [
      0,
      0
     ],
-    "Lucian Bernat": [
+    "Brooks Rogowski": [
      0,
      0
     ]
@@ -437,12 +437,12 @@
      1,
      2
     ],
-    "Caleb Malhotra": [
-     1,
-     1
-    ],
     "Niklas Aaram-Olsen": [
      0,
+     1
+    ],
+    "Caleb Malhotra": [
+     1,
      1
     ]
    }
@@ -562,6 +562,6 @@
  "finals": null,
  "_auto": {
   "msg": "OK: 16 games final",
-  "at": "2026-12-31T03:46:21Z"
+  "at": "2026-12-31T04:00:30Z"
  }
 }

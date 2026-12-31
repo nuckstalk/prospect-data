@@ -180,12 +180,12 @@
    "ep": 14,
    "team": "Michigan State",
    "lg": "NCAA",
-   "gp": 17,
+   "gp": 18,
    "g": 11,
    "a": 10,
    "tp": 21,
-   "ppg": 1.2352941176470589,
-   "pim": 12,
+   "ppg": 1.1666666666666667,
+   "pim": 14,
    "pm": 6
   },
   "Sawyer Mynio": {
@@ -441,6 +441,19 @@
      "sg": 1,
      "sa": 2,
      "stp": 3
+    },
+    {
+     "k": "S",
+     "name": "Anthony Romani",
+     "lg": "NCAA",
+     "dgp": 1,
+     "dg": 0,
+     "da": 0,
+     "dtp": 0,
+     "sgp": 18,
+     "sg": 11,
+     "sa": 10,
+     "stp": 21
     },
     {
      "k": "S",

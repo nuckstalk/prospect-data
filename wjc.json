@@ -60,10 +60,10 @@
    "c": "SVK",
    "club": "Owen Sound (OHL)",
    "status": "CONFIRMED",
-   "gp": 2,
+   "gp": 3,
    "g": 0,
    "a": 0,
-   "lastGame": "No points vs USA"
+   "lastGame": "No points vs GER"
   }
  ],
  "groups": [
@@ -209,13 +209,13 @@
    "sb": 3,
    "status": "FINAL",
    "pts": {
-    "Niklas Aaram-Olsen": [
-     0,
-     1
-    ],
     "Adam Novotný": [
      1,
      0
+    ],
+    "Niklas Aaram-Olsen": [
+     0,
+     1
     ]
    }
   },
@@ -352,11 +352,11 @@
    "sb": 4,
    "status": "FINAL",
    "pts": {
-    "Brooks Rogowski": [
+    "Lucian Bernat": [
      0,
      0
     ],
-    "Lucian Bernat": [
+    "Brooks Rogowski": [
      0,
      0
     ]
@@ -489,7 +489,13 @@
    "sa": 2,
    "sb": 3,
    "status": "FINAL",
-   "ot": "OT"
+   "ot": "OT",
+   "pts": {
+    "Lucian Bernat": [
+     0,
+     0
+    ]
+   }
   },
   {
    "date": "2026-12-31",
@@ -556,6 +562,6 @@
  "finals": null,
  "_auto": {
   "msg": "OK: 16 games final",
-  "at": "2026-12-31T01:45:43Z"
+  "at": "2026-12-31T01:52:21Z"
  }
 }

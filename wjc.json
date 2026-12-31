@@ -209,13 +209,13 @@
    "sb": 3,
    "status": "FINAL",
    "pts": {
-    "Adam Novotný": [
-     1,
-     0
-    ],
     "Niklas Aaram-Olsen": [
      0,
      1
+    ],
+    "Adam Novotný": [
+     1,
+     0
     ]
    }
   },
@@ -244,13 +244,13 @@
    "sb": 3,
    "status": "FINAL",
    "pts": {
-    "Braeden Cootes": [
-     3,
-     0
-    ],
     "Caleb Malhotra": [
      1,
      1
+    ],
+    "Braeden Cootes": [
+     3,
+     0
     ]
    }
   },
@@ -352,11 +352,11 @@
    "sb": 4,
    "status": "FINAL",
    "pts": {
-    "Lucian Bernat": [
+    "Brooks Rogowski": [
      0,
      0
     ],
-    "Brooks Rogowski": [
+    "Lucian Bernat": [
      0,
      0
     ]
@@ -374,13 +374,13 @@
    "sb": 1,
    "status": "FINAL",
    "pts": {
-    "Braeden Cootes": [
-     0,
-     0
-    ],
     "Caleb Malhotra": [
      0,
      1
+    ],
+    "Braeden Cootes": [
+     0,
+     0
     ]
    }
   },
@@ -433,10 +433,6 @@
    "sb": 7,
    "status": "FINAL",
    "pts": {
-    "Braeden Cootes": [
-     1,
-     2
-    ],
     "Niklas Aaram-Olsen": [
      0,
      1
@@ -444,6 +440,10 @@
     "Caleb Malhotra": [
      1,
      1
+    ],
+    "Braeden Cootes": [
+     1,
+     2
     ]
    }
   },
@@ -562,6 +562,6 @@
  "finals": null,
  "_auto": {
   "msg": "OK: 16 games final",
-  "at": "2026-12-31T19:15:24Z"
+  "at": "2026-12-31T19:30:43Z"
  }
 }

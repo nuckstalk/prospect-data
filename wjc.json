@@ -433,16 +433,16 @@
    "sb": 7,
    "status": "FINAL",
    "pts": {
-    "Niklas Aaram-Olsen": [
-     0,
-     1
-    ],
     "Braeden Cootes": [
      1,
      2
     ],
     "Caleb Malhotra": [
      1,
+     1
+    ],
+    "Niklas Aaram-Olsen": [
+     0,
      1
     ]
    }
@@ -507,7 +507,8 @@
    "city": "Edmonton",
    "sa": 3,
    "sb": 7,
-   "status": "FINAL"
+   "status": "FINAL",
+   "pts": {}
   },
   {
    "date": "2026-12-31",
@@ -612,6 +613,19 @@
   },
   {
    "date": "2027-01-02",
+   "time": "4:00 PM",
+   "utc": "2027-01-02T23:00:00Z",
+   "a": "USA",
+   "b": "LAT",
+   "group": "",
+   "round": "Quarterfinal",
+   "city": "Red Deer",
+   "sa": null,
+   "sb": null,
+   "status": ""
+  },
+  {
+   "date": "2027-01-02",
    "time": "6:30 PM",
    "utc": "2027-01-03T01:30:00Z",
    "a": "CAN",
@@ -626,7 +640,7 @@
  ],
  "finals": null,
  "_auto": {
-  "msg": "OK: 20 games final",
-  "at": "2027-01-01T05:45:36Z"
+  "msg": "scorers don't match the score: LAT-SUI 2026-12-31",
+  "at": "2027-01-01T06:00:21Z"
  }
 }

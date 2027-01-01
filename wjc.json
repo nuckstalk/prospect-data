@@ -244,13 +244,13 @@
    "sb": 3,
    "status": "FINAL",
    "pts": {
-    "Braeden Cootes": [
-     3,
-     0
-    ],
     "Caleb Malhotra": [
      1,
      1
+    ],
+    "Braeden Cootes": [
+     3,
+     0
     ]
    }
   },
@@ -374,13 +374,13 @@
    "sb": 1,
    "status": "FINAL",
    "pts": {
-    "Braeden Cootes": [
-     0,
-     0
-    ],
     "Caleb Malhotra": [
      0,
      1
+    ],
+    "Braeden Cootes": [
+     0,
+     0
     ]
    }
   },
@@ -437,17 +437,13 @@
      0,
      1
     ],
+    "Caleb Malhotra": [
+     1,
+     1
+    ],
     "Braeden Cootes": [
      1,
      2
-    ],
-    "Caleb Malhotra": [
-     1,
-     1
-    ],
-    "Caleb Malhotra": [
-     1,
-     1
     ]
    }
   },
@@ -543,20 +539,16 @@
    "sb": 5,
    "status": "FINAL",
    "pts": {
+    "Caleb Malhotra": [
+     1,
+     0
+    ],
     "Braeden Cootes": [
      0,
      0
     ],
     "Adam Novotný": [
      0,
-     0
-    ],
-    "Caleb Malhotra": [
-     1,
-     0
-    ],
-    "Caleb Malhotra": [
-     1,
      0
     ]
    }
@@ -616,6 +608,6 @@
  "finals": null,
  "_auto": {
   "msg": "OK: 20 games final",
-  "at": "2027-01-01T05:01:18Z"
+  "at": "2027-01-01T05:15:23Z"
  }
 }

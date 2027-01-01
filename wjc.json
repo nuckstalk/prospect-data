@@ -437,13 +437,13 @@
      1,
      1
     ],
-    "Braeden Cootes": [
-     1,
-     2
-    ],
     "Niklas Aaram-Olsen": [
      0,
      1
+    ],
+    "Braeden Cootes": [
+     1,
+     2
     ]
    }
   },
@@ -568,6 +568,6 @@
  "finals": null,
  "_auto": {
   "msg": "OK: 18 games final",
-  "at": "2027-01-01T00:45:22Z"
+  "at": "2027-01-01T01:00:27Z"
  }
 }

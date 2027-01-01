@@ -10,3 +10,4 @@ Dec 29 | SUI 1 CZE 4 | Novotny 0G 0A
 Dec 29 | FIN 1 USA 2 OT | Rogowski 0G 0A
 Dec 29 | NOR 1 CAN 7 | Cootes 1G 2A | Malhotra 1G 1A | Aaram-Olsen 0G 1A
 Dec 31 | FIN 6 SVK 2 | Bernat 0G 0A
+Dec 31 | CZE 1 CAN 5 | Cootes 0G 0A | Malhotra 1G 0A | Novotny 0G 0A

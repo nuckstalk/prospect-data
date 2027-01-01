@@ -209,13 +209,13 @@
    "sb": 3,
    "status": "FINAL",
    "pts": {
-    "Niklas Aaram-Olsen": [
-     0,
-     1
-    ],
     "Adam Novotný": [
      1,
      0
+    ],
+    "Niklas Aaram-Olsen": [
+     0,
+     1
     ]
    }
   },
@@ -433,13 +433,13 @@
    "sb": 7,
    "status": "FINAL",
    "pts": {
-    "Niklas Aaram-Olsen": [
-     0,
-     1
-    ],
     "Braeden Cootes": [
      1,
      2
+    ],
+    "Niklas Aaram-Olsen": [
+     0,
+     1
     ],
     "Caleb Malhotra": [
      1,
@@ -641,6 +641,6 @@
  "finals": null,
  "_auto": {
   "msg": "scorers don't match the score: LAT-SUI 2026-12-31",
-  "at": "2027-01-01T22:30:22Z"
+  "at": "2027-01-01T22:45:37Z"
  }
 }

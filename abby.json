@@ -9318,7 +9318,7 @@
    "diff": 14,
    "l10": "4-5-0-1",
    "strk": "0-1-0-0",
-   "lseq": 9,
+   "lseq": 8,
    "cseq": 6,
    "dseq": 3
   },
@@ -9358,9 +9358,29 @@
    "diff": 27,
    "l10": "4-5-0-1",
    "strk": "0-1-0-0",
-   "lseq": 10,
-   "cseq": 4,
-   "dseq": 3
+   "lseq": 9,
+   "cseq": 3,
+   "dseq": 2
+  },
+  {
+   "abbr": "CLT",
+   "name": "Charlotte Checkers",
+   "nick": "Checkers",
+   "div": "Atlantic",
+   "conf": "Eastern",
+   "gp": 35,
+   "w": 19,
+   "l": 15,
+   "otl": 1,
+   "pts": 39,
+   "gf": 99,
+   "ga": 97,
+   "diff": 2,
+   "l10": "5-5-0",
+   "strk": "3-0-0-0",
+   "lseq": 17,
+   "cseq": 8,
+   "dseq": 4
   },
   {
    "abbr": "WBS",
@@ -9428,19 +9448,19 @@
    "nick": "Marlies",
    "div": "North",
    "conf": "Eastern",
-   "gp": 31,
+   "gp": 32,
    "w": 16,
-   "l": 9,
+   "l": 10,
    "otl": 6,
    "pts": 38,
    "gf": 110,
    "ga": 99,
    "diff": 11,
-   "l10": "5-4-1",
-   "strk": "1-0-1-0",
-   "lseq": 8,
-   "cseq": 3,
-   "dseq": 2
+   "l10": "4-5-1",
+   "strk": "0-1-0-0",
+   "lseq": 11,
+   "cseq": 5,
+   "dseq": 4
   },
   {
    "abbr": "SD",
@@ -9461,26 +9481,6 @@
    "lseq": 16,
    "cseq": 9,
    "dseq": 6
-  },
-  {
-   "abbr": "CLT",
-   "name": "Charlotte Checkers",
-   "nick": "Checkers",
-   "div": "Atlantic",
-   "conf": "Eastern",
-   "gp": 34,
-   "w": 18,
-   "l": 15,
-   "otl": 1,
-   "pts": 37,
-   "gf": 99,
-   "ga": 97,
-   "diff": 2,
-   "l10": "5-5-0",
-   "strk": "2-0-0-0",
-   "lseq": 19,
-   "cseq": 9,
-   "dseq": 5
   },
   {
    "abbr": "ABB",
@@ -9518,9 +9518,9 @@
    "diff": -2,
    "l10": "4-3-3",
    "strk": "0-1-1-0",
-   "lseq": 18,
-   "cseq": 8,
-   "dseq": 4
+   "lseq": 19,
+   "cseq": 9,
+   "dseq": 5
   },
   {
    "abbr": "ONT",
@@ -9538,7 +9538,7 @@
    "diff": -7,
    "l10": "4-5-1",
    "strk": "0-2-0-0",
-   "lseq": 17,
+   "lseq": 18,
    "cseq": 10,
    "dseq": 7
   },
@@ -9578,9 +9578,9 @@
    "diff": 5,
    "l10": "4-5-1",
    "strk": "0-4-0-0",
-   "lseq": 11,
-   "cseq": 5,
-   "dseq": 4
+   "lseq": 10,
+   "cseq": 4,
+   "dseq": 3
   },
   {
    "abbr": "BEL",
@@ -9928,5 +9928,5 @@
    "home": true
   }
  ],
- "updated": "2027-01-01T21:45:33Z"
+ "updated": "2027-01-01T22:00:22Z"
 }

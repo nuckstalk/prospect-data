@@ -10,30 +10,30 @@
    "c": "CAN",
    "club": "Boston Univ. (NCAA)",
    "status": "CONFIRMED",
-   "gp": 3,
-   "g": 2,
+   "gp": 4,
+   "g": 3,
    "a": 3,
-   "lastGame": "1G 1A vs NOR"
+   "lastGame": "1G vs CZE"
   },
   {
    "name": "Braeden Cootes",
    "c": "CAN",
    "club": "Abbotsford / Vancouver",
    "status": "CONFIRMED",
-   "gp": 3,
+   "gp": 4,
    "g": 4,
    "a": 2,
-   "lastGame": "1G 2A vs NOR"
+   "lastGame": "No points vs CZE"
   },
   {
    "name": "Adam Novotný",
    "c": "CZE",
    "club": "Peterborough (OHL)",
    "status": "CONFIRMED",
-   "gp": 3,
+   "gp": 4,
    "g": 1,
    "a": 1,
-   "lastGame": "No points vs SUI"
+   "lastGame": "No points vs CAN"
   },
   {
    "name": "Niklas Aaram-Olsen",
@@ -145,23 +145,23 @@
   },
   "Group B": {
    "CAN": {
-    "gp": 3,
-    "w": 3,
+    "gp": 4,
+    "w": 4,
     "otw": 0,
     "otl": 0,
     "l": 0,
-    "gf": 22,
-    "ga": 5,
-    "pts": 9
+    "gf": 27,
+    "ga": 6,
+    "pts": 12
    },
    "CZE": {
-    "gp": 3,
+    "gp": 4,
     "w": 3,
     "otw": 0,
     "otl": 0,
-    "l": 0,
-    "gf": 16,
-    "ga": 5,
+    "l": 1,
+    "gf": 17,
+    "ga": 10,
     "pts": 9
    },
    "NOR": {
@@ -537,7 +537,21 @@
    "city": "Edmonton",
    "sa": 1,
    "sb": 5,
-   "status": ""
+   "status": "FINAL",
+   "pts": {
+    "Caleb Malhotra": [
+     1,
+     0
+    ],
+    "Adam Novotný": [
+     0,
+     0
+    ],
+    "Braeden Cootes": [
+     0,
+     0
+    ]
+   }
   },
   {
    "date": "2026-12-31",
@@ -580,7 +594,7 @@
  ],
  "finals": null,
  "_auto": {
-  "msg": "OK: 18 games final",
-  "at": "2027-01-01T02:15:23Z"
+  "msg": "OK: 19 games final",
+  "at": "2027-01-01T02:30:27Z"
  }
 }

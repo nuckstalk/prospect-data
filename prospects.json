@@ -417,10 +417,10 @@
   "Ty Young": {
    "team": "Abbotsford Canucks",
    "lg": "AHL",
-   "gp": 12,
-   "gaa": 2.15,
-   "svp": ".926",
-   "so": 1,
+   "gp": 11,
+   "gaa": 2.34,
+   "svp": ".921",
+   "so": 2,
    "rec": "6-4-1",
    "toi": 665.68
   }
@@ -475,13 +475,26 @@
      "lg": "AHL",
      "dgp": 1,
      "res": "W",
-     "gaa": 2.15,
-     "svp": ".926",
+     "gaa": 2.34,
+     "svp": ".921",
      "sgp": 12,
      "rec0": "5-4-1",
      "gaa0": 2.58,
      "toi0": 605.68,
      "ga": 0
+    },
+    {
+     "k": "S",
+     "name": "Lucian Bernat",
+     "lg": "WJC",
+     "dgp": 1,
+     "dg": 0,
+     "da": 0,
+     "dtp": 0,
+     "sgp": 4,
+     "sg": 0,
+     "sa": 0,
+     "stp": 0
     }
    ]
   },
@@ -973,9 +986,5 @@
     }
    ]
   }
- ],
- "status": {
-  "msg": "FETCH FAILED: urllib: HTTP Error 403: Forbidden; chrome: HTTP 403; safari: HTTP 403; edge: HTTP 403",
-  "at": "2027-01-01T00:00Z"
- }
+ ]
 }

@@ -352,11 +352,11 @@
    "sb": 4,
    "status": "FINAL",
    "pts": {
-    "Brooks Rogowski": [
+    "Lucian Bernat": [
      0,
      0
     ],
-    "Lucian Bernat": [
+    "Brooks Rogowski": [
      0,
      0
     ]
@@ -433,13 +433,13 @@
    "sb": 7,
    "status": "FINAL",
    "pts": {
-    "Braeden Cootes": [
-     1,
-     2
-    ],
     "Niklas Aaram-Olsen": [
      0,
      1
+    ],
+    "Braeden Cootes": [
+     1,
+     2
     ],
     "Caleb Malhotra": [
      1,
@@ -586,6 +586,19 @@
   },
   {
    "date": "2027-01-02",
+   "time": "11:00 AM",
+   "utc": "2027-01-02T18:00:00Z",
+   "a": "FIN",
+   "b": "SUI",
+   "group": "",
+   "round": "Quarterfinal",
+   "city": "Red Deer",
+   "sa": null,
+   "sb": null,
+   "status": ""
+  },
+  {
+   "date": "2027-01-02",
    "time": "1:30 PM",
    "utc": "2027-01-02T20:30:00Z",
    "a": "CZE",
@@ -614,6 +627,6 @@
  "finals": null,
  "_auto": {
   "msg": "OK: 20 games final",
-  "at": "2027-01-01T05:30:25Z"
+  "at": "2027-01-01T05:45:36Z"
  }
 }

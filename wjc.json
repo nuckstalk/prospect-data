@@ -433,6 +433,10 @@
    "sb": 7,
    "status": "FINAL",
    "pts": {
+    "Niklas Aaram-Olsen": [
+     0,
+     1
+    ],
     "Caleb Malhotra": [
      1,
      1
@@ -440,10 +444,6 @@
     "Braeden Cootes": [
      1,
      2
-    ],
-    "Niklas Aaram-Olsen": [
-     0,
-     1
     ]
    }
   },
@@ -539,12 +539,12 @@
    "sb": 5,
    "status": "FINAL",
    "pts": {
-    "Caleb Malhotra": [
-     1,
-     0
-    ],
     "Adam Novotný": [
      0,
+     0
+    ],
+    "Caleb Malhotra": [
+     1,
      0
     ],
     "Braeden Cootes": [
@@ -595,6 +595,6 @@
  "finals": null,
  "_auto": {
   "msg": "OK: 19 games final",
-  "at": "2027-01-01T04:01:16Z"
+  "at": "2027-01-01T04:15:25Z"
  }
 }

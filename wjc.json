@@ -50,10 +50,10 @@
    "c": "USA",
    "club": "Oshawa (OHL)",
    "status": "CONFIRMED",
-   "gp": 3,
-   "g": 0,
+   "gp": 4,
+   "g": 2,
    "a": 0,
-   "lastGame": "No points vs FIN"
+   "lastGame": "2G vs SWE"
   },
   {
    "name": "Lucian Bernat",
@@ -244,13 +244,13 @@
    "sb": 3,
    "status": "FINAL",
    "pts": {
-    "Caleb Malhotra": [
-     1,
-     1
-    ],
     "Braeden Cootes": [
      3,
      0
+    ],
+    "Caleb Malhotra": [
+     1,
+     1
     ]
    }
   },
@@ -352,11 +352,11 @@
    "sb": 4,
    "status": "FINAL",
    "pts": {
-    "Lucian Bernat": [
+    "Brooks Rogowski": [
      0,
      0
     ],
-    "Brooks Rogowski": [
+    "Lucian Bernat": [
      0,
      0
     ]
@@ -374,13 +374,13 @@
    "sb": 1,
    "status": "FINAL",
    "pts": {
-    "Caleb Malhotra": [
-     0,
-     1
-    ],
     "Braeden Cootes": [
      0,
      0
+    ],
+    "Caleb Malhotra": [
+     0,
+     1
     ]
    }
   },
@@ -433,6 +433,10 @@
    "sb": 7,
    "status": "FINAL",
    "pts": {
+    "Braeden Cootes": [
+     1,
+     2
+    ],
     "Niklas Aaram-Olsen": [
      0,
      1
@@ -440,10 +444,6 @@
     "Caleb Malhotra": [
      1,
      1
-    ],
-    "Braeden Cootes": [
-     1,
-     2
     ]
    }
   },
@@ -539,12 +539,12 @@
    "sb": 5,
    "status": "FINAL",
    "pts": {
-    "Caleb Malhotra": [
-     1,
-     0
-    ],
     "Braeden Cootes": [
      0,
+     0
+    ],
+    "Caleb Malhotra": [
+     1,
      0
     ],
     "Adam Novotný": [
@@ -563,7 +563,13 @@
    "city": "Red Deer",
    "sa": 6,
    "sb": 2,
-   "status": "FINAL"
+   "status": "FINAL",
+   "pts": {
+    "Brooks Rogowski": [
+     2,
+     0
+    ]
+   }
   },
   {
    "date": "2027-01-02",
@@ -608,6 +614,6 @@
  "finals": null,
  "_auto": {
   "msg": "OK: 20 games final",
-  "at": "2027-01-01T05:15:23Z"
+  "at": "2027-01-01T05:30:25Z"
  }
 }

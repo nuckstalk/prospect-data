@@ -9663,6 +9663,26 @@
    "dseq": 4
   },
   {
+   "abbr": "IA",
+   "name": "Iowa Wild",
+   "nick": "Wild",
+   "div": "Central",
+   "conf": "Western",
+   "gp": 33,
+   "w": 13,
+   "l": 13,
+   "otl": 7,
+   "pts": 33,
+   "gf": 87,
+   "ga": 101,
+   "diff": -14,
+   "l10": "5-1-2-2",
+   "strk": "4-0-2-2",
+   "lseq": 24,
+   "cseq": 13,
+   "dseq": 5
+  },
+  {
    "abbr": "SYR",
    "name": "Syracuse Crunch",
    "nick": "Crunch",
@@ -9678,29 +9698,9 @@
    "diff": -7,
    "l10": "4-4-2",
    "strk": "1-0-0-0",
-   "lseq": 24,
+   "lseq": 25,
    "cseq": 12,
    "dseq": 6
-  },
-  {
-   "abbr": "IA",
-   "name": "Iowa Wild",
-   "nick": "Wild",
-   "div": "Central",
-   "conf": "Western",
-   "gp": 32,
-   "w": 12,
-   "l": 13,
-   "otl": 7,
-   "pts": 31,
-   "gf": 87,
-   "ga": 101,
-   "diff": -14,
-   "l10": "4-2-2-2",
-   "strk": "3-0-2-2",
-   "lseq": 25,
-   "cseq": 13,
-   "dseq": 5
   },
   {
    "abbr": "HAM",
@@ -9808,16 +9808,16 @@
    "nick": "Stars",
    "div": "Central",
    "conf": "Western",
-   "gp": 31,
+   "gp": 32,
    "w": 8,
    "l": 18,
-   "otl": 5,
-   "pts": 21,
+   "otl": 6,
+   "pts": 22,
    "gf": 73,
    "ga": 109,
    "diff": -36,
-   "l10": "1-8-0-1",
-   "strk": "0-8-0-1",
+   "l10": "0-8-1-1",
+   "strk": "0-8-1-1",
    "lseq": 31,
    "cseq": 16,
    "dseq": 7
@@ -9928,5 +9928,5 @@
    "home": true
   }
  ],
- "updated": "2027-01-01T02:45:37Z"
+ "updated": "2027-01-01T03:00:20Z"
 }

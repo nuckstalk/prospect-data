@@ -209,13 +209,13 @@
    "sb": 3,
    "status": "FINAL",
    "pts": {
-    "Adam Novotný": [
-     1,
-     0
-    ],
     "Niklas Aaram-Olsen": [
      0,
      1
+    ],
+    "Adam Novotný": [
+     1,
+     0
     ]
    }
   },
@@ -437,13 +437,13 @@
      1,
      1
     ],
-    "Braeden Cootes": [
-     1,
-     2
-    ],
     "Niklas Aaram-Olsen": [
      0,
      1
+    ],
+    "Braeden Cootes": [
+     1,
+     2
     ]
    }
   },
@@ -543,11 +543,11 @@
      1,
      0
     ],
-    "Adam Novotný": [
+    "Braeden Cootes": [
      0,
      0
     ],
-    "Braeden Cootes": [
+    "Adam Novotný": [
      0,
      0
     ]
@@ -595,6 +595,6 @@
  "finals": null,
  "_auto": {
   "msg": "OK: 19 games final",
-  "at": "2027-01-01T02:30:27Z"
+  "at": "2027-01-01T02:45:56Z"
  }
 }

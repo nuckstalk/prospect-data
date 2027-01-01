@@ -93,14 +93,14 @@
  "standings": {
   "Group A": {
    "USA": {
-    "gp": 3,
-    "w": 2,
+    "gp": 4,
+    "w": 3,
     "otw": 1,
     "otl": 0,
     "l": 0,
-    "gf": 12,
-    "ga": 7,
-    "pts": 8
+    "gf": 18,
+    "ga": 9,
+    "pts": 11
    },
    "SVK": {
     "gp": 4,
@@ -113,13 +113,13 @@
     "pts": 2
    },
    "SWE": {
-    "gp": 3,
+    "gp": 4,
     "w": 2,
     "otw": 0,
     "otl": 0,
-    "l": 1,
-    "gf": 9,
-    "ga": 8,
+    "l": 2,
+    "gf": 11,
+    "ga": 14,
     "pts": 6
    },
    "FIN": {
@@ -244,13 +244,13 @@
    "sb": 3,
    "status": "FINAL",
    "pts": {
-    "Braeden Cootes": [
-     3,
-     0
-    ],
     "Caleb Malhotra": [
      1,
      1
+    ],
+    "Braeden Cootes": [
+     3,
+     0
     ]
    }
   },
@@ -374,13 +374,13 @@
    "sb": 1,
    "status": "FINAL",
    "pts": {
-    "Braeden Cootes": [
-     0,
-     0
-    ],
     "Caleb Malhotra": [
      0,
      1
+    ],
+    "Braeden Cootes": [
+     0,
+     0
     ]
    }
   },
@@ -433,13 +433,13 @@
    "sb": 7,
    "status": "FINAL",
    "pts": {
-    "Braeden Cootes": [
-     1,
-     2
-    ],
     "Caleb Malhotra": [
      1,
      1
+    ],
+    "Braeden Cootes": [
+     1,
+     2
     ],
     "Niklas Aaram-Olsen": [
      0,
@@ -539,16 +539,16 @@
    "sb": 5,
    "status": "FINAL",
    "pts": {
+    "Caleb Malhotra": [
+     1,
+     0
+    ],
     "Adam Novotný": [
      0,
      0
     ],
     "Braeden Cootes": [
      0,
-     0
-    ],
-    "Caleb Malhotra": [
-     1,
      0
     ]
    }
@@ -561,9 +561,9 @@
    "b": "SWE",
    "group": "A",
    "city": "Red Deer",
-   "sa": null,
-   "sb": null,
-   "status": ""
+   "sa": 6,
+   "sb": 2,
+   "status": "FINAL"
   },
   {
    "date": "2027-01-02",
@@ -573,6 +573,19 @@
    "b": "NOR",
    "group": "",
    "round": "Relegation",
+   "city": "Edmonton",
+   "sa": null,
+   "sb": null,
+   "status": ""
+  },
+  {
+   "date": "2027-01-02",
+   "time": "1:30 PM",
+   "utc": "2027-01-02T20:30:00Z",
+   "a": "CZE",
+   "b": "SWE",
+   "group": "",
+   "round": "Quarterfinal",
    "city": "Edmonton",
    "sa": null,
    "sb": null,
@@ -594,7 +607,7 @@
  ],
  "finals": null,
  "_auto": {
-  "msg": "OK: 19 games final",
-  "at": "2027-01-01T04:30:37Z"
+  "msg": "OK: 20 games final",
+  "at": "2027-01-01T04:45:40Z"
  }
 }

@@ -9263,6 +9263,26 @@
    "dseq": 1
   },
   {
+   "abbr": "MB",
+   "name": "Manitoba Moose",
+   "nick": "Moose",
+   "div": "Central",
+   "conf": "Western",
+   "gp": 37,
+   "w": 22,
+   "l": 13,
+   "otl": 2,
+   "pts": 46,
+   "gf": 119,
+   "ga": 102,
+   "diff": 17,
+   "l10": "4-5-0-1",
+   "strk": "1-0-0-0",
+   "lseq": 7,
+   "cseq": 6,
+   "dseq": 3
+  },
+  {
    "abbr": "ROC",
    "name": "Rochester Americans",
    "nick": "Americans",
@@ -9288,38 +9308,18 @@
    "nick": "Wranglers",
    "div": "Pacific",
    "conf": "Western",
-   "gp": 34,
+   "gp": 35,
    "w": 21,
-   "l": 11,
+   "l": 12,
    "otl": 2,
    "pts": 44,
    "gf": 112,
    "ga": 96,
    "diff": 16,
-   "l10": "8-1-1",
-   "strk": "0-1-0-0",
+   "l10": "7-2-1",
+   "strk": "0-2-0-0",
    "lseq": 6,
    "cseq": 5,
-   "dseq": 3
-  },
-  {
-   "abbr": "MB",
-   "name": "Manitoba Moose",
-   "nick": "Moose",
-   "div": "Central",
-   "conf": "Western",
-   "gp": 36,
-   "w": 21,
-   "l": 13,
-   "otl": 2,
-   "pts": 44,
-   "gf": 119,
-   "ga": 102,
-   "diff": 17,
-   "l10": "4-5-0-1",
-   "strk": "0-1-0-0",
-   "lseq": 8,
-   "cseq": 6,
    "dseq": 3
   },
   {
@@ -9438,7 +9438,7 @@
    "diff": 18,
    "l10": "6-4-0",
    "strk": "1-0-0-0",
-   "lseq": 7,
+   "lseq": 8,
    "cseq": 2,
    "dseq": 1
   },
@@ -9936,5 +9936,5 @@
    "home": true
   }
  ],
- "updated": "2027-01-02T02:45:14Z"
+ "updated": "2027-01-02T03:00:26Z"
 }

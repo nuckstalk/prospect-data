@@ -54,11 +54,11 @@
    "ep": 5,
    "team": "Univ. of North Dakota",
    "lg": "NCAA",
-   "gp": 16,
+   "gp": 17,
    "g": 1,
    "a": 5,
    "tp": 6,
-   "ppg": 0.375,
+   "ppg": 0.35294117647058826,
    "pim": 2,
    "pm": -1
   },
@@ -469,6 +469,19 @@
      "sg": 3,
      "sa": 11,
      "stp": 14
+    },
+    {
+     "k": "S",
+     "name": "Connor Davis",
+     "lg": "NCAA",
+     "dgp": 1,
+     "dg": 0,
+     "da": 0,
+     "dtp": 0,
+     "sgp": 17,
+     "sg": 1,
+     "sa": 5,
+     "stp": 6
     }
    ]
   },

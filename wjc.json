@@ -244,13 +244,13 @@
    "sb": 3,
    "status": "FINAL",
    "pts": {
-    "Braeden Cootes": [
-     3,
-     0
-    ],
     "Caleb Malhotra": [
      1,
      1
+    ],
+    "Braeden Cootes": [
+     3,
+     0
     ]
    }
   },
@@ -352,11 +352,11 @@
    "sb": 4,
    "status": "FINAL",
    "pts": {
-    "Brooks Rogowski": [
+    "Lucian Bernat": [
      0,
      0
     ],
-    "Lucian Bernat": [
+    "Brooks Rogowski": [
      0,
      0
     ]
@@ -374,13 +374,13 @@
    "sb": 1,
    "status": "FINAL",
    "pts": {
-    "Braeden Cootes": [
-     0,
-     0
-    ],
     "Caleb Malhotra": [
      0,
      1
+    ],
+    "Braeden Cootes": [
+     0,
+     0
     ]
    }
   },
@@ -433,13 +433,13 @@
    "sb": 7,
    "status": "FINAL",
    "pts": {
-    "Braeden Cootes": [
-     1,
-     2
-    ],
     "Caleb Malhotra": [
      1,
      1
+    ],
+    "Braeden Cootes": [
+     1,
+     2
     ],
     "Niklas Aaram-Olsen": [
      0,
@@ -540,15 +540,15 @@
    "sb": 5,
    "status": "FINAL",
    "pts": {
-    "Braeden Cootes": [
-     0,
-     0
-    ],
     "Caleb Malhotra": [
      1,
      0
     ],
     "Adam Novotný": [
+     0,
+     0
+    ],
+    "Braeden Cootes": [
      0,
      0
     ]
@@ -641,6 +641,6 @@
  "finals": null,
  "_auto": {
   "msg": "scorers don't match the score: LAT-SUI 2026-12-31",
-  "at": "2027-01-02T10:00:43Z"
+  "at": "2027-01-02T10:15:38Z"
  }
 }

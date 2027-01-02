@@ -244,13 +244,13 @@
    "sb": 3,
    "status": "FINAL",
    "pts": {
-    "Braeden Cootes": [
-     3,
-     0
-    ],
     "Caleb Malhotra": [
      1,
      1
+    ],
+    "Braeden Cootes": [
+     3,
+     0
     ]
    }
   },
@@ -374,13 +374,13 @@
    "sb": 1,
    "status": "FINAL",
    "pts": {
-    "Braeden Cootes": [
-     0,
-     0
-    ],
     "Caleb Malhotra": [
      0,
      1
+    ],
+    "Braeden Cootes": [
+     0,
+     0
     ]
    }
   },
@@ -437,13 +437,13 @@
      0,
      1
     ],
-    "Braeden Cootes": [
-     1,
-     2
-    ],
     "Caleb Malhotra": [
      1,
      1
+    ],
+    "Braeden Cootes": [
+     1,
+     2
     ]
    }
   },
@@ -544,12 +544,12 @@
      0,
      0
     ],
-    "Adam Novotný": [
-     0,
-     0
-    ],
     "Caleb Malhotra": [
      1,
+     0
+    ],
+    "Braeden Cootes": [
+     0,
      0
     ]
    }
@@ -641,6 +641,6 @@
  "finals": null,
  "_auto": {
   "msg": "scorers don't match the score: LAT-SUI 2026-12-31",
-  "at": "2027-01-02T02:00:54Z"
+  "at": "2027-01-02T02:15:21Z"
  }
 }

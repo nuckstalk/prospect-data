@@ -9294,8 +9294,8 @@
    "otl": 2,
    "pts": 44,
    "gf": 112,
-   "ga": 95,
-   "diff": 17,
+   "ga": 96,
+   "diff": 16,
    "l10": "8-1-1",
    "strk": "0-1-0-0",
    "lseq": 6,
@@ -9313,9 +9313,9 @@
    "l": 13,
    "otl": 2,
    "pts": 44,
-   "gf": 118,
+   "gf": 119,
    "ga": 102,
-   "diff": 16,
+   "diff": 17,
    "l10": "4-5-0-1",
    "strk": "0-1-0-0",
    "lseq": 8,
@@ -9340,6 +9340,26 @@
    "strk": "1-0-0-0",
    "lseq": 5,
    "cseq": 4,
+   "dseq": 2
+  },
+  {
+   "abbr": "WBS",
+   "name": "Wilkes-Barre/Scranton Penguins",
+   "nick": "Penguins",
+   "div": "Atlantic",
+   "conf": "Eastern",
+   "gp": 34,
+   "w": 19,
+   "l": 12,
+   "otl": 3,
+   "pts": 41,
+   "gf": 110,
+   "ga": 102,
+   "diff": 8,
+   "l10": "8-2-0",
+   "strk": "7-0-0-0",
+   "lseq": 11,
+   "cseq": 5,
    "dseq": 2
   },
   {
@@ -9381,26 +9401,6 @@
    "lseq": 17,
    "cseq": 8,
    "dseq": 4
-  },
-  {
-   "abbr": "WBS",
-   "name": "Wilkes-Barre/Scranton Penguins",
-   "nick": "Penguins",
-   "div": "Atlantic",
-   "conf": "Eastern",
-   "gp": 33,
-   "w": 18,
-   "l": 12,
-   "otl": 3,
-   "pts": 39,
-   "gf": 110,
-   "ga": 102,
-   "diff": 8,
-   "l10": "8-2-0",
-   "strk": "6-0-0-0",
-   "lseq": 12,
-   "cseq": 6,
-   "dseq": 2
   },
   {
    "abbr": "CV",
@@ -9458,8 +9458,8 @@
    "diff": 11,
    "l10": "4-5-1",
    "strk": "0-1-0-0",
-   "lseq": 11,
-   "cseq": 5,
+   "lseq": 12,
+   "cseq": 6,
    "dseq": 4
   },
   {
@@ -9788,16 +9788,16 @@
    "nick": "Phantoms",
    "div": "Atlantic",
    "conf": "Eastern",
-   "gp": 31,
+   "gp": 32,
    "w": 10,
-   "l": 17,
+   "l": 18,
    "otl": 4,
    "pts": 24,
    "gf": 80,
    "ga": 115,
    "diff": -35,
    "l10": "4-4-2",
-   "strk": "0-1-0-0",
+   "strk": "0-2-0-0",
    "lseq": 30,
    "cseq": 15,
    "dseq": 7
@@ -9936,5 +9936,5 @@
    "home": true
   }
  ],
- "updated": "2027-01-02T02:30:32Z"
+ "updated": "2027-01-02T02:45:14Z"
 }

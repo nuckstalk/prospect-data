@@ -375,7 +375,7 @@
   "Aku Koskenvuo": {
    "team": "Kalamazoo Wings",
    "lg": "ECHL",
-   "gp": 14,
+   "gp": 15,
    "gaa": 2.34,
    "svp": ".934",
    "so": 1,
@@ -385,12 +385,12 @@
   "Alexei Medvedev": {
    "team": "Peterborough Petes",
    "lg": "OHL",
-   "gp": 21,
-   "gaa": 2.84,
-   "svp": ".905",
+   "gp": 22,
+   "gaa": 2.76,
+   "svp": ".909",
    "so": 1,
    "rec": "13-5-3",
-   "toi": 1269.32,
+   "toi": 1325.15,
    "splits": [
     {
      "team": "London Knights",
@@ -405,12 +405,12 @@
     {
      "team": "Peterborough Petes",
      "lg": "OHL",
-     "gp": 13,
-     "gaa": 2.48,
-     "svp": ".915",
+     "gp": 14,
+     "gaa": 2.39,
+     "svp": ".920",
      "so": 1,
      "rec": "10-2-1",
-     "toi": 797.13
+     "toi": 852.97
     }
    ]
   },
@@ -426,6 +426,41 @@
   }
  },
  "watch": [
+  {
+   "date": "2027-01-01",
+   "items": [
+    {
+     "k": "G",
+     "name": "Aku Koskenvuo",
+     "lg": "ECHL",
+     "dgp": 1,
+     "res": "",
+     "gaa": 2.34,
+     "svp": ".934",
+     "sgp": 15,
+     "rec0": "9-3-2",
+     "gaa0": 2.34,
+     "toi0": 846.17,
+     "bgaa": 2.34,
+     "btoi": 846.17
+    },
+    {
+     "k": "G",
+     "name": "Alexei Medvedev",
+     "lg": "OHL",
+     "dgp": 1,
+     "res": "",
+     "gaa": 2.76,
+     "svp": ".909",
+     "sgp": 22,
+     "rec0": "13-5-3",
+     "ga": 1,
+     "min": 55.8,
+     "bgaa": 2.84,
+     "btoi": 1269.32
+    }
+   ]
+  },
   {
    "date": "2026-12-31",
    "items": [
@@ -1030,24 +1065,6 @@
      "sg": 0,
      "sa": 0,
      "stp": 0
-    }
-   ]
-  },
-  {
-   "date": "2026-12-23",
-   "items": [
-    {
-     "k": "S",
-     "name": "Basile Sansonnens",
-     "lg": "NL",
-     "dgp": 1,
-     "dg": 0,
-     "da": 0,
-     "dtp": 0,
-     "sgp": 31,
-     "sg": 2,
-     "sa": 1,
-     "stp": 3
     }
    ]
   }

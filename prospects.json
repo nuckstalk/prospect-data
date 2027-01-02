@@ -228,11 +228,11 @@
    "ep": 19,
    "team": "Colorado College",
    "lg": "NCAA",
-   "gp": 21,
+   "gp": 22,
    "g": 3,
    "a": 11,
    "tp": 14,
-   "ppg": 0.6666666666666666,
+   "ppg": 0.6363636363636364,
    "pim": 26,
    "pm": 5
   },
@@ -389,8 +389,8 @@
    "gaa": 2.75,
    "svp": ".910",
    "so": 1,
-   "rec": "13-5-3",
-   "toi": 1329.15,
+   "rec": "14-5-3",
+   "toi": 1329.32,
    "splits": [
     {
      "team": "London Knights",
@@ -409,8 +409,8 @@
      "gaa": 2.38,
      "svp": ".921",
      "so": 1,
-     "rec": "10-2-1",
-     "toi": 856.97
+     "rec": "11-2-1",
+     "toi": 857.13
     }
    ]
   },
@@ -449,15 +449,27 @@
      "name": "Alexei Medvedev",
      "lg": "OHL",
      "dgp": 1,
-     "res": "",
+     "res": "W",
      "gaa": 2.75,
      "svp": ".910",
      "sgp": 22,
-     "rec0": "13-5-3",
      "ga": 1,
-     "min": 59.8,
+     "min": 60.0,
      "bgaa": 2.84,
      "btoi": 1269.32
+    },
+    {
+     "k": "S",
+     "name": "Wilson Björck",
+     "lg": "NCAA",
+     "dgp": 1,
+     "dg": 0,
+     "da": 0,
+     "dtp": 0,
+     "sgp": 22,
+     "sg": 3,
+     "sa": 11,
+     "stp": 14
     }
    ]
   },
@@ -1068,9 +1080,5 @@
     }
    ]
   }
- ],
- "status": {
-  "msg": "FETCH FAILED: urllib: HTTP Error 500: Internal Server Error; chrome: HTTP 403; safari: HTTP 403; edge: HTTP 403",
-  "at": "2027-01-02T03:00Z"
- }
+ ]
 }

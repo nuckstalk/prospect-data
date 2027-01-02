@@ -437,12 +437,12 @@
      1,
      2
     ],
-    "Caleb Malhotra": [
-     1,
-     1
-    ],
     "Niklas Aaram-Olsen": [
      0,
+     1
+    ],
+    "Caleb Malhotra": [
+     1,
      1
     ]
    }
@@ -641,6 +641,6 @@
  "finals": null,
  "_auto": {
   "msg": "scorers don't match the score: LAT-SUI 2026-12-31",
-  "at": "2027-01-02T14:30:36Z"
+  "at": "2027-01-02T14:45:24Z"
  }
 }

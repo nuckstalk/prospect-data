@@ -209,13 +209,13 @@
    "sb": 3,
    "status": "FINAL",
    "pts": {
-    "Adam Novotný": [
-     1,
-     0
-    ],
     "Niklas Aaram-Olsen": [
      0,
      1
+    ],
+    "Adam Novotný": [
+     1,
+     0
     ]
    }
   },
@@ -352,11 +352,11 @@
    "sb": 4,
    "status": "FINAL",
    "pts": {
-    "Lucian Bernat": [
+    "Brooks Rogowski": [
      0,
      0
     ],
-    "Brooks Rogowski": [
+    "Lucian Bernat": [
      0,
      0
     ]
@@ -544,11 +544,11 @@
      1,
      0
     ],
-    "Adam Novotný": [
+    "Braeden Cootes": [
      0,
      0
     ],
-    "Braeden Cootes": [
+    "Adam Novotný": [
      0,
      0
     ]
@@ -641,6 +641,6 @@
  "finals": null,
  "_auto": {
   "msg": "scorers don't match the score: LAT-SUI 2026-12-31",
-  "at": "2027-01-02T19:30:23Z"
+  "at": "2027-01-02T19:45:22Z"
  }
 }
